@@ -1,0 +1,598 @@
+* [data-bs-theme=light] {
+  --bs-body-bg: #1A3151 !important;
+}
+
+* [data-bs-theme=dark] {
+  --bs-body-bg: #000000 !important;
+}
+
+:root {
+  --bg-color-1: #000000;
+  --bg-color-2: #FFFFFF;
+  --bg-color-3: #3C506B;
+  --bg-color-4: #1A3151;
+  --bg-color-5: #D9D9D9;
+  --bg-color-6: #D1DDEE;
+  --bg-color-7: #4682B4;
+
+  --bg-color-dark-1: #000000;
+  --bg-color-dark-2: #FFFFFF;
+  --bg-color-dark-3: #212529;
+  --bg-color-dark-4: #1A3151;
+  --bg-color-dark-5: #D9D9D9;
+  --bg-color-dark-6: #D1DDEE;
+  --bg-color-dark-7: #D1DDEE;
+
+  --bs-heading-color: #fff;
+}
+
+.card {
+  color: var(--bg-color-2);
+}
+
+body {
+  font-family: Inter;
+}
+
+.d-75 {
+  width: 75%;
+}
+
+.mt-95 {
+  margin-top: 95px;
+}
+
+.mt-120 {
+  margin-top: 120px;
+}
+
+.mt-150 {
+  margin-top: 150px;
+}
+
+.mt-175 {
+  margin-top: 175px;
+}
+
+.gap-32 {
+  margin-bottom: 32px;
+}
+
+.mt-32 {
+  margin-top: 32px;
+}
+
+.mb-32 {
+  margin-bottom: 32px;
+}
+
+.mb-60 {
+  margin-bottom: 60px;
+}
+
+.pt-32 {
+  padding-top: 32px;
+}
+
+.pb-32 {
+  padding-bottom: 32px;
+}
+
+.rounded-18 {
+  border-radius: 18px;
+}
+
+/* nav */
+#nav-main>div>a>img {
+  max-height: 85px;
+  margin: 17px 0;
+}
+
+.glass-nav {
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.navbar-nav {
+  flex: 1;
+  margin: auto !important;
+  justify-content: space-between;
+}
+
+#navbarSupportedContent {
+  max-width: 720px;
+}
+
+.section-60 {
+  padding: 60px 0;
+}
+
+.bg-1 {
+  background-color: var(--bg-color-1);
+}
+
+.bg-2 {
+  background-color: var(--bg-color-2);
+}
+
+.bg-3 {
+  background-color: var(--bg-color-3);
+}
+
+.bg-4 {
+  background-color: var(--bg-color-4);
+}
+
+.bg-5 {
+  background-color: var(--bg-color-5);
+}
+
+.bg-6 {
+  background-color: var(--bg-color-6);
+}
+
+.bg-3-auto {
+  background-color: var(--bg-color-3);
+}
+
+[data-bs-theme=dark] .bg-3-auto {
+  background-color: var(--bs-gray-800);
+}
+
+
+.breadcumb-title {
+  text-align: center;
+  font-family: Inter;
+  font-size: 70px;
+  font-style: italic;
+  font-weight: 900;
+  line-height: normal;
+
+  background: linear-gradient(180deg, #6C6A67 63.54%, rgba(108, 106, 103, 0.00) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+ul.pagination>li>a {
+  background-color: var(--bg-color-2);
+  border: 0;
+  color: var(--bg-color-4);
+}
+
+ul.pagination>li>a.active,
+ul.pagination>li>a:hover {
+  background-color: var(--bg-color-4);
+  color: var(--bg-color-2);
+}
+
+ul.pagination>li {
+  border: 0;
+}
+
+nav>ul>li:first-child>a {
+  border-radius: 18px 0 0 18px !important;
+  padding-left: 24px;
+}
+
+nav>ul>li:last-child>a {
+  border-radius: 0 18px 18px 0 !important;
+  padding-right: 24px;
+}
+
+
+/* footer =========================================================================================*/
+.footer-container {
+  padding-top: 30px;
+  padding-bottom: 30px;
+  background-color: var(--bg-color-4);
+}
+
+.footer-container .sub-logo {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 16.8px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.footer-container .sosmed-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.footer-container .footer-sosmed img {
+  max-height: 35px;
+  margin-right: 10px;
+}
+
+.footer-container .footer-sosmed a {
+  text-decoration: none;
+}
+
+.footer-container .tnc>a {
+  margin-top: 32px;
+  color: #FFF;
+  font-family: Inter;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-decoration: none;
+}
+
+.footer-container .footer-link {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 11px;
+
+  color: #FFF;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.footer-container .footer-link {
+  display: block;
+  text-decoration: none;
+  margin-bottom: 11px;
+
+  color: #FFF;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.footer-container .address>h3 {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 17.5px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin-bottom: 12px;
+}
+
+.footer-container .address>h4 {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.footer-container .footer-logo>img {
+  max-height: 60px;
+}
+
+.footer-copyright {
+  padding: 32px 0 32px 0;
+  color: white;
+}
+
+.bottom-left-container {
+  position: fixed;
+  bottom: 60px;
+  right: 60px;
+  z-index: 998;
+}
+
+.bottom-left-container>.btn-float-footer {
+  color: var(--bg-color-2);
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-top: 12px;
+  background-color: rgba(0, 0, 0, 0.1);
+  border: #FFF 3px solid;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.bottom-left-container>.btn-wa {
+  display: flex;
+  background-color: #00B493;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+[data-bs-theme=dark] .footer-copyright {
+  background-color: var(--bs-gray-800);
+}
+
+/* component =====================================================================================*/
+.h1-title {
+  color: #FFF;
+  text-align: center;
+  font-family: Inter;
+  font-size: 70px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+
+.h2-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 63px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.h3-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 52.6px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.h4-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 38.5px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.h5-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.h6-title {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.h1-sub {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 21px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.paragraf-1 {
+  color: #FFF;
+  font-family: Inter;
+  font-size: 17.5px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.thin {
+  font-weight: 400;
+}
+
+.w-720 {
+  max-width: 720px;
+}
+
+/* Responsive */
+/* ====================================================================================== */
+/* ====================================================================================== */
+
+/* Responsive Lagre lg screen < 992px | 70% */
+@media only screen and (max-width: 991px) {
+
+  .footer-container .footer-link,
+  .footer-container .address>h4 {
+    font-size: 12px;
+  }
+
+  .footer-container .address>h3 {
+    font-size: 14px;
+  }
+
+  /* career */
+  /* ====================================================================================== */
+  #navbarSupportedContent {
+    position: absolute;
+    top: 79px;
+    width: 100%;
+    margin-left: 0;
+    padding: 32px;
+    border-radius: 0px 0px 32px 32px;
+    background: rgba(26, 49, 81, 0.9);
+    margin-top: 15px;
+  }
+
+  [data-bs-theme=dark] #navbarSupportedContent {
+    background-color: var(--bs-gray-800);
+  }
+
+  /* component =====================================================================================*/
+  .h1-title {
+    font-size: 56px;
+  }
+
+  .h2-title {
+    font-size: 51.66px;
+  }
+
+  .h3-title {
+    font-size: 43.68px;
+  }
+
+  .h4-title {
+    font-size: 33.11px;
+  }
+
+  .h5-title {
+    font-size: 30.80px;
+  }
+
+  .h6-title {
+    font-size: 21.60px;
+  }
+
+  .h1-sub {
+    font-size: 19.95px;
+  }
+
+  .paragraf-1 {
+    font-size: 16.15px;
+  }
+
+  .bottom-left-container {
+    bottom: 48px;
+    right: 48px;
+  }
+}
+
+/* Responsive Medium md screen < 768px | 82.5% */
+@media only screen and (max-width: 767px) {
+
+  /* component =====================================================================================*/
+  .h1-title {
+    font-size: 25.6px;
+    font-weight: 700;
+  }
+
+  .h2-title {
+    font-size: 42.36px;
+  }
+
+  .h3-title {
+    font-size: 36.69px;
+  }
+
+  .h4-title {
+    font-size: 28.47px;
+  }
+
+  .h5-title {
+    font-size: 27.10px;
+  }
+
+  .h6-title {
+    font-size: 19.44px;
+  }
+
+  .h1-sub {
+    font-size: 18.95px;
+  }
+
+  .paragraf-1 {
+    font-size: 15.34px;
+  }
+
+  .bottom-left-container {
+    bottom: 38.4px;
+    right: 38.4px;
+  }
+}
+
+/* Responsive Small sm screen < 576px | 82.5% */
+@media only screen and (max-width: 575px) {
+
+  /* component =====================================================================================*/
+  .h1-title {
+    font-size: 25.6px;
+    font-weight: 700;
+  }
+
+  .h2-title {
+    font-size: 34.74px;
+  }
+
+  .h3-title {
+    font-size: 30.82px;
+  }
+
+  .h4-title {
+    font-size: 24.49px;
+  }
+
+  .h5-title {
+    font-size: 23.85px;
+  }
+
+  .h6-title {
+    font-size: 17.50px;
+  }
+
+  .h1-sub {
+    font-size: 18.00px;
+  }
+
+  .paragraf-1 {
+    font-size: 14.58px;
+  }
+
+  .bottom-left-container {
+    bottom: 30.7px;
+    right: 30.7px;
+  }
+}
+
+/* Responsive Extra Small sm screen < 475px*/
+@media only screen and (max-width: 474px) {
+
+  /* component =====================================================================================*/
+  .h1-title {
+    font-size: 28.6px;
+  }
+
+  .h2-title {
+    font-size: 28.48px;
+  }
+
+  .h3-title {
+    font-size: 25.89px;
+  }
+
+  .h4-title {
+    font-size: 21.06px;
+  }
+
+  .h5-title {
+    font-size: 20.99px;
+  }
+
+  .h6-title {
+    font-size: 15.75px;
+  }
+
+  .h1-sub {
+    font-size: 17.10px;
+  }
+
+  .paragraf-1 {
+    font-size: 13.85px;
+  }
+
+  .bottom-left-container {
+    bottom: 24.5px;
+    right: 24.5px;
+  }
+}

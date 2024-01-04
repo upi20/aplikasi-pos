@@ -1,0 +1,40 @@
+@extends('layouts.admin.master')
+
+@section('content')
+    <div class="card border-primary">
+        <div class="card-body">
+            <div class="card-title d-md-flex flex-row justify-content-between">
+                <div>
+                    <h6 class="mt-2 text-uppercase">form {{ $page_attr['title'] }}</h6>
+                </div>
+            </div>
+
+            <form method="post" action="" enctype="multipart/form-data" id="MainForm">
+                <div class="form-group">
+                    <label class="form-label mb-1" for="title">Judul
+                        <span class="text-danger">*</span></label>
+                    <input type="text" id="title" name="title" class="form-control" placeholder="Judul"
+                        value="{{ $setting->title }}" required />
+                </div>
+                <div class="form-group">
+                    <label><strong>Deskripsi :</strong></label>
+                    <textarea class="tinymce" name="register">{!! $setting->html !!}</textarea>
+                </div>
+                <button type="submit" class="btn btn-primary mt-3" id="btn-save" form="MainForm">
+                    <li class="fas fa-save mr-1"></li> Simpan
+                </button>
+            </form>
+        </div>
+    </div>
+@endsection
+
+@section('stylesheet')
+    <script src="https://cdn.tiny.cloud/1/{{ config('app.tiny_mce_api_key') }}/tinymce/6/tinymce.min.js"
+        referrerpolicy="origin"></script>
+@endsection
+
+@section('javascript')
+    <script src="{{ asset_admin('plugins/sweet-alert/sweetalert2.all.js', name: 'sash') }}"></script>
+    @php $resource = resource_loader(blade_path: $view); @endphp
+    <script src="{{ $resource }}"></script>
+@endsection
