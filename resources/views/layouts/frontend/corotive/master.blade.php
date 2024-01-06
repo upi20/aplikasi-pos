@@ -1,20 +1,99 @@
+<?php
+$page_attr = (object) [
+    'title' => isset($page_attr['title']) ? $page_attr['title'] : '',
+    'description' => isset($page_attr['description']) ? $page_attr['description'] : setting_get(set_admin('meta.description')),
+    'keywords' => isset($page_attr['keywords']) ? $page_attr['keywords'] : setting_get(set_admin('meta.keyword')),
+    'author' => isset($page_attr['author']) ? $page_attr['author'] : setting_get(set_admin('meta.author')),
+    'image' => isset($page_attr['image']) ? $page_attr['image'] : asset(setting_get(set_admin('meta.image'))),
+    'navigation' => isset($page_attr['navigation']) ? $page_attr['navigation'] : false,
+    'loader' => isset($page_attr['loader']) ? $page_attr['loader'] : setting_get(set_admin('app.preloader')),
+    'breadcrumbs' => isset($page_attr['breadcrumbs']) ? (is_array($page_attr['breadcrumbs']) ? $page_attr['breadcrumbs'] : false) : false,
+    'url' => isset($page_attr['url']) ? $page_attr['url'] : url(''),
+    'type' => isset($page_attr['type']) ? $page_attr['type'] : 'website',
+];
+$page_attr_title = ($page_attr->title == '' ? '' : $page_attr->title . ' | ') . setting_get(set_front('app.title'), env('APP_NAME'));
+$search_master_key = isset($_GET['search']) ? $_GET['search'] : '';
+
+$getSosmed_val = feSocialMedia();
+$notifikasi = feTopNotification();
+$feKontakLists = feKontakList();
+$footerArtikels = \App\Models\Artikel\Artikel::getFooterViewData();
+
+$compact = isset($compact) ? $compact : [];
+$compact = array_merge($compact, compact('page_attr_title', 'search_master_key', 'notifikasi', 'page_attr', 'getSosmed_val', 'feKontakLists', 'footerArtikels'));
+?>
+
+
 <!DOCTYPE html>
 <html lang="en">
 
 
 <head>
-	<meta charset="utf-8">
-	<title>SilhouetteX</title>
+	<!-- Favicon -->
+	<link rel="icon" href="{{ asset('favicon/favicon.ico') }}">
+	<link rel="apple-touch-icon" sizes="57x57" href="{{ asset('favicon/apple-icon-57x57.png') }}">
+	<link rel="apple-touch-icon" sizes="60x60" href="{{ asset('favicon/apple-icon-60x60.png') }}">
+	<link rel="apple-touch-icon" sizes="72x72" href="{{ asset('favicon/apple-icon-72x72.png') }}">
+	<link rel="apple-touch-icon" sizes="76x76" href="{{ asset('favicon/apple-icon-76x76.png') }}">
+	<link rel="apple-touch-icon" sizes="114x114" href="{{ asset('favicon/apple-icon-114x114.png') }}">
+	<link rel="apple-touch-icon" sizes="120x120" href="{{ asset('favicon/apple-icon-120x120.png') }}">
+	<link rel="apple-touch-icon" sizes="144x144" href="{{ asset('favicon/apple-icon-144x144.png') }}">
+	<link rel="apple-touch-icon" sizes="152x152" href="{{ asset('favicon/apple-icon-152x152.png') }}">
+	<link rel="apple-touch-icon" sizes="180x180" href="{{ asset('favicon/apple-icon-180x180.png') }}">
+	<link rel="icon" type="image/png" sizes="192x192" href="{{ asset('favicon/android-icon-192x192.png') }}">
+	<link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon/favicon-32x32.png') }}">
+	<link rel="icon" type="image/png" sizes="96x96" href="{{ asset('favicon/favicon-96x96.png') }}">
+	<link rel="icon" type="image/png" sizes="16x16" href="{{ asset('favicon/favicon-16x16.png') }}">
+	<link rel="manifest" href="{{ asset('favicon/manifest.json') }}">
+	<meta name="msapplication-TileColor" content="#fff">
+	<meta name="theme-color" content="#1a1a1a">
+	<meta name="msapplication-TileImage" content="{{ asset('favicon/icon-144x144.png') }}">
+
+	<!-- META DATA -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="csrf-token" content="{{ csrf_token() }}" />
+	
+	<!-- Responsive -->
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+	<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+	<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+
+	<!-- SEO -->
+	<!-- Primary Meta Tags -->
+	<title>{{ $page_attr_title }}</title>
+	<meta name="description" content="{{ $page_attr->description }}">
+	<meta name="author" content="{{ $page_attr->author }}">
+	<meta name="keywords" content="{{ $page_attr->keywords }}">
+
+	<!-- Open Graph / Facebook -->
+	<meta property="og:url" content="{{ url('') }}">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="{{ $page_attr_title }}">
+	<meta property="og:description" content="{{ $page_attr->description }}">
+	<meta property="og:image" content="{{ $page_attr->image }}">
+
+	<!-- Twitter -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta property="twitter:url" content="{{ url('') }}">
+	<meta name="twitter:title" content="{{ $page_attr_title }}">
+	<meta name="twitter:description" content="{{ $page_attr->description }}">
+	<meta name="twitter:image" content="{{ $page_attr->image }}">
+
+	<!-- Google / Search Engine Tags -->
+	<meta itemprop="name" content="{{ $page_attr_title }}">
+	<meta itemprop="description" content="{{ $page_attr->description }}">
+	<meta itemprop="image" content="{{ $page_attr->image }}">
+
 	<!-- Stylesheets -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css" integrity="sha512-usVBAd66/NpVNfBge19gws2j6JZinnca12rAe2l+d+QkLU9fiG02O1X8Q6hepIpr/EYKZvKx/I9WsnujJuOmBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/2.0/animate.min.css" integrity="sha512-SrqlXkIssa5iyDD06GCvGUpk1d2ebGhGnqI7DwaOwkIKj/k1yy91PdG96w0GoY6rw98MM8HutZbxyfF/aHlrbw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.0/assets/owl.carousel.min.css" integrity="sha512-wOFbhKjhJWoAjlnxMK+uNACGNi2xrcTarIBCLpktzzajCOfxCR4AnJcT9mBEiVTFWmthRvQHY23v4OhyY981Lg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.1.0/swiper-bundle.min.css" integrity="sha512-n/86mxSdfFpsFtq9QYVhRlke9BQ/ZqIaRBe/dboH4l8JwBVitjpCS2HnDfbZnISV5Zq1lKONL/aQDqDQmtY/cA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.2.5/jquery.fancybox.min.css" integrity="sha512-jrDXSF9AvYxucIemk/2r7ntYBCMYWlNwl9D+DeL+3CxpbWC+JEwU3FTGFFLKm62s1ybn9hO5BImk6z0vTV3jdA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" integrity="sha512-nMNlpuaDPrqlEls3IX/Q56H36qvBASwb3ipuo3MxeWbsQB1881ox0cRv7UPTgBlriqoynt35KjEwgGUeUXIPnw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
@@ -23,11 +102,6 @@
 	<link rel="shortcut icon" href="{{asset('favicon.ico')}}" type="image/x-icon">
 	<link rel="icon" href="{{asset('favicon.ico')}}" type="image/x-icon">
 	
-	<!-- Responsive -->
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-	<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
-	<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
   @vite(['resources/css/frontend/style.css'])
 </head>
 
@@ -61,13 +135,19 @@
 					<div class="nav-outer">
 						<nav class="nav main-menu">
 							<ul class="navigation">
-								<li class="current"><a href="#">About Us</a></li>
+								<li class="current"><a href="#">Home</a></li>
+								<li><a href="#">About Us</a></li>
 								<li><a href="#">Services</a></li>
 								<li><a href="#">Client</a></li>
 								<li><a href="#">Contact us</a></li>
 							</ul>
 						</nav>
 						<!-- Main Menu End-->
+					</div>
+					<div class="outer-box">			
+						<div class="mobile-nav-toggler">
+							<i class="icon fa-solid fa-bars"></i>
+						</div>
 					</div>
 				</div>
 			</div>
@@ -166,7 +246,9 @@
 							</nav><!-- Main Menu End-->
 			
 							<!--Mobile Navigation Toggler-->
-							<div class="mobile-nav-toggler"><span class="icon lnr-icon-bars"></span></div>
+							<div class="mobile-nav-toggler">
+								<i class="icon fa-solid fa-bars text-white"></i>
+							</div>
 						</div>
 					</div>
 				</div>
@@ -258,6 +340,33 @@
 			</div>
 		</section>
 		<!-- End Banner Section -->
+
+		<!-- About Section -->
+		<section class="about-section">
+			<div class="auto-container">
+				<div class="row">
+					<div class="content-column col-lg-6 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms">
+						<div class="sec-title">
+							<h2 class="letters-slide-up text-split">About <span class="color2">Us</span></h2>
+							<h6 class="title">
+								Starting from a common vision, mission and activities as event workers, SILHOUETTE/X was formed as a forum to optimize communication, creativity, totality and work professionalism. Therefore, we can realize the vision and mission of becoming a reliable and trusted partner by always looking for new innovations and upholding professionalism in carrying out your trust.
+							</h6>
+							<span class="icon icon-arrow-down-2"></span>
+							<span class="icon-star2"></span>
+						</div>
+					</div>
+
+					<!-- Image Column -->
+					<div class="image-column col-lg-6 col-md-12 col-sm-12">
+						<div class="inner-column wow fadeInLeft">
+							<figure class="image overlay-anim wow fadeInUp"><img src="{{asset('assets/frontend/images/resource/about-1.jpg')}}" alt=""></figure>
+							<figure class="image-2 wow zoom-in"><img src="{{asset('logo.png')}}" alt=""></figure>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!--Emd About Section -->
 
 		<!-- Services Section Four-->
 		<section class="services-section-four">

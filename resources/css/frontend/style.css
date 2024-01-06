@@ -842,6 +842,8 @@ li {
   font-weight: 700;
   font-size: 12px;
   letter-spacing: 1px;
+  width: 100px;
+  text-align: left;
 }
 
 /*=======================
@@ -857,7 +859,7 @@ Scroll To Top style
   color: #ffffff;
   text-align: center;
   cursor: pointer;
-  background-color: var(--theme-color1);
+  background-color: var(--theme-color2);
   z-index: 100;
   display: none;
   border-radius: 50%;
@@ -6735,7 +6737,7 @@ Section Title
 .about-section .content-column .inner-column {
   position: relative;
   padding-top: 100px;
-  margin-right: -50px;
+  /* margin-right: -50px; */
 }
 
 @media (max-width: 991.98px) {
@@ -6797,25 +6799,34 @@ Section Title
   border-radius: 500px 500px 0 0;
   overflow: hidden;
   margin-bottom: 0;
+  width: 100%;
 }
 
 .about-section .image-column .image img {
   width: 100%;
-  border-radius: 500px 500px 0 0;
+  height: 512px;
+  /* border-radius: 256px 256px 0 0; */
+  object-fit: cover;
+  object-position: top;
 }
 
 .about-section .image-column .image-2 {
   position: absolute;
-  right: 0;
-  bottom: -40px;
-  border-radius: 50%;
-  overflow: hidden;
+  right: 16px;
+  bottom: 10px;
+  /* border-radius: 50%; */
+  /* overflow: hidden; */
   margin-bottom: 0;
+  width: 150px;
 }
 
 @media (max-width: 991.98px) {
-  .about-section .image-column .image-2 {
-    display: none;
+  .about-section {
+    padding: 60px 0 70px;
+  }
+  .about-section h6.title {
+    font-size: 16px;
+    font-weight: 100;
   }
 }
 
@@ -15794,8 +15805,15 @@ Sidebar
 
 @media only screen and (max-width: 768px) {
   .hero-sub-title {
-    font-size: 35px;
-    letter-spacing: 16px;
+    font-size: 30px;
+    letter-spacing: 8px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .hero-sub-title {
+    font-size: 24px;
+    letter-spacing: 6px;
   }
 }
 
@@ -15811,6 +15829,13 @@ Sidebar
   #sub-title {
     margin-top: 24px;
     font-size: 20px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  #sub-title {
+    margin-top: 24px;
+    font-size: 18px;
   }
 }
 

@@ -1,11 +1,11 @@
 {
-    "name": "Silhoette-x",
-    "short_name": "Silhoette-x",
+    "name": "SilhoetteX",
+    "short_name": "SilhoetteX",
     "description": "Event Organizer Bringing Your Ideas to Life Beyond Expectations",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#ffffff",
-    "theme_color": "#000000",
+    "theme_color": "##1a1a1a",
     "icons": [
         {
             "src": "./android-icon-36x36.png",
