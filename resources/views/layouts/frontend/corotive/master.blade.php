@@ -4,7 +4,7 @@
 
 <head>
 	<meta charset="utf-8">
-	<title>Silhouette-X</title>
+	<title>SilhouetteX</title>
 	<!-- Stylesheets -->
 	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css" integrity="sha512-usVBAd66/NpVNfBge19gws2j6JZinnca12rAe2l+d+QkLU9fiG02O1X8Q6hepIpr/EYKZvKx/I9WsnujJuOmBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 	
@@ -18,9 +18,10 @@
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
-
-	<link rel="shortcut icon" href="{{asset('assets/frontend/images/favicon.png')}}" type="image/x-icon">
-	<link rel="icon" href="{{asset('assets/frontend/images/favicon.png')}}" type="image/x-icon">
+	{{-- fontawesome --}}
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<link rel="shortcut icon" href="{{asset('favicon.ico')}}" type="image/x-icon">
+	<link rel="icon" href="{{asset('favicon.ico')}}" type="image/x-icon">
 	
 	<!-- Responsive -->
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -38,7 +39,10 @@
 		<div class="circle-follow"></div> -->
 		
 		<!-- Preloader -->
-		<div class="preloader"></div>
+		<div class="preloader flex-column justify-content-center align-items-center">
+			<img src="{{asset('logo.png')}}" alt="Preloader logo">
+			<h6>Loading...</h6>
+		</div>
 		
 		<!-- Main Header-->
 		<header class="main-header header-style-one">
@@ -46,90 +50,24 @@
 				<!-- Main box -->
 				<div class="main-box">
 					<div class="logo-box">
-						<div class="logo"><a href="index.html"><img src="{{asset('assets/frontend/images/logo.png')}}" alt="" title="Tronis"></a></div>
+						<div class="logo">
+							<a href="{{url('')}}">
+								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="Tronis">
+							</a>
+						</div>
 					</div>
 					
 					<!--Nav Box-->
 					<div class="nav-outer">
 						<nav class="nav main-menu">
 							<ul class="navigation">
-								<li class="current dropdown"><a href="index.html">Home</a>
-									<ul>
-										<li><a href="index.html">Home page 01</a></li>
-										<li><a href="index-2.html">Home page 02</a></li>
-										<li><a href="index-3.html">Home page 03</a></li>
-										<li><a href="index-4.html">Home page 04</a></li>
-										<li class="dropdown"><a href="#">Header Styles</a>
-											<ul>
-												<li><a href="index.html">Header Style One</a></li>
-												<li><a href="index-2.html">Header Style Two</a></li>
-											</ul>
-										</li>
-									</ul>
-								</li>
-								<li class="dropdown"><a href="page-about.html">Pages</a>
-									<ul>
-										<li><a href="page-about.html">About</a></li>
-										<li class="dropdown"><a href="page-team.html">Team</a>
-											<ul>
-												<li><a href="page-team.html">Team Grid</a></li>
-												<li><a href="page-team-details.html">Team Details</a></li>
-											</ul>
-										</li>
-										<li class="dropdown"><a href="shop-products.html">Shop</a>
-											<ul>
-												<li><a href="shop-products.html">Products</a></li>
-												<li><a href="shop-products-sidebar.html">Products with Sidebar</a></li>
-												<li><a href="shop-product-details.html">Product Details</a></li>
-												<li><a href="shop-cart.html">Cart</a></li>
-												<li><a href="shop-checkout.html">Checkout</a></li>
-											</ul>
-										</li>
-										<li><a href="page-testimonial.html">Testimonial</a></li>
-										<li><a href="page-pricing.html">Pricing</a></li>
-										<li><a href="page-faq.html">FAQ</a></li>
-										<li><a href="page-404.html">Page 404</a></li>
-									</ul>
-								</li>
-								<li class="dropdown"><a href="page-services.html">Services</a>
-									<ul>
-										<li><a href="page-services.html">Services Grid</a></li>
-										<li><a href="page-service-details.html">Service Details</a></li>
-									</ul>
-								</li>
-								<li class="dropdown"><a href="page-projects.html">Portfolio</a>
-									<ul>
-										<li><a href="page-projects.html">Portfolio List</a></li>
-										<li><a href="page-projects-grid.html">Portfolio Grid</a></li>
-										<li><a href="page-project-details.html">Portfolio Details</a></li>
-									</ul>
-								</li>
-								<li class="dropdown"><a href="news-grid.html">News</a>
-									<ul>
-										<li><a href="news-grid.html">News Grid</a></li>
-										<li><a href="news-details.html">News Details</a></li>
-									</ul>
-								</li>
-								<li><a href="page-contact.html">Contact</a></li>
+								<li class="current"><a href="#">About Us</a></li>
+								<li><a href="#">Services</a></li>
+								<li><a href="#">Client</a></li>
+								<li><a href="#">Contact us</a></li>
 							</ul>
 						</nav>
 						<!-- Main Menu End-->
-					</div>
-
-				
-					<div class="outer-box">
-						<button class="ui-btn ui-btn clink search-btn mx-0">
-							<span class="icon lnr lnr-icon-search"></span>
-						</button>
-
-						<a href="#" class="ui-btn ui-btn clink">
-							<span class="icon lnr lnr-icon-cart"></span>
-						</a>
-						
-						<a href="page-contact.html" class="theme-btn btn-style-one"><span class="btn-title">Get in Touch</span></a>
-						
-						<!-- Mobile Nav toggler -->
-						<div class="mobile-nav-toggler"><span class="icon lnr-icon-bars"></span></div>
 					</div>
 				</div>
 			</div>
@@ -141,7 +79,11 @@
 				<!--Here Menu Will Come Automatically Via Javascript / Same Menu as in Header-->
 				<nav class="menu-box">
 					<div class="upper-box">
-						<div class="nav-logo"><a href="index.html"><img src="{{asset('assets/frontend/images/logo.png')}}" alt="" title=""></a></div>
+						<div class="nav-logo">
+							<a href="{{url('')}}">
+								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="">
+							</a>
+						</div>
 						<div class="close-btn"><i class="icon fa fa-times"></i></div>
 					</div>
 			
@@ -207,7 +149,9 @@
 					<div class="inner-container">
 						<!--Logo-->
 						<div class="logo">
-							<a href="index.html" title=""><img src="{{asset('assets/frontend/images/logo.png')}}" alt="" title=""></a>
+							<a href="{{url('')}}" title="">
+								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="">
+							</a>
 						</div>
 			
 						<!--Right Col-->
@@ -237,7 +181,9 @@
 		<section class="hidden-bar">
 			<div class="inner-box">
 				<div class="upper-box">
-					<div class="nav-logo"><a href="index.html"><img src="{{asset('assets/frontend/images/logo.png')}}" alt="" title=""></a></div>
+					<div class="nav-logo"><a href="{{url('')}}">
+						<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title=""></a>
+					</div>
 					<div class="close-btn"><i class="icon fa fa-times"></i></div>
 				</div>
 
@@ -290,7 +236,7 @@
 			<div class="auto-container custom">
 				<div class="content-box">
 					<h1 class="title-anim">
-						<span class="line-1">Silhoette-<span class="text-danger">X</span></span>
+						<span class="line-1">Silhouette<span class="text-danger">X</span></span>
 					</h1>
 					<h2 class="hero-sub-title wow fadeInLeft" data-wow-delay="1500ms">EVENT ORGANIZER</h2>
 					<span class="sub-title wow fadeInUp text-warning" data-wow-delay="1500ms" id="sub-title">Bringing Your Ideas to Life <br>Beyond Expectations</span>
@@ -971,6 +917,9 @@
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.2/gsap.min.js" integrity="sha512-gsEItzcNkWxfxHjr4BaEZAd9YuRWYjxnj7c/yukcZ0/nWehUb5TjJNyyv1ApCU2DFH/qgw+stFZHPOKnoQnIuQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js" integrity="sha512-Eak/29OTpb36LLo2r47IpVzPBLXnAMPAVypbSZiZ4Qkf8p/7S/XRG5xp7OKWPPYfJT6metI+IORkR5G8F900+g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+	{{-- fontawesome --}}
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" integrity="sha512-GWzVrcGlo0TxTRvz9ttioyYJ+Wwk9Ck0G81D+eO63BaqHaJ3YZX9wuqjwgfcV/MrB2PhaVX9DkYVhbFpStnqpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="{{asset('assets/frontend/js/SplitText.min.js')}}"></script>
   <script src="{{asset('assets/frontend/js/ScrollTrigger.min.js')}}"></script>
   <script src="{{asset('assets/frontend/js/splitType.js')}}"></script>

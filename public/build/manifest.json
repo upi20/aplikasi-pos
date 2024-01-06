@@ -15,25 +15,25 @@
     "src": "resources/css/app.css"
   },
   "resources/css/frontend/style.css": {
-    "file": "assets/style-60371a5b.css",
+    "file": "assets/style-8cd9de8c.css",
     "isEntry": true,
     "src": "resources/css/frontend/style.css"
   },
   "resources/css/images/icons/cat-1-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-2-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-3-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-4-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/counter-bg.png": {
     "file": "assets/counter-bg-fd471abb.png",
@@ -169,7 +169,7 @@
   },
   "resources/css/images/icons/pattern-8.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/pattern-8.jpg": {
     "file": "assets/pattern-8-bef324d9.jpg",
@@ -185,7 +185,7 @@
   },
   "resources/css/images/icons/shape-7.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/shape.png": {
     "file": "assets/shape-f7332336.png",
@@ -194,14 +194,6 @@
   "resources/css/images/icons/underline.png": {
     "file": "assets/underline-4d4db5af.png",
     "src": "resources/css/images/icons/underline.png"
-  },
-  "resources/css/images/logo-3.png": {
-    "file": "assets/logo-3-c553c7b2.png",
-    "src": "resources/css/images/logo-3.png"
-  },
-  "resources/css/images/logo.png": {
-    "file": "assets/logo-be79647f.png",
-    "src": "resources/css/images/logo.png"
   },
   "resources/css/images/main-slider/icon-star.png": {
     "file": "assets/icon-star-79f5db6e.png",
