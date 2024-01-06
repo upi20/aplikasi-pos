@@ -14,15 +14,206 @@
     "isEntry": true,
     "src": "resources/css/app.css"
   },
-  "resources/css/frontend/layout.css": {
-    "file": "assets/layout-0dac32d3.css",
-    "isEntry": true,
-    "src": "resources/css/frontend/layout.css"
-  },
   "resources/css/frontend/style.css": {
-    "file": "assets/style-d2dcb552.css",
+    "file": "assets/style-60371a5b.css",
     "isEntry": true,
     "src": "resources/css/frontend/style.css"
+  },
+  "resources/css/images/icons/cat-1-bg.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/cat-2-bg.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/cat-3-bg.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/cat-4-bg.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/counter-bg.png": {
+    "file": "assets/counter-bg-fd471abb.png",
+    "src": "resources/css/images/icons/counter-bg.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-2.png": {
+    "file": "assets/icon-arrow-down-2-cbc5b119.png",
+    "src": "resources/css/images/icons/icon-arrow-down-2.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-3.png": {
+    "file": "assets/icon-arrow-down-3-99cd16ae.png",
+    "src": "resources/css/images/icons/icon-arrow-down-3.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-right-2.png": {
+    "file": "assets/icon-arrow-down-right-2-32ff2853.png",
+    "src": "resources/css/images/icons/icon-arrow-down-right-2.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-right-3.png": {
+    "file": "assets/icon-arrow-down-right-3-23232690.png",
+    "src": "resources/css/images/icons/icon-arrow-down-right-3.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-right-4.png": {
+    "file": "assets/icon-arrow-down-right-4-cb1fa29b.png",
+    "src": "resources/css/images/icons/icon-arrow-down-right-4.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-right-5.png": {
+    "file": "assets/icon-arrow-down-right-5-46062858.png",
+    "src": "resources/css/images/icons/icon-arrow-down-right-5.png"
+  },
+  "resources/css/images/icons/icon-arrow-down-right.png": {
+    "file": "assets/icon-arrow-down-right-3c0748a1.png",
+    "src": "resources/css/images/icons/icon-arrow-down-right.png"
+  },
+  "resources/css/images/icons/icon-arrow-down.png": {
+    "file": "assets/icon-arrow-down-56715084.png",
+    "src": "resources/css/images/icons/icon-arrow-down.png"
+  },
+  "resources/css/images/icons/icon-arrow-up-right.png": {
+    "file": "assets/icon-arrow-up-right-f69144aa.png",
+    "src": "resources/css/images/icons/icon-arrow-up-right.png"
+  },
+  "resources/css/images/icons/icon-square.jpg": {
+    "file": "assets/icon-square-2048c5e7.jpg",
+    "src": "resources/css/images/icons/icon-square.jpg"
+  },
+  "resources/css/images/icons/icon-star.png": {
+    "file": "assets/icon-star-64aef8e9.png",
+    "src": "resources/css/images/icons/icon-star.png"
+  },
+  "resources/css/images/icons/icon-star2.png": {
+    "file": "assets/icon-star2-7b5adc0f.png",
+    "src": "resources/css/images/icons/icon-star2.png"
+  },
+  "resources/css/images/icons/icon-star3.png": {
+    "file": "assets/icon-star3-7faab246.png",
+    "src": "resources/css/images/icons/icon-star3.png"
+  },
+  "resources/css/images/icons/pattern-1.png": {
+    "file": "assets/pattern-1-cd932d6c.png",
+    "src": "resources/css/images/icons/pattern-1.png"
+  },
+  "resources/css/images/icons/pattern-10.jpg": {
+    "file": "assets/pattern-10-29c12486.jpg",
+    "src": "resources/css/images/icons/pattern-10.jpg"
+  },
+  "resources/css/images/icons/pattern-11.png": {
+    "file": "assets/pattern-11-22231bee.png",
+    "src": "resources/css/images/icons/pattern-11.png"
+  },
+  "resources/css/images/icons/pattern-12.jpg": {
+    "file": "assets/pattern-12-94b02f19.jpg",
+    "src": "resources/css/images/icons/pattern-12.jpg"
+  },
+  "resources/css/images/icons/pattern-13.png": {
+    "file": "assets/pattern-13-ebae6322.png",
+    "src": "resources/css/images/icons/pattern-13.png"
+  },
+  "resources/css/images/icons/pattern-14.png": {
+    "file": "assets/pattern-14-440d810e.png",
+    "src": "resources/css/images/icons/pattern-14.png"
+  },
+  "resources/css/images/icons/pattern-15.jpg": {
+    "file": "assets/pattern-15-3533a05f.jpg",
+    "src": "resources/css/images/icons/pattern-15.jpg"
+  },
+  "resources/css/images/icons/pattern-16.jpg": {
+    "file": "assets/pattern-16-357fa126.jpg",
+    "src": "resources/css/images/icons/pattern-16.jpg"
+  },
+  "resources/css/images/icons/pattern-17.png": {
+    "file": "assets/pattern-17-5e86d274.png",
+    "src": "resources/css/images/icons/pattern-17.png"
+  },
+  "resources/css/images/icons/pattern-18.png": {
+    "file": "assets/pattern-18-87825dda.png",
+    "src": "resources/css/images/icons/pattern-18.png"
+  },
+  "resources/css/images/icons/pattern-19.png": {
+    "file": "assets/pattern-19-5e28010f.png",
+    "src": "resources/css/images/icons/pattern-19.png"
+  },
+  "resources/css/images/icons/pattern-2.png": {
+    "file": "assets/pattern-2-2e116e49.png",
+    "src": "resources/css/images/icons/pattern-2.png"
+  },
+  "resources/css/images/icons/pattern-20.png": {
+    "file": "assets/pattern-20-879ad7ba.png",
+    "src": "resources/css/images/icons/pattern-20.png"
+  },
+  "resources/css/images/icons/pattern-21.png": {
+    "file": "assets/pattern-21-d48d3733.png",
+    "src": "resources/css/images/icons/pattern-21.png"
+  },
+  "resources/css/images/icons/pattern-3.png": {
+    "file": "assets/pattern-3-b1f7a02d.png",
+    "src": "resources/css/images/icons/pattern-3.png"
+  },
+  "resources/css/images/icons/pattern-4.jpg": {
+    "file": "assets/pattern-4-24a12eea.jpg",
+    "src": "resources/css/images/icons/pattern-4.jpg"
+  },
+  "resources/css/images/icons/pattern-5.png": {
+    "file": "assets/pattern-5-3d6c148c.png",
+    "src": "resources/css/images/icons/pattern-5.png"
+  },
+  "resources/css/images/icons/pattern-6.png": {
+    "file": "assets/pattern-6-b07eadc6.png",
+    "src": "resources/css/images/icons/pattern-6.png"
+  },
+  "resources/css/images/icons/pattern-7.png": {
+    "file": "assets/pattern-7-558a9521.png",
+    "src": "resources/css/images/icons/pattern-7.png"
+  },
+  "resources/css/images/icons/pattern-8.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/pattern-8.jpg": {
+    "file": "assets/pattern-8-bef324d9.jpg",
+    "src": "resources/css/images/icons/pattern-8.jpg"
+  },
+  "resources/css/images/icons/pattern-9.jpg": {
+    "file": "assets/pattern-9-4348c2fb.jpg",
+    "src": "resources/css/images/icons/pattern-9.jpg"
+  },
+  "resources/css/images/icons/pricing-bg.png": {
+    "file": "assets/pricing-bg-b3223be4.png",
+    "src": "resources/css/images/icons/pricing-bg.png"
+  },
+  "resources/css/images/icons/shape-7.html": {
+    "file": "assets/shape-7-5dc1ae0b.html",
+    "src": "resources/css/images/icons/pattern-8.html"
+  },
+  "resources/css/images/icons/shape.png": {
+    "file": "assets/shape-f7332336.png",
+    "src": "resources/css/images/icons/shape.png"
+  },
+  "resources/css/images/icons/underline.png": {
+    "file": "assets/underline-4d4db5af.png",
+    "src": "resources/css/images/icons/underline.png"
+  },
+  "resources/css/images/logo-3.png": {
+    "file": "assets/logo-3-c553c7b2.png",
+    "src": "resources/css/images/logo-3.png"
+  },
+  "resources/css/images/logo.png": {
+    "file": "assets/logo-be79647f.png",
+    "src": "resources/css/images/logo.png"
+  },
+  "resources/css/images/main-slider/icon-star.png": {
+    "file": "assets/icon-star-79f5db6e.png",
+    "src": "resources/css/images/main-slider/icon-star.png"
+  },
+  "resources/css/images/main-slider/shadow.png": {
+    "file": "assets/shadow-7155e57c.png",
+    "src": "resources/css/images/main-slider/shadow.png"
+  },
+  "resources/css/images/main-slider/shape.png": {
+    "file": "assets/shape-7ac6e44d.png",
+    "src": "resources/css/images/main-slider/shape.png"
   },
   "resources/font/summernote.eot": {
     "file": "assets/summernote-e0e54acd.eot",
@@ -44,5 +235,10 @@
     "file": "assets/app-a6d2e222.js",
     "isEntry": true,
     "src": "resources/js/app.js"
+  },
+  "resources/js/frontend/script.js": {
+    "file": "assets/script-71d3a237.js",
+    "isEntry": true,
+    "src": "resources/js/frontend/script.js"
   }
 }

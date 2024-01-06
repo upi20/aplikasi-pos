@@ -10,7 +10,8 @@ export default defineConfig({
         'resources/css/_c3-chart.scss',
         'resources/js/app.js',
         'resources/css/frontend/style.css',
-        'resources/css/frontend/layout.css',
+
+        'resources/js/frontend/script.js',
       ],
       refresh: [
         'resources/**',
