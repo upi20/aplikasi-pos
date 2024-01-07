@@ -4141,7 +4141,7 @@ Section Title
 .sec-title .text {
   font-size: 16px;
   line-height: 30px;
-  margin-top: 50px;
+  /* margin-top: 50px; */
 }
 
 @media only screen and (max-width: 1400px) {
@@ -4151,9 +4151,9 @@ Section Title
 }
 
 @media (max-width: 1199.98px) {
-  .sec-title .text {
+  /* .sec-title .text {
     margin-top: 30px;
-  }
+  } */
 }
 
 .sec-title .icon-arrow-down-2 {
@@ -5276,7 +5276,7 @@ Section Title
 @media (max-width: 1399.98px) {
   .project-section-two .sec-title .text {
     margin-left: 0;
-    margin-top: 20px;
+    /* margin-top: 20px; */
     margin-bottom: 30px;
   }
 }
