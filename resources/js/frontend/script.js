@@ -9,6 +9,10 @@ var THEMEMASCOT = {};
 		}
 	}
 
+	if ($('.filter-list').length) {
+		$('.filter-list').mixItUp({});
+	}
+
 	// nav position
 	const navMenuItem = $('.nav-menu-item').map((i, e) => {
 		return $(e).find('a').data('name');

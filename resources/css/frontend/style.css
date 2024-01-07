@@ -5369,7 +5369,7 @@ Section Title
 
 .project-section-two .mixitup-gallery .filter-btns .filter:hover,
 .project-section-two .mixitup-gallery .filter-btns .filter.active {
-  color: #181818;
+  color: white;
 }
 
 .project-section-two .mixitup-gallery .filter-btns .filter:hover:before,
@@ -5381,6 +5381,12 @@ Section Title
 .project-block-two {
   position: relative;
   margin-bottom: 60px;
+}
+
+.project-block-two .image-box{
+  background-color: #000;
+  padding: 8px;
+  border-radius: 4px;
 }
 
 .project-block-two.mix {
@@ -15868,4 +15874,14 @@ Sidebar
 img.logo-jes {
   display: inline-block;
   max-height: 70px;
+}
+
+.image-clients {
+  width: 100%;
+}
+
+.image-clients img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
 }

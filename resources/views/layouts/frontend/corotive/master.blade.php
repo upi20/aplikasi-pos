@@ -145,7 +145,10 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 									<a href="#services" class="scroll-to-target" data-offset="-70" data-name="services" data-target="#services">Services</a>
 								</li>
 								<li class="nav-menu-item">
-									<a href="javascript:void(0)" class="scroll-to-target" data-offset="-70" data-name="" data-target="">Client</a>
+									<a href="#client" class="scroll-to-target" data-offset="-70" data-name="client" data-target="#client">Client</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="#project" class="scroll-to-target" data-offset="-70" data-name="project" data-target="#project">Project</a>
 								</li>
 								<li class="nav-menu-item">
 									<a href="#article" class="scroll-to-target" data-offset="-60" data-name="article" data-target="#article">Article</a>
@@ -356,6 +359,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 
 		<!-- About Section -->
 		<section class="about-section" id="aobut-us">
+			<div class="bg bg-pattern-13"></div>
 			<div class="auto-container">
 				<div class="row">
 					<div class="content-column col-lg-6 col-md-12 col-sm-12 order-2">
@@ -383,6 +387,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 
 		<!-- Services Section-->
 		<section class="services-section" id="services">
+			<div class="bg bg-pattern-15"></div>
 			<div class="auto-container">
 				<div class="sec-title">
 					<div class="row">
@@ -455,398 +460,274 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		</section>
 		<!-- End Services Section-->
 
-		<!-- Awards Section -->
-		<section class="awards-section style-two pt-0">
+		<!-- Services Section-->
+		<section class="services-section" id="client">
+			<div class="auto-container">
+				<div class="sec-title mb-15">
+					<div class="row">
+						<div class="col-lg-6 col-md-6">
+							<h2 class="words-rotate-in text-split">Our <span class="color1">Clients</span></h2>
+						</div>
+						<div class="col-lg-6 col-md-6 d-flex justify-content-end wow fadeInRight" data-wow-delay="600ms">
+							<div class="text">Building Trust, Creating Experiences: <br>Your Events, Our Commitment.</div>
+						</div>
+					</div>
+				</div>
+				<figure class="image-clients">
+					<!-- sm -->
+					<img class="d-block md-none" src="{{asset('assets/client-list.png')}}" alt="Client Small">
+					<!-- md -->
+					<img class="d-none md-block lg-none" src="{{asset('assets/client-list.png')}}" alt="Client Medium">
+					<!-- lg -->
+					<img class="d-none md-none lg-block xl-none" src="{{asset('assets/client-list.png')}}" alt="Client Large">
+					<!-- xl -->
+					<img class="d-none md-none lg-none xl-block xxl-none" src="{{asset('assets/client-list.png')}}" alt="Client Extra large">
+					<!-- xl -->
+					<img class="d-none md-none lg-none xl-none xxl-block" src="{{asset('assets/client-list.png')}}" alt="Client Extra extra large">
+				</figure>
+			</div>
+		</section>
+		<!-- End Services Section-->
+	
+		<!-- Project Section -->
+		<section class="project-section-two pt-60" id="project">
 			<div class="bg bg-pattern-13"></div>
-			<!-- Marquee -->
-			<div class="marquee">
-				<div class="marquee-group">
-					<div class="text">awards <span class="color1">&amp;</span> achievements </div> &nbsp;
-				</div>
-				<div aria-hidden="true" class="marquee-group">
-					<div class="text">awards <span class="color1">&amp;</span> achievements </div> &nbsp;
-				</div>
-			</div>
-
-			<div class="auto-container">
-				<div class="row">
-					<!-- Umage column -->
-					<div class="image-column col-lg-5 col-md-12 col-sm-12">
-						<div class="inner-column">
-							<div class="text">Duis aute lorem ipsum is simply free text available in the market reprehen.</div>
-							<figure class="image"><img src="{{asset('assets/frontend/images/resource/award.png')}}" alt=""></figure>
-							<span class="circles"></span>
-						</div>
-					</div>
-
-					<!-- Content column -->
-					<div class="content-column col-lg-7 col-md-12 col-sm-12">
-						<div class="inner-column">
-							<ul class="awards-list">
-								<li class="award-block">
-									<span class="count">x2</span>
-									<h6 class="title">Awwwards Interior <br>Excellence</h6>
-									<span class="date">2018</span>
-									<a href="#" class="plus-icon"><i class="fal fa-plus"></i></a>
-								</li>
-
-								<li class="award-block">
-									<span class="count">x2</span>
-									<h6 class="title">FWA, <br>Site of the Day</h6>
-									<span class="date">2019</span>
-									<a href="#" class="plus-icon"><i class="fal fa-plus"></i></a>
-								</li>
-
-								<li class="award-block">
-									<span class="count">x2</span>
-									<h6 class="title">Creative Agencies<br>Worldwide</h6>
-									<span class="date">2020</span>
-									<a href="#" class="plus-icon"><i class="fal fa-plus"></i></a>
-								</li>
-
-								<li class="award-block">
-									<span class="count">x2</span>
-									<h6 class="title">Awesome <br>business models</h6>
-									<span class="date">2022</span>
-									<a href="#" class="plus-icon"><i class="fal fa-plus"></i></a>
-								</li>
-							</ul>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<!--End Awards Section -->
-
-		<!-- Project Section Three -->
-		<section class="project-section-three">
-			<span class="devider"></span>
 			<div class="auto-container">
 				<div class="sec-title">
 					<div class="row">
-						<div class="col-xl-7">
-							<h1 class="letters-slide-up text-split">Our selected projects</h1>
-						</div>
-						<div class="col-xl-5">
-							<span class="icon icon-arrow-down-2"></span>
-							<div class="text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit sed diam nonummy nibh euismod
-								tincidunt ut laoreet dolore magna aliquam erat volutpat.</div>
+						<div class="col-lg-6">
+							<h2 class="words-rotate-in text-split">Our <span class="color1">Project</span></h2>
 						</div>
 					</div>
 				</div>
-			</div>
-
-			<div class="outer-box">
-				<!-- Swiper -->
-				<div class="row g-0">
-
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-3 col-lg-6 col-md-6 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-1.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+				<!--MixitUp Galery-->
+				<div class="mixitup-gallery">
+					<!--Filter-->
+					<div class="filters">
+						<ul class="filter-btns">
+							<li class="active filter clink" data-role="button" data-filter="all">SHOW ALL</li>
+							<li class="filter clink" data-role="button" data-filter=".djarum">Djarum</li>
+							<li class="filter clink" data-role="button" data-filter=".tri">3 Tri</li>
+							<li class="filter clink" data-role="button" data-filter=".trans7">Trans 7</li>
+							<li class="filter clink" data-role="button" data-filter=".net">NET.</li>
+							<li class="filter clink" data-role="button" data-filter=".kawasaki">Kawasaki</li>
+							<li class="filter clink" data-role="button" data-filter=".kemenkopukm">KEMENKOPUKM</li>
+							<li class="filter clink" data-role="button" data-filter=".other">Other</li>
+						</ul>
+					</div>    
+					
+					@php
+						$client_col = " col-md-6 col-sm-12";
+					@endphp
+					<div class="filter-list row">
+						{{-- djarum --}}
+						<div class="project-block-two mix all djarum {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/djarum-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/djarum-1.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
-
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-3 col-lg-6 col-md-6 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-2.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+						<div class="project-block-two mix djarum {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/djarum-2.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/djarum-2.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
-
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-6 col-lg-12 col-md-12 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-3.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+						
+						{{-- tri --}}
+						<div class="project-block-two mix all tri {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/tri-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/tri-1.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
-
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-6 col-lg-12 col-md-12 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-4.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+						<div class="project-block-two mix tri {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/tri-2.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/tri-2.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
-
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-3 col-lg-6 col-md-6 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-5.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+						<div class="project-block-two mix tri {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/tri-3.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/tri-3.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
 
-					<!-- Project Block Three-->
-					<div class="project-block-three col-xl-3 col-lg-6 col-md-6 col-sm-12">
-						<div class="inner-box">
-							<div class="image-box">
-								<figure class="image"><a href="#"><img src="{{asset('assets/frontend/images/resource/project3-6.jpg')}}" alt=""></a></figure>
-								<div class="overlay-content">
-									<span class="cat">graphic design</span>
-									<h3 class="title"><a href="page-project-details.html">Modern Villa</a></h3>
+						{{-- trans7 --}}
+						<div class="project-block-two mix all trans7 {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/trans7-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/trans7-1.png')}}" alt="">
+										</a>
+									</figure>
 								</div>
 							</div>
 						</div>
-					</div>
+						<div class="project-block-two mix trans7 {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/trans7-2.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/trans7-2.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
 
+						{{-- net --}}
+						<div class="project-block-two mix all net {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/net-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/net-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+
+						{{-- kawasaki --}}
+						<div class="project-block-two mix all kawasaki {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/kawasaki-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/kawasaki-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix kawasaki {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/kawasaki-2.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/kawasaki-2.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+
+						{{-- kemenkopukm --}}
+						<div class="project-block-two mix all kemenkopukm {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/kemenkopukm-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/kemenkopukm-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix kemenkopukm {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/kemenkopukm-2.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/kemenkopukm-2.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						
+						{{-- other --}}
+						<div class="project-block-two mix other {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/pouyen-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/pouyen-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix other {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/bayer-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/bayer-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix other {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/harris-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/harris-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix other {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/showa-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/showa-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<div class="project-block-two mix other {{$client_col}}">
+							<div class="inner-box">
+								<div class="image-box">
+									<figure class="image">
+										<a href="{{asset('assets/projects/galenium-1.png')}}" class="lightbox-image" data-fancybox="gallery">
+											<img src="{{asset('assets/projects/galenium-1.png')}}" alt="">
+										</a>
+									</figure>
+								</div>
+							</div>
+						</div>
+
+					</div>
 				</div>
 			</div>
 		</section>
-		<!--End Project Section Three -->
+		<!--End Project Section -->
 
-		<!-- Team Section -->
-		<section class="team-section style-two">
-			<div class="bg bg-pattern-14"></div>
-			<div class="auto-container">
-				<div class="sec-title">
-					<span class="icon-arrow-down-3"></span>
-					<span class="icon icon-star2"></span>
-					<h1>
-						<span class="line-1">Expert</span>
-						<span class="line-2">People</span>
-					</h1>
-					<div class="text">Duis aute lorem ipsum is simply free text available in biggest agencies and brands because
-						they trust our expertise the market reprehen.</div>
-				</div>
-
-
-				<div class="outer-box">
-					<div class="row">
-						<!-- Team block -->
-						<div class="team-block col-lg-3 col-md-6 col-sm-12 wow fadeInUp">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image"><a href="page-team-details.html"><img src="{{asset('assets/frontend/images/resource/team-1.jpg')}}" alt=""></a></figure>
-									<div class="social-links">
-										<a href="#"><i class="fab fa-twitter"></i></a>
-										<a href="#"><i class="fab fa-facebook"></i></a>
-										<a href="#"><i class="fab fa-pinterest-p"></i></a>
-										<a href="#"><i class="fab fa-instagram"></i></a>
-									</div>
-									<span class="share-icon fa fa-share-alt"></span>
-									<a href="mailto:company@mail.com" class="mail-icon"><i class="fa fa-envelope"></i></a>
-								</div>
-								<div class="info-box">
-									<h6 class="name"><a href="page-team-details.html">Mike Hardson</a></h6>
-									<span class="designation">Designer</span>
-								</div>
-							</div>
-						</div>
-
-						<!-- Team block -->
-						<div class="team-block col-lg-3 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="400ms">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image"><a href="page-team-details.html"><img src="{{asset('assets/frontend/images/resource/team-2.jpg')}}"
-												alt=""></a></figure>
-									<div class="social-links">
-										<a href="#"><i class="fab fa-twitter"></i></a>
-										<a href="#"><i class="fab fa-facebook"></i></a>
-										<a href="#"><i class="fab fa-pinterest-p"></i></a>
-										<a href="#"><i class="fab fa-instagram"></i></a>
-									</div>
-									<span class="share-icon fa fa-share-alt"></span>
-									<a href="mailto:company@mail.com" class="mail-icon"><i class="fa fa-envelope"></i></a>
-								</div>
-								<div class="info-box">
-									<h6 class="name"><a href="page-team-details.html">Sarah albert</a></h6>
-									<span class="designation">Designer</span>
-								</div>
-							</div>
-						</div>
-
-						<!-- Team block -->
-						<div class="team-block col-lg-3 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="800ms">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image"><a href="page-team-details.html"><img src="{{asset('assets/frontend/images/resource/team-3.jpg')}}"
-												alt=""></a></figure>
-									<div class="social-links">
-										<a href="#"><i class="fab fa-twitter"></i></a>
-										<a href="#"><i class="fab fa-facebook"></i></a>
-										<a href="#"><i class="fab fa-pinterest-p"></i></a>
-										<a href="#"><i class="fab fa-instagram"></i></a>
-									</div>
-									<span class="share-icon fa fa-share-alt"></span>
-									<a href="mailto:company@mail.com" class="mail-icon"><i class="fa fa-envelope"></i></a>
-								</div>
-								<div class="info-box">
-									<h6 class="name"><a href="page-team-details.html">michale smith</a></h6>
-									<span class="designation">Designer</span>
-								</div>
-							</div>
-						</div>
-
-						<!-- Team block -->
-						<div class="team-block col-lg-3 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="1200ms">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image"><a href="page-team-details.html"><img src="{{asset('assets/frontend/images/resource/team-4.jpg')}}"
-												alt=""></a></figure>
-									<div class="social-links">
-										<a href="#"><i class="fab fa-twitter"></i></a>
-										<a href="#"><i class="fab fa-facebook"></i></a>
-										<a href="#"><i class="fab fa-pinterest-p"></i></a>
-										<a href="#"><i class="fab fa-instagram"></i></a>
-									</div>
-									<span class="share-icon fa fa-share-alt"></span>
-									<a href="mailto:company@mail.com" class="mail-icon"><i class="fa fa-envelope"></i></a>
-								</div>
-								<div class="info-box">
-									<h6 class="name"><a href="page-team-details.html">Aleesha brown</a></h6>
-									<span class="designation">Designer</span>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<!-- End Team Section -->
-
-		<!-- Pricing Sectioin Two -->
-		<section class="pricing-section-two">
-			<hr class="devider">
-			<div class="bg bg-pattern-6"></div>
-
-			<div class="auto-container">
-				<div class="sec-title">
-					<div class="row">
-						<div class="col-xl-7">
-							<h1 class="letters-slide-up text-split">Our Pricing <br>Plans</h1>
-						</div>
-						<div class="col-xl-5">
-							<span class="icon icon-arrow-down-2 mt-0"></span>
-							<div class="text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit sed diam nonummy nibh euismod
-								tincidunt ut laoreet dolore magna aliquam erat volutpat.</div>
-						</div>
-					</div>
-				</div>
-
-				<div class="row">
-					<!-- Pricing block Two -->
-					<div class="pricing-block-two col-lg-4 col-md-6 col-sm-12">
-						<div class="inner-box">
-							<div class="price-box">
-								<div class="price"><sup>$</sup>69</div>
-								<span class="duration"> / Monthly</span>
-							</div>
-							<h6 class="title">Small Business</h6>
-							<div class="features-box">
-								<ul class="features">
-									<li>3D Visualization</li>
-									<li>Planning Solution</li>
-									<li>Selection of Materials</li>
-									<li>10 Construction Drawings</li>
-								</ul>
-							</div>
-							<div class="btn-box">
-								<a href="page-pricing.html" class="theme-btn btn-style-two"><span class="btn-title">Select
-										Now</span></a>
-							</div>
-						</div>
-					</div>
-
-					<!-- Pricing block Two -->
-					<div class="pricing-block-two tagged col-lg-4 col-md-6 col-sm-12" data-wow-delay="300ms">
-						<div class="inner-box">
-							<div class="price-box">
-								<div class="price"><sup>$</sup>89</div>
-								<span class="duration">Monthly</span>
-							</div>
-							<h6 class="title">Large Business</h6>
-							<div class="features-box">
-								<ul class="features">
-									<li>3D Visualization</li>
-									<li>Planning Solution</li>
-									<li>Selection of Materials</li>
-									<li>10 Construction Drawings</li>
-								</ul>
-							</div>
-							<div class="btn-box">
-								<a href="page-pricing.html" class="theme-btn btn-style-two"><span class="btn-title">Select
-										Now</span></a>
-							</div>
-						</div>
-					</div>
-
-					<!-- Pricing block Two -->
-					<div class="pricing-block-two col-lg-4 col-md-6 col-sm-12" data-wow-delay="900ms">
-						<div class="inner-box">
-							<div class="price-box">
-								<div class="price"><sup>$</sup>79</div>
-								<span class="duration">Monthly</span>
-							</div>
-							<h6 class="title">Medium Business</h6>
-							<div class="features-box">
-								<ul class="features">
-									<li>3D Visualization</li>
-									<li>Planning Solution</li>
-									<li>Selection of Materials</li>
-									<li>10 Construction Drawings</li>
-								</ul>
-							</div>
-							<div class="btn-box">
-								<a href="page-pricing.html" class="theme-btn btn-style-two"><span class="btn-title">Select
-										Now</span></a>
-							</div>
-						</div>
-					</div>
-				</div>
-
-			</div>
-		</section>
-		<!-- End Pricing Section Two -->
-
-		<!-- Clients Section -->
-		<section class="clients-section">
-			<div class="auto-container">
-				<!-- Sponsors Outer -->
-				<div class="sponsors-outer">
-					<div class="text">1K+ Brands Trust Us</div>
-					<!--clients carousel-->
-					<ul class="clients-carousel owl-carousel owl-theme">
-						<li class="client-block"> <a href="#"><img src="{{asset('assets/frontend/images/clients/1.png')}}" alt=""></a></li>
-						<li class="client-block"> <a href="#"><img src="{{asset('assets/frontend/images/clients/2.png')}}" alt=""></a></li>
-						<li class="client-block"> <a href="#"><img src="{{asset('assets/frontend/images/clients/3.png')}}" alt=""></a></li>
-						<li class="client-block"> <a href="#"><img src="{{asset('assets/frontend/images/clients/4.png')}}" alt=""></a></li>
-						<li class="client-block"> <a href="#"><img src="{{asset('assets/frontend/images/clients/5.png')}}" alt=""></a></li>
-					</ul>
-				</div>
-			</div>
-		</section>
-		<!--End Clients Section -->
-
-		<!-- Video Section -->
+		{{-- <!-- Video Section -->
 		<section class="video-section style-two">
 			<div class="bg bg-image" style="background-image: url({{asset('assets/frontend/images/background/2.jpg')}})"></div>
 			<div class="auto-container">
@@ -859,9 +740,9 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 				</div>
 			</div>
 		</section>
-		<!--Emd Video Section -->
+		<!--Emd Video Section --> --}}
 
-		<!-- Marquee Section -->
+		{{-- <!-- Marquee Section -->
 		<div class="marquee-section style-two">
 			<div class="marquee">
 				<div class="marquee-group">
@@ -881,7 +762,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 				</div>
 			</div>
 		</div>
-		<!-- End Marquee Section -->
+		<!-- End Marquee Section --> --}}
 
 		<!-- News Section -->
 		<section class="news-section style-two" id="article">
@@ -1041,6 +922,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
   <script src="{{asset('assets/frontend/js/ScrollTrigger.min.js')}}"></script>
   <script src="{{asset('assets/frontend/js/splitType.js')}}"></script>
   <script src="{{asset('assets/frontend/js/appear.js')}}"></script>
+  <script src="{{asset('assets/frontend/js/mixitup.js')}}"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js" integrity="sha512-2ImtlRlf2VVmiGZsjm9bEyhjGW4dU7B6TNwh/hx/iSByxNENtj3WVE6o/9Lj4TJeVXPi4bnOIMXFIJJAeufa0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.1.0/swiper-bundle.min.js" integrity="sha512-sR63/L3Slqn0OWMMafv7gmRGxkYJOcfgdN3jznwea9NYiett6R+cGdZ0t0TRHeH1gZogMyLE1oQpQ0Lc6ULKbg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.0/owl.carousel.min.js" integrity="sha512-yG5avRhg8AWY1BsP/N//3vL3l74jbsQHivqAXOx7KB3agFQzFbeubQr9zYBinQ8+Iwsebv2s2+muvA9fMw/Ebg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
