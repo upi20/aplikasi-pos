@@ -135,11 +135,24 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="nav-outer">
 						<nav class="nav main-menu">
 							<ul class="navigation">
-								<li class="current"><a href="#">Home</a></li>
-								<li><a href="#">About Us</a></li>
-								<li><a href="#">Services</a></li>
-								<li><a href="#">Client</a></li>
-								<li><a href="#">Contact us</a></li>
+								<li class="current nav-menu-item">
+									<a href="#home" class="scroll-to-target" data-name="home" data-name="home" data-target="#home">Home</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="#aobut-us" class="scroll-to-target" data-offset="-70" data-name="aobut-us" data-target="#aobut-us">About Us</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="javascript:void(0)" class="scroll-to-target" data-offset="-70" data-name="" data-target="">Services</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="javascript:void(0)" class="scroll-to-target" data-offset="-70" data-name="" data-target="">Client</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="#article" class="scroll-to-target" data-offset="-60" data-name="article" data-target="#article">Article</a>
+								</li>
+								<li class="nav-menu-item">
+									<a href="#contact-us" class="scroll-to-target" data-offset="-140" data-name="contact-us" data-target="#contact-us">Contact us</a>
+								</li>
 							</ul>
 						</nav>
 						<!-- Main Menu End-->
@@ -312,7 +325,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!--End Hidden Bar -->
 		
 		<!-- Banner Section -->
-		<section class="banner-section">
+		<section class="banner-section" id="home">
 			<div class="bg bg-pattern-1"></div>
 
 			<div class="auto-container custom">
@@ -342,7 +355,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!-- End Banner Section -->
 
 		<!-- About Section -->
-		<section class="about-section">
+		<section class="about-section" id="aobut-us">
 			<div class="auto-container">
 				<div class="row">
 					<div class="content-column col-lg-6 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms">
@@ -367,6 +380,95 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			</div>
 		</section>
 		<!--Emd About Section -->
+
+		<!-- Services Section Two -->
+		<section class="services-section-two pt-0">
+			<div class="auto-container">
+				<div class="sec-title">
+					<div class="row">
+						<div class="col-lg-6 col-md-6">
+							<h2 class="words-rotate-in text-split">Our <span class="color1">Services</span></h2>
+						</div>
+						<div class="col-lg-6 col-md-6 d-flex justify-content-end">
+							<div class="text">Infinite Possibilities, <br> Impeccable Events: <br>Trust Us for Perfection.</div>
+						</div>
+					</div>
+				</div>
+				
+				<!-- service Block Two -->
+				<div class="service-block-two wow fadeInUp">
+					<div class="inner-box">
+						<div class="image-box">
+							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
+						</div>
+						<div class="content-box">
+							<h4 class="title"><a href="page-service-details.html">Live Concert</a></h4>
+							<div class="text">
+								We bring you the live concert creative concept and execution that also can bring new experience for your targeted audience.
+							</div>
+						</div>
+						<div class="icon-box">
+							<i class="icon flaticon-pack"></i>
+						</div>
+					</div>
+				</div>
+
+				<!-- Service Block Two -->
+				<div class="service-block-two wow fadeInUp">
+					<div class="inner-box">
+						<div class="image-box">
+							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
+						</div>
+						<div class="content-box">
+							<h4 class="title"><a href="page-service-details.html">Exhibition</a></h4>
+							<div class="text">
+								We create a unique public display, regarding to your objectives.
+							</div>
+						</div>
+						<div class="icon-box">
+							<i class="icon flaticon-open-box"></i>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="service-block-two wow fadeInUp">
+					<div class="inner-box">
+						<div class="image-box">
+							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
+						</div>
+						<div class="content-box">
+							<h4 class="title"><a href="page-service-details.html">Gathering</a></h4>
+							<div class="text">
+								We bring the creative gathering concept and take a deep look about your company value to make it fit with the gathering activity.
+							</div>
+						</div>
+						<div class="icon-box">
+							<i class="icon flaticon-in-stock"></i>
+						</div>
+					</div>
+				</div>
+
+				<!-- Service Block Two -->
+				<div class="service-block-two wow fadeInUp">
+					<div class="inner-box">
+						<div class="image-box">
+							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
+						</div>
+						<div class="content-box">
+							<h4 class="title"><a href="page-service-details.html">Manpower Services</a></h4>
+							<div class="text">
+								We provide you the best team to handle your event
+							</div>
+						</div>
+						<div class="icon-box">
+							<i class="icon flaticon-open-box"></i>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!--End Project Section Two -->
 
 		<!-- Services Section Four-->
 		<section class="services-section-four">
@@ -876,7 +978,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!-- End Marquee Section -->
 
 		<!-- News Section -->
-		<section class="news-section style-two">
+		<section class="news-section style-two" id="article">
 			<div class="auto-container">
 				<div class="sec-title">
 					<span class="sub-title">Our News Updates</span>
@@ -887,7 +989,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 
 				<div class="row">
 					<!-- News Block -->
-					<div class="news-block col-lg-6 col-md-6 col-sm-12 wow fadeInUp">
+					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
 						<div class="inner-box">
 							<div class="image-box">
 								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-1.jpg')}}" alt=""></a>
@@ -895,18 +997,13 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<span class="date">30 Mar, 2023</span>
 							</div>
 							<div class="content-box">
-								<ul class="post-info">
-									<li><i class="fa fa-user"></i> Sarah Rose</li>
-									<li><i class="fa fa-comments"></i> 2 Comments</li>
-								</ul>
 								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
-								<a href="news-details.html" class="read-more">Read More</a>
 							</div>
 						</div>
 					</div>
 
 					<!-- News Block -->
-					<div class="news-block col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
+					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
 						<div class="inner-box">
 							<div class="image-box">
 								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
@@ -914,12 +1011,19 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<span class="date">30 Mar, 2023</span>
 							</div>
 							<div class="content-box">
-								<ul class="post-info">
-									<li><i class="fa fa-user"></i> Sarah Rose</li>
-									<li><i class="fa fa-comments"></i> 2 Comments</li>
-								</ul>
 								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
-								<a href="news-details.html" class="read-more">Read More</a>
+							</div>
+						</div>
+					</div>
+					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
+						<div class="inner-box">
+							<div class="image-box">
+								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
+								</figure>
+								<span class="date">30 Mar, 2023</span>
+							</div>
+							<div class="content-box">
+								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
 							</div>
 						</div>
 					</div>
@@ -929,15 +1033,15 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!--End News Section -->
 
 		<!-- Call To Action -->
-		<section class="call-to-action pt-0">
+		<section class="call-to-action pt-0" id="contact-us">
 			<div class="bg bg-pattern-5"></div>
 			<div class="auto-container">
 				<div class="outer-box">
 					<div class="sec-title text-center">
-						<h2 class="letters-slide-up text-split">Let’s make something <br>great together!</h2>
+						<h2 class="letters-slide-up text-split">Let's make something <br>great together!</h2>
 						<span class="icon-star2"></span>
 					</div>
-					<a href="page-contact.html" class="contact-us-two wow fadeInUp" data-wow-delay="300ms">
+					<a href="https://wa.me/+6281388993637" target="_blank" class="contact-us-two wow fadeInUp" data-wow-delay="300ms">
 						<span class="title">Contact<Br> with us</span>
 						<span class="icon icon-arrow-down-right-3"></span>
 					</a>
@@ -945,6 +1049,12 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			</div>
 		</section>
 		<!--End Call To Action -->
+
+		{{-- <!-- Map Section-->
+		<section class="map-section">
+			<iframe  class="map" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=1%20Grafton%20Street,%20Dublin,%20Ireland+(My%20Business%20Name)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe>
+		</section>
+		<!--End Map Section--> --}}
 
 		<!-- Main Footer -->
 		<footer class="main-footer style-three">
@@ -955,8 +1065,12 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="row">
 						<div class="footer-column col-lg-6 col-md-12">
 							<div class="footer-widget about-widget">
-								<div class="logo"><a href="index.html"><img src="{{asset('assets/frontend/images/logo-2.png')}}" alt=""></a></div>
-								<h1 class="title">Building a <br>creative web<br> design. <span class="arrow-icon"><img src="{{asset('assets/frontend/images/icons/arrow-icon.png')}}" alt=""></span></h1>
+								<h1 class="title">
+									<a href="{{url('')}}">
+										<img class="logo-jes" src="{{asset('assets/jes-logo.png')}}" alt="Logo JES">
+									</a>
+									PT. Jabat Erat<br> Selamanya. <span class="arrow-icon"><img src="{{asset('assets/frontend/images/icons/arrow-icon.png')}}" alt=""></span>
+								</h1>
 								<ul class="social-icon-two">
 									<li><a href="#"><i class="fab fa-twitter"></i></a></li>
 									<li><a href="#"><i class="fab fa-facebook"></i></a></li>
@@ -972,33 +1086,21 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 									<div class="footer-widget">
 										<h6 class="widget-title">Address</h6>
 										<ul class="user-links">
-											<li>33 Road Broklyn Street, 600</li>
-											<li>New York, USA</li>
+											<li>Pasirwangi Raya Kav. 3 Bandung, </li>
+											<li>West Java, Indonesia.</li>
 										</ul>
 									</div>
 								</div>
 
 								<div class="col-lg-6 col-md-6">
 									<div class="footer-widget">
-										<h6 class="widget-title">Hello</h6>
+										<h6 class="widget-title">Contact Us</h6>
 										<ul class="user-links">
-											<li><a href="mailto:needhelp@company.com">needhelp@company.com</a></li>
-											<li><a href="tel:+92(666)8880000">+92 (666) 888 0000</a></li>
+											<li><a href="mailto:jabateratselamanya@gmail.com">jabateratselamanya@gmail.com</a></li>
+											<li><a href="https://wa.me/+6281388993637" target="_blank">Andri +62 813-8899-3637</a></li>
+											<li><a href="https://wa.me/+628112222046" target="_blank">Fangga +62 811-2222-046</a></li>
 										</ul>
 									</div>
-								</div>
-							</div>
-
-							<div class="footer-widget">
-								<div class="subscribe-form">
-									<h6 class="widget-title">Newsletter</h6>
-									<div class="text">Signup for our daily updates latest news & articles.</div>
-									<form method="post" action="#">
-										<div class="form-group">
-											<input type="email" name="email" class="email" value="" placeholder="Email Address" required="">
-											<button type="button" class="theme-btn"><i class="fa fa-paper-plane"></i></button>
-										</div>
-									</form>
 								</div>
 							</div>
 						</div>
@@ -1010,7 +1112,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			<div class="footer-bottom">
 				<div class="auto-container">
 					<div class="inner-container">
-						<div class="copyright-text">© Copyright 2023 by <a href="#">Company.com</a></div>
+						<div class="copyright-text">© Copyright 2024 by <a href="#">Silhouette-X</a></div>
 					</div>
 				</div>
 			</div>

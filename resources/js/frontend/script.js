@@ -1,11 +1,67 @@
 var THEMEMASCOT = {};
 (function ($) {
 	"use strict";
+	var currentMenu = '';
 	//Hide Loading Box (Preloader)
 	function handlePreloader() {
 		if ($('.preloader').length) {
 			$('.preloader').fadeOut();
 		}
+	}
+
+	// nav position
+	const navMenuItem = $('.nav-menu-item').map((i, e) => {
+		return $(e).find('a').data('name');
+	});
+
+	function checkNavMenuPosition() {
+		var windowpos = Number($(window).scrollTop());
+		let names = [];
+		let latesMenu = currentMenu;
+		navMenuItem.each((i, e) => {
+			if (e == '' || e == undefined) return;
+			names.push(e);
+		});
+
+		$('.nav-menu-item').removeClass('current');
+		for (let i = 0; i < names.length; i++) {
+			const name = names[i];
+			const top = Number($(`#${name}`).offset().top);
+			if (names[i + 1] == undefined) {
+				if (windowpos >= top-300) {
+					if (currentMenu != name) currentMenu = name;
+				}
+			} else {
+				const nameNext = names[i + 1];
+				const bottom = $(`#${nameNext}`);
+				if (bottom.length == 0) continue
+				if (windowpos >= top-300 && windowpos <= Number(bottom.offset().top)+300) {
+					if (currentMenu != name) currentMenu = name;
+				}
+			}
+		}
+
+		if (latesMenu != currentMenu) {
+			$('.nav-menu-item').removeClass('active');
+			$(`a[data-name=${currentMenu}]`).each((i, e) => {
+				$(e).parent().addClass('active');
+			});
+		}
+		// console.log(currentMenu);
+
+		// console.log(names);
+
+		// const section = Number($(`#${e}`).offset().top);
+		// if (condition) {
+
+		// }
+
+		// Number($(target).offset().top) + Number(offset)
+
+		// $('.nav-menu-item').removeClass('current');
+		// $(`a[data-name=${name}]`).each((i, e) => {
+		// 	$(e).parent().addClass('current');
+		// });
 	}
 
 	//Update Header Style and Scroll to Top
@@ -87,6 +143,21 @@ var THEMEMASCOT = {};
 		});
 	}
 
+	// Scroll to a Specific Div
+	if ($('.scroll-to-target').length) {
+		$(".scroll-to-target").on('click', function (e) {
+			e.preventDefault();
+			var name = $(this).attr('data-name');
+			var target = $(this).attr('data-target');
+			var offset = $(this).attr('data-offset') ?? 0;
+			if (target == '') return;
+			// animate
+			$('html, body').animate({
+				scrollTop: Number($(target).offset().top) + Number(offset)
+			}, 1500);
+		});
+	}
+
 	// Elements Animation
 	if ($('.wow').length) {
 		// var wow = new WOW(
@@ -110,6 +181,7 @@ var THEMEMASCOT = {};
 
 	$(window).on('scroll', function () {
 		headerStyle();
+		checkNavMenuPosition();
 	});
 
 	/* ==========================================================================

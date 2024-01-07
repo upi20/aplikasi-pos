@@ -2879,7 +2879,8 @@ Main Header
 }
 
 .main-menu .navigation>li:hover:before,
-.main-menu .navigation>li.current:before {
+.main-menu .navigation>li.current:before,
+.main-menu .navigation>li.active:before {
   left: -10%;
   width: 120%;
 }
@@ -2914,7 +2915,8 @@ Main Header
   color: var(--theme-color-light);
 }
 
-.main-menu .navigation>li.current>a {
+.main-menu .navigation>li.current>a,
+.main-menu .navigation>li.active>a {
   color: var(--theme-color-light);
 }
 
@@ -3341,6 +3343,7 @@ Header Style One
 }
 
 .header-style-two .sticky-header .main-menu .navigation>li.current>a,
+.header-style-two .sticky-header .main-menu .navigation>li.active>a,
 .header-style-two .sticky-header .main-menu .navigation>li:hover>a {
   color: var(--theme-color-dark);
 }
@@ -3409,6 +3412,7 @@ Header Style One
 }
 
 .header-style-three .sticky-header .main-menu .navigation>li.current>a,
+.header-style-three .sticky-header .main-menu .navigation>li.active>a,
 .header-style-three .sticky-header .main-menu .navigation>li:hover>a {
   color: var(--theme-color-dark);
 }
@@ -3473,6 +3477,7 @@ Sticky Header
 }
 
 .sticky-header .main-menu .navigation>li.current>a,
+.sticky-header .main-menu .navigation>li.active>a,
 .sticky-header .main-menu .navigation>li:hover>a {
   color: var(--theme-color-light);
 }
@@ -3686,6 +3691,7 @@ Sticky Header
 }
 
 .mobile-menu .navigation li:hover>a,
+.mobile-menu .navigation li:active>a,
 .mobile-menu .navigation li.current>a {
   color: #ffffff;
 }
@@ -6820,10 +6826,15 @@ Section Title
   width: 150px;
 }
 
+.about-section h6.title {
+  line-height: 36px;
+}
+
 @media (max-width: 991.98px) {
   .about-section {
     padding: 60px 0 70px;
   }
+
   .about-section h6.title {
     font-size: 16px;
     font-weight: 100;
@@ -8699,7 +8710,8 @@ Section Title
   margin-bottom: 25px;
 }
 
-.accordion-box .block .acc-content.current {
+.accordion-box .block .acc-content.current,
+.accordion-box .block .acc-content.active {
   display: block;
 }
 
@@ -13303,7 +13315,8 @@ Page Title
   font-size: 16px;
 }
 
-.service-sidebar .service-sidebar-single-services ul li.current a::before {
+.service-sidebar .service-sidebar-single-services ul li.current a::before,
+.service-sidebar .service-sidebar-single-services ul li.active a::before {
   opacity: 1;
   -webkit-transform: perspective(400px) rotateX(0deg);
   transform: perspective(400px) rotateX(0deg);
@@ -13313,15 +13326,18 @@ Page Title
   transition-delay: 0.1s;
 }
 
-.service-sidebar .service-sidebar-single-services ul li.current a i {
+.service-sidebar .service-sidebar-single-services ul li.current a i,
+.service-sidebar .service-sidebar-single-services ul li.active a i {
   color: var(--theme-color1);
 }
 
-.service-sidebar .service-sidebar-single-services ul li.current:first-child {
+.service-sidebar .service-sidebar-single-services ul li.current:first-child,
+.service-sidebar .service-sidebar-single-services ul li.active:first-child {
   margin-top: 20px;
 }
 
-.service-sidebar .service-sidebar-single-services ul li.current:last-child {
+.service-sidebar .service-sidebar-single-services ul li.current:last-child,
+.service-sidebar .service-sidebar-single-services ul li.active:last-child {
   margin-bottom: 35px;
 }
 
@@ -13598,13 +13614,15 @@ Page Title
 }
 
 .service-list li a:hover,
-.service-list li a.current {
+.service-list li a.current,
+.service-list li a.active {
   color: var(--text-color-bg-theme-color1);
   background-color: var(--theme-color1);
   padding-left: 80px;
 }
 
 .service-list li a:hover i,
+.service-list li a.active i,
 .service-list li a.current i {
   width: 60px;
   color: var(--text-color-bg-theme-color2);
@@ -13692,10 +13710,12 @@ Page Title
   border-radius: 15px;
 }
 
-.sidebar-service-list li.current a {
+.sidebar-service-list li.current a,
+.sidebar-service-list li.active a {
   color: var(--theme-color2);
 }
 
+.sidebar-service-list li.active a i,
 .sidebar-service-list li.current a i {
   -webkit-transform: translateY(-50%);
   transform: translateY(-50%);
@@ -15843,4 +15863,9 @@ Sidebar
   .title-anim {
     font-size: 60px;
   }
+}
+
+img.logo-jes {
+  display: inline-block;
+  max-height: 70px;
 }
