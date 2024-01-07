@@ -190,25 +190,18 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 						<li>
 							<!-- Contact Info Box -->
 							<div class="contact-info-box">
-								<i class="icon lnr-icon-phone-handset"></i>
-								<span class="title">Call Now</span>
-								<a href="tel:+92880098670">+92 (8800) - 98670</a>
+								<i class="icon fa-solid fa-phone"></i>
+								<span class="title">Contact Us</span>
+								<a href="https://wa.me/+6281388993637" target="_blank">Andri +62 813-8899-3637</a>
+								<a href="https://wa.me/+628112222046" target="_blank">Fangga +62 811-2222-046</a>
 							</div>
 						</li>
 						<li>
 							<!-- Contact Info Box -->
 							<div class="contact-info-box">
-								<span class="icon lnr-icon-envelope1"></span>
+								<i class="icon fa-solid fa-envelope"></i>
 								<span class="title">Send Email</span>
-								<a href="mailto:help@company.com">help@company.com</a>
-							</div>
-						</li>
-						<li>
-							<!-- Contact Info Box -->
-							<div class="contact-info-box">
-								<span class="icon lnr-icon-clock"></span>
-								<span class="title">Send Email</span>
-								Mon - Sat 8:00 - 6:30, Sunday - CLOSED
+								<a href="mailto:jabateratselamanya@gmail.com">jabateratselamanya@gmail.com</a>
 							</div>
 						</li>
 					</ul>
@@ -217,7 +210,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<ul class="social-links">
 						<li><a href="#"><i class="fab fa-twitter"></i></a></li>
 						<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-						<li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+						<li><a href="#"><i class="fa-brands fa-tiktok"></i></li>
 						<li><a href="#"><i class="fab fa-instagram"></i></a></li>
 					</ul>
 				</nav>
@@ -229,7 +222,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 				<button class="close-search"><span class="fa fa-close"></span></button>
 			
 				<div class="search-inner">
-					<form method="post" action="https://html.kodesolution.com/2023/crotive-html/index.html">
+					<form method="post" action="">
 						<div class="form-group">
 							<input type="search" name="search-field" value="" placeholder="Search..." required="">
 							<button type="submit"><i class="icon fa fa-search"></i></button>
@@ -407,7 +400,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							<div class="content">
 								<div class="inner">
 									<i class="icon flaticon-ux-design"></i>
-									<h4 class="title"><a href="page-service-details.html">Live Concert</a></h4>
+									<h4 class="title"><a href="javascript:void(0)">Live Concert</a></h4>
 									<div class="text">We bring you the live concert creative concept and execution that also can bring new experience for your targeted audience.</div>
 								</div>
 							</div>
@@ -421,7 +414,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							<div class="content">
 								<div class="inner">
 									<i class="icon flaticon-pen-tool"></i>
-									<h4 class="title"><a href="page-service-details.html">Exhibition</a></h4>
+									<h4 class="title"><a href="javascript:void(0)">Exhibition</a></h4>
 									<div class="text">We create a unique public display, regarding to your objectives..</div>
 								</div>
 							</div>
@@ -435,7 +428,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							<div class="content">
 								<div class="inner">
 									<i class="icon flaticon-in-stock"></i>
-									<h4 class="title"><a href="page-service-details.html">Gathering</a></h4>
+									<h4 class="title"><a href="javascript:void(0)">Gathering</a></h4>
 									<div class="text">We bring the creative gathering concept and take a deep look about your company value to make it fit with the gathering activity.</div>
 								</div>
 							</div>
@@ -449,7 +442,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							<div class="content">
 								<div class="inner">
 									<i class="icon flaticon-pen-tool"></i>
-									<h4 class="title"><a href="page-service-details.html">Manpower Services</a></h4>
+									<h4 class="title"><a href="javascript:void(0)">Manpower Services</a></h4>
 									<div class="text">We provide you the best team to handle your event.</div>
 								</div>
 							</div>
@@ -766,6 +759,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 
 		<!-- News Section -->
 		<section class="news-section style-two" id="article">
+			<div class="bg bg-pattern-15"></div>
 			<div class="auto-container">
 				<div class="sec-title">
 					<span class="sub-title">Our News Updates</span>
@@ -779,12 +773,12 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
 						<div class="inner-box">
 							<div class="image-box">
-								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-1.jpg')}}" alt=""></a>
+								<figure class="image"><a href="javascript:void(0)"><img src="{{asset('assets/frontend/images/resource/news-1.jpg')}}" alt=""></a>
 								</figure>
 								<span class="date">30 Mar, 2023</span>
 							</div>
 							<div class="content-box">
-								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
+								<h5 class="title"><a href="javascript:void(0)">Discover 10 Ways to Solve Website Problems</a></h5>
 							</div>
 						</div>
 					</div>
@@ -793,24 +787,24 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
 						<div class="inner-box">
 							<div class="image-box">
-								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
+								<figure class="image"><a href="javascript:void(0)"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
 								</figure>
 								<span class="date">30 Mar, 2023</span>
 							</div>
 							<div class="content-box">
-								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
+								<h5 class="title"><a href="javascript:void(0)">Discover 10 Ways to Solve Website Problems</a></h5>
 							</div>
 						</div>
 					</div>
 					<div class="news-block col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
 						<div class="inner-box">
 							<div class="image-box">
-								<figure class="image"><a href="news-details.html"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
+								<figure class="image"><a href="javascript:void(0)"><img src="{{asset('assets/frontend/images/resource/news-2.jpg')}}" alt=""></a>
 								</figure>
 								<span class="date">30 Mar, 2023</span>
 							</div>
 							<div class="content-box">
-								<h5 class="title"><a href="news-details.html">Discover 10 Ways to Solve Website Problems</a></h5>
+								<h5 class="title"><a href="javascript:void(0)">Discover 10 Ways to Solve Website Problems</a></h5>
 							</div>
 						</div>
 					</div>
@@ -820,7 +814,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!--End News Section -->
 
 		<!-- Call To Action -->
-		<section class="call-to-action pt-0" id="contact-us">
+		<section class="call-to-action pt-60 pb-90" id="contact-us">
 			<div class="bg bg-pattern-5"></div>
 			<div class="auto-container">
 				<div class="outer-box">
@@ -861,7 +855,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<ul class="social-icon-two">
 									<li><a href="#"><i class="fab fa-twitter"></i></a></li>
 									<li><a href="#"><i class="fab fa-facebook"></i></a></li>
-									<li><a href="#"><i class="fab fa-pinterest"></i></a></li>
+									<li><a href="#"><i class="fa-brands fa-tiktok"></i></a></li>
 									<li><a href="#"><i class="fab fa-instagram"></i></a></li>
 								</ul>
 							</div>
@@ -906,7 +900,11 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		</footer>
 		<!--End Main Footer -->
 	</div>
+	
 	<!-- Scroll To Top -->
+	<a href="https://wa.me/+6281388993637" class="whatsapp scroll-to-target" target="_blank">
+		<i class="fa-brands fa-whatsapp"></i>
+	</a>
 	<div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-angle-up"></span></div>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js" integrity="sha512-2rNj2KJ+D8s1ceNasTIex6z4HWyOnEYLVC3FigGOmyQCZc2eBXKgOxQmo3oKLHyfcj53uz4QMsRCWNbLd32Q1g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

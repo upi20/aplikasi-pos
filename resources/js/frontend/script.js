@@ -77,10 +77,12 @@ var THEMEMASCOT = {};
 			var sticky_header = $('.main-header .sticky-header');
 			if (windowpos > 100) {
 				sticky_header.addClass("fixed-header animated slideInDown");
-				scrollLink.fadeIn(300);
+				scrollLink.show();
+				$('.whatsapp').addClass('up');
 			} else {
 				sticky_header.removeClass("fixed-header animated slideInDown");
-				scrollLink.fadeOut(300);
+				scrollLink.hide();
+				$('.whatsapp').removeClass('up');
 			}
 			if (windowpos > 1) {
 				siteHeader.addClass("fixed-header");
@@ -193,6 +195,7 @@ var THEMEMASCOT = {};
 	 ========================================================================== */
 	$(window).on('load', function () {
 		handlePreloader();
+		$('.whatsapp').fadeIn();
 	});
 
 

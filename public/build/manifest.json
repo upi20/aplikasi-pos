@@ -15,25 +15,25 @@
     "src": "resources/css/app.css"
   },
   "resources/css/frontend/style.css": {
-    "file": "assets/style-231609df.css",
+    "file": "assets/style-fca456e1.css",
     "isEntry": true,
     "src": "resources/css/frontend/style.css"
   },
   "resources/css/images/icons/cat-1-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/cat-2-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/cat-3-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/cat-4-bg.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/counter-bg.png": {
     "file": "assets/counter-bg-fd471abb.png",
@@ -169,7 +169,7 @@
   },
   "resources/css/images/icons/pattern-8.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/pattern-8.jpg": {
     "file": "assets/pattern-8-bef324d9.jpg",
@@ -185,7 +185,7 @@
   },
   "resources/css/images/icons/shape-7.html": {
     "file": "assets/shape-7-5dc1ae0b.html",
-    "src": "resources/css/images/icons/pattern-8.html"
+    "src": "resources/css/images/icons/cat-4-bg.html"
   },
   "resources/css/images/icons/shape.png": {
     "file": "assets/shape-f7332336.png",
@@ -229,7 +229,7 @@
     "src": "resources/js/app.js"
   },
   "resources/js/frontend/script.js": {
-    "file": "assets/script-4502dba8.js",
+    "file": "assets/script-e60fee86.js",
     "isEntry": true,
     "src": "resources/js/frontend/script.js"
   }
