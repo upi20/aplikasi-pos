@@ -301,5 +301,7 @@ var THEMEMASCOT = {};
 		// Avoid flash of unstyled content
 		gsap.set(".text-split", { opacity: 1 });
 	});
+
+	$('.lazy').lazy();
 })(window.jQuery);
 
