@@ -126,7 +126,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="logo-box">
 						<div class="logo">
 							<a href="{{url('')}}">
-								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="Tronis">
+								<img src="{{asset('logo-putih.png')}}" alt="" title="Tronis">
 							</a>
 						</div>
 					</div>
@@ -177,7 +177,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 					<div class="upper-box">
 						<div class="nav-logo">
 							<a href="{{url('')}}">
-								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="">
+								<img src="{{asset('logo-putih.png')}}" alt="" title="">
 							</a>
 						</div>
 						<div class="close-btn"><i class="icon fa fa-times"></i></div>
@@ -239,7 +239,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 						<!--Logo-->
 						<div class="logo">
 							<a href="{{url('')}}" title="">
-								<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title="">
+								<img src="{{asset('logo-putih.png')}}" alt="" title="">
 							</a>
 						</div>
 			
@@ -273,7 +273,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			<div class="inner-box">
 				<div class="upper-box">
 					<div class="nav-logo"><a href="{{url('')}}">
-						<img src="{{asset('silhouette-x logo putih.png')}}" alt="" title=""></a>
+						<img src="{{asset('logo-putih.png')}}" alt="" title=""></a>
 					</div>
 					<div class="close-btn"><i class="icon fa fa-times"></i></div>
 				</div>
