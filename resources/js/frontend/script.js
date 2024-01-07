@@ -154,7 +154,7 @@ var THEMEMASCOT = {};
 			// animate
 			$('html, body').animate({
 				scrollTop: Number($(target).offset().top) + Number(offset)
-			}, 1500);
+			}, 0);
 		});
 	}
 

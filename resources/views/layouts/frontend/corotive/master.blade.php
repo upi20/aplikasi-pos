@@ -142,7 +142,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 									<a href="#aobut-us" class="scroll-to-target" data-offset="-70" data-name="aobut-us" data-target="#aobut-us">About Us</a>
 								</li>
 								<li class="nav-menu-item">
-									<a href="javascript:void(0)" class="scroll-to-target" data-offset="-70" data-name="" data-target="">Services</a>
+									<a href="#services" class="scroll-to-target" data-offset="-70" data-name="services" data-target="#services">Services</a>
 								</li>
 								<li class="nav-menu-item">
 									<a href="javascript:void(0)" class="scroll-to-target" data-offset="-70" data-name="" data-target="">Client</a>
@@ -358,10 +358,10 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<section class="about-section" id="aobut-us">
 			<div class="auto-container">
 				<div class="row">
-					<div class="content-column col-lg-6 col-md-12 col-sm-12 order-2 wow fadeInRight" data-wow-delay="600ms">
+					<div class="content-column col-lg-6 col-md-12 col-sm-12 order-2">
 						<div class="sec-title">
 							<h2 class="letters-slide-up text-split">About <span class="color2">Us</span></h2>
-							<h6 class="title">
+							<h6 class="title wow fadeInRight" data-wow-delay="600ms">
 								Starting from a common vision, mission and activities as event workers, SILHOUETTE/X was formed as a forum to optimize communication, creativity, totality and work professionalism. Therefore, we can realize the vision and mission of becoming a reliable and trusted partner by always looking for new innovations and upholding professionalism in carrying out your trust.
 							</h6>
 							<span class="icon icon-arrow-down-2"></span>
@@ -381,165 +381,71 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		</section>
 		<!--Emd About Section -->
 
-		<!-- Services Section Two -->
-		<section class="services-section-two pt-0">
+		<!-- Services Section-->
+		<section class="services-section" id="services">
 			<div class="auto-container">
 				<div class="sec-title">
 					<div class="row">
 						<div class="col-lg-6 col-md-6">
 							<h2 class="words-rotate-in text-split">Our <span class="color1">Services</span></h2>
 						</div>
-						<div class="col-lg-6 col-md-6 d-flex justify-content-end">
-							<div class="text">Infinite Possibilities, <br> Impeccable Events: <br>Trust Us for Perfection.</div>
+						<div class="col-lg-6 col-md-6 d-flex justify-content-end wow fadeInRight" data-wow-delay="600ms">
+							<div class="text">Infinite Possibilities, Impeccable Events, <br>Trust Us for Perfection.</div>
 						</div>
 					</div>
 				</div>
-				
-				<!-- service Block Two -->
-				<div class="service-block-two wow fadeInUp">
-					<div class="inner-box">
-						<div class="image-box">
-							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
-						</div>
-						<div class="content-box">
-							<h4 class="title"><a href="page-service-details.html">Live Concert</a></h4>
-							<div class="text">
-								We bring you the live concert creative concept and execution that also can bring new experience for your targeted audience.
-							</div>
-						</div>
-						<div class="icon-box">
-							<i class="icon flaticon-pack"></i>
-						</div>
-					</div>
-				</div>
-
-				<!-- Service Block Two -->
-				<div class="service-block-two wow fadeInUp">
-					<div class="inner-box">
-						<div class="image-box">
-							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
-						</div>
-						<div class="content-box">
-							<h4 class="title"><a href="page-service-details.html">Exhibition</a></h4>
-							<div class="text">
-								We create a unique public display, regarding to your objectives.
-							</div>
-						</div>
-						<div class="icon-box">
-							<i class="icon flaticon-open-box"></i>
-						</div>
-					</div>
-				</div>
-
-				
-				<div class="service-block-two wow fadeInUp">
-					<div class="inner-box">
-						<div class="image-box">
-							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
-						</div>
-						<div class="content-box">
-							<h4 class="title"><a href="page-service-details.html">Gathering</a></h4>
-							<div class="text">
-								We bring the creative gathering concept and take a deep look about your company value to make it fit with the gathering activity.
-							</div>
-						</div>
-						<div class="icon-box">
-							<i class="icon flaticon-in-stock"></i>
-						</div>
-					</div>
-				</div>
-
-				<!-- Service Block Two -->
-				<div class="service-block-two wow fadeInUp">
-					<div class="inner-box">
-						<div class="image-box">
-							<figure class="image"><a href="page-service-details.html"><img src="{{asset('assets/frontend/images/resource/service2-1.jpg')}}" alt=""></a></figure>
-						</div>
-						<div class="content-box">
-							<h4 class="title"><a href="page-service-details.html">Manpower Services</a></h4>
-							<div class="text">
-								We provide you the best team to handle your event
-							</div>
-						</div>
-						<div class="icon-box">
-							<i class="icon flaticon-open-box"></i>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<!--End Project Section Two -->
-
-		<!-- Services Section Four-->
-		<section class="services-section-four">
-			<div class="auto-container">
-				<div class="sec-title">
-					<div class="row">
-						<div class="col-xl-7">
-							<h1 class="letters-slide-up text-split wow fadeInUp">Our services<br>Solution</h1>
-						</div>
-						<div class="col-xl-5 wow fadeInUp">
-							<span class="icon icon-arrow-down-2"></span>
-							<div class="text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit sed diam nonummy nibh euismod
-								tincidunt ut laoreet dolore magna aliquam erat volutpat.</div>
-						</div>
-					</div>
-				</div>
-
-				<div class="outer-box">
-					<div class="row">
-						<!-- Service Block four -->
-						<div class="service-block-four col-xl-3 col-lg-6 col-md-6 col-sm-12 wow fadeInUp">
-							<div class="inner-box">
-								<figure class="image"><img src="{{asset('assets/frontend/images/resource/service4-1.jpg')}}" alt=""></figure>
-								<span class="letter">W</span>
-								<div class="content">
-									<span class="letter">W</span>
-									<h4 class="title"><a href="page-service-details.html">Website <br>development</a></h4>
-									<div class="text">Lorem ipsum dolor sit amet, do consectetur adipiscing.</div>
-									<a href="page-service-details.html" class="read-more"><i class="icon-arrow-down"></i></a>
+				<div class="row">
+					<!-- Service Block -->
+					<div class="service-block col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
+						<div class="inner-box">
+							<figure class="image"><img src="{{asset('assets/frontend/images/resource/service-1.jpg')}}" alt=""></figure>
+							<div class="content">
+								<div class="inner">
+									<i class="icon flaticon-ux-design"></i>
+									<h4 class="title"><a href="page-service-details.html">Live Concert</a></h4>
+									<div class="text">We bring you the live concert creative concept and execution that also can bring new experience for your targeted audience.</div>
 								</div>
 							</div>
 						</div>
+					</div>
 
-						<!-- Service Block four -->
-						<div class="service-block-four col-xl-3 col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
-							<div class="inner-box">
-								<figure class="image"><img src="{{asset('assets/frontend/images/resource/service4-2.jpg')}}" alt=""></figure>
-								<span class="letter">G</span>
-								<div class="content">
-									<span class="letter">G</span>
-									<h4 class="title"><a href="page-service-details.html">Graphic <br>designing</a></h4>
-									<div class="text">Lorem ipsum dolor sit amet, do consectetur adipiscing.</div>
-									<a href="page-service-details.html" class="read-more"><i class="icon-arrow-down"></i></a>
+					<!-- Service Block -->
+					<div class="service-block col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="300ms">
+						<div class="inner-box">
+							<figure class="image"><img src="{{asset('assets/frontend/images/resource/service-2.jpg')}}" alt=""></figure>
+							<div class="content">
+								<div class="inner">
+									<i class="icon flaticon-pen-tool"></i>
+									<h4 class="title"><a href="page-service-details.html">Exhibition</a></h4>
+									<div class="text">We create a unique public display, regarding to your objectives..</div>
 								</div>
 							</div>
 						</div>
+					</div>
 
-						<!-- Service Block four -->
-						<div class="service-block-four col-xl-3 col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
-							<div class="inner-box">
-								<figure class="image"><img src="{{asset('assets/frontend/images/resource/service4-3.jpg')}}" alt=""></figure>
-								<span class="letter">M</span>
-								<div class="content">
-									<span class="letter">M</span>
-									<h4 class="title"><a href="page-service-details.html">Mobile <br>application</a></h4>
-									<div class="text">Lorem ipsum dolor sit amet, do consectetur adipiscing.</div>
-									<a href="page-service-details.html" class="read-more"><i class="icon-arrow-down"></i></a>
+					<!-- Service Block -->
+					<div class="service-block col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="600ms">
+						<div class="inner-box">
+							<figure class="image"><img src="{{asset('assets/frontend/images/resource/service-3.jpg')}}" alt=""></figure>
+							<div class="content">
+								<div class="inner">
+									<i class="icon flaticon-in-stock"></i>
+									<h4 class="title"><a href="page-service-details.html">Gathering</a></h4>
+									<div class="text">We bring the creative gathering concept and take a deep look about your company value to make it fit with the gathering activity.</div>
 								</div>
 							</div>
 						</div>
+					</div>
 
-						<!-- Service Block four -->
-						<div class="service-block-four col-xl-3 col-lg-6 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="900ms">
-							<div class="inner-box">
-								<figure class="image"><img src="{{asset('assets/frontend/images/resource/service4-4.jpg')}}" alt=""></figure>
-								<span class="letter">M</span>
-								<div class="content">
-									<span class="letter">D</span>
-									<h4 class="title"><a href="page-service-details.html">designing <br> Branding</a></h4>
-									<div class="text">Lorem ipsum dolor sit amet, do consectetur adipiscing.</div>
-									<a href="page-service-details.html" class="read-more"><i class="icon-arrow-down"></i></a>
+					<!-- Service Block -->
+					<div class="service-block col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInUp" data-wow-delay="900ms">
+						<div class="inner-box">
+							<figure class="image"><img src="{{asset('assets/frontend/images/resource/service-2.jpg')}}" alt=""></figure>
+							<div class="content">
+								<div class="inner">
+									<i class="icon flaticon-pen-tool"></i>
+									<h4 class="title"><a href="page-service-details.html">Manpower Services</a></h4>
+									<div class="text">We provide you the best team to handle your event.</div>
 								</div>
 							</div>
 						</div>
