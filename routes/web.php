@@ -20,13 +20,15 @@ use App\Http\Controllers\Frontend\RegisterController;
 use App\Http\Controllers\Frontend\TNCController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\SocialiteController;
+use App\Models\Home\Client;
 use Illuminate\Http\Request;
 // ====================================================================================================================
 
 // home default =======================================================================================================
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', function(){
-        return view('layouts.frontend.corotive.master');
+        $clients = Client::all();
+        return view('layouts.frontend.corotive.master', compact('clients'));
     })->name("home");
     Route::post('/contribution', 'contribution')->name("home.contribution");
 });

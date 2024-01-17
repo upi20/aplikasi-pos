@@ -103,6 +103,39 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 	<link rel="icon" href="{{asset('favicon.ico')}}" type="image/x-icon">
 	
   @vite(['resources/css/frontend/style.css'])
+	<style>
+		/* client ========================================================================================= */
+		.client-list img {
+			height: 100px;
+			object-fit: contain;
+      filter: invert(1) grayscale(100%) brightness(200%);
+		}
+
+		.client-list .card {
+			border: 0;
+			padding: 4px;
+			background-color: #0f0f0f;
+			/* border-radius: 24px; */
+			cursor: pointer;
+		}
+
+		.client-list {
+			margin-top: 32px;
+		}
+
+		.client-list .card:hover img {
+			filter: none;
+			animation: fadeIn 0.5s ease; 
+		}
+		@keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+	</style>
 </head>
 
 <body>
@@ -454,7 +487,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!-- End Services Section-->
 
 		<!-- Services Section-->
-		<section class="services-section" id="client">
+		<section class="services-section mb-60" id="client">
 			<div class="auto-container">
 				<div class="sec-title mb-15">
 					<div class="row">
@@ -466,24 +499,24 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 						</div>
 					</div>
 				</div>
-				<figure class="image-clients">
-					<!-- sm -->
-					<img class="d-block md-none" src="{{asset('assets/client-list.png')}}" alt="Client Small">
-					<!-- md -->
-					<img class="d-none md-block lg-none" src="{{asset('assets/client-list.png')}}" alt="Client Medium">
-					<!-- lg -->
-					<img class="d-none md-none lg-block xl-none" src="{{asset('assets/client-list.png')}}" alt="Client Large">
-					<!-- xl -->
-					<img class="d-none md-none lg-none xl-block xxl-none" src="{{asset('assets/client-list.png')}}" alt="Client Extra large">
-					<!-- xl -->
-					<img class="d-none md-none lg-none xl-none xxl-block" src="{{asset('assets/client-list.png')}}" alt="Client Extra extra large">
-				</figure>
+				
+				<div class="client-list owl-carousel owl-theme wow fadeInRight" id="client-slider">
+						@foreach ($clients as $client)
+								<div class="item">
+										<div class="card wow fadeInRight" data-wow-delay="0.1s">
+												<div class="card-body">
+														<img class="owl-lazy" data-src="{{ $client->fotoUrl() }}" alt="{{ $client->nama }}">
+												</div>
+										</div>
+								</div>
+						@endforeach
+				</div>
 			</div>
 		</section>
 		<!-- End Services Section-->
 	
-		<!-- Project Section -->
-		<section class="project-section-two pt-60" id="project">
+		{{-- <!-- Project Section -->
+		<section class="project-section-two" id="project">
 			<div class="bg bg-pattern-13"></div>
 			<div class="auto-container">
 				<div class="sec-title">
@@ -513,7 +546,8 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 						$client_col = " col-md-6 col-sm-12";
 					@endphp
 					<div class="filter-list row">
-						{{-- djarum --}}
+
+						
 						<div class="project-block-two mix all djarum {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -537,7 +571,9 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							</div>
 						</div>
 						
-						{{-- tri --}}
+
+						
+
 						<div class="project-block-two mix all tri {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -572,7 +608,9 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							</div>
 						</div>
 
-						{{-- trans7 --}}
+
+						
+
 						<div class="project-block-two mix all trans7 {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -596,7 +634,9 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							</div>
 						</div>
 
-						{{-- net --}}
+
+						
+
 						<div class="project-block-two mix all net {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -609,7 +649,8 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							</div>
 						</div>
 
-						{{-- kawasaki --}}
+						
+
 						<div class="project-block-two mix all kawasaki {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -633,7 +674,8 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 							</div>
 						</div>
 
-						{{-- kemenkopukm --}}
+						
+
 						<div class="project-block-two mix all kemenkopukm {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -656,8 +698,9 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								</div>
 							</div>
 						</div>
+
 						
-						{{-- other --}}
+
 						<div class="project-block-two mix other {{$client_col}}">
 							<div class="inner-box">
 								<div class="image-box">
@@ -718,44 +761,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 				</div>
 			</div>
 		</section>
-		<!--End Project Section -->
-
-		{{-- <!-- Video Section -->
-		<section class="video-section style-two">
-			<div class="bg bg-image" style="background-image: url({{asset('assets/frontend/images/background/2.jpg')}})"></div>
-			<div class="auto-container">
-				<div class="play-btn-box">
-					<a href="https://www.youtube.com/watch?v=Fvae8nxzVz4" class="play-btn" data-fancybox="gallery"
-						data-caption="">
-						<i class="icon fa fa-play" aria-hidden="true"></i>
-						<span class="circle-text"><img class="lazy" data-src="{{asset('assets/frontend/images/icons/circle-text.png')}}" alt="Video Section"></span>
-					</a>
-				</div>
-			</div>
-		</section>
-		<!--Emd Video Section --> --}}
-
-		{{-- <!-- Marquee Section -->
-		<div class="marquee-section style-two">
-			<div class="marquee">
-				<div class="marquee-group">
-					<div class="text">*Transofrm ideas into reality</div>
-					<div class="text">*INSPIRED WITH CREATIVITY</div>
-					<div class="text">*Design & development craft</div>
-					<div class="text">*unlock the potential</div>
-					<div class="text">*crafting emotional designs</div>
-				</div>
-
-				<div aria-hidden="true" class="marquee-group">
-					<div class="text">*Transofrm ideas into reality</div>
-					<div class="text">*INSPIRED WITH CREATIVITY</div>
-					<div class="text">*Design & development craft</div>
-					<div class="text">*unlock the potential</div>
-					<div class="text">*crafting emotional designs</div>
-				</div>
-			</div>
-		</div>
-		<!-- End Marquee Section --> --}}
+		<!--End Project Section --> --}}
 
 		<!-- News Section -->
 		<section class="news-section style-two" id="article">
@@ -935,6 +941,36 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.0/owl.carousel.min.js" integrity="sha512-yG5avRhg8AWY1BsP/N//3vL3l74jbsQHivqAXOx7KB3agFQzFbeubQr9zYBinQ8+Iwsebv2s2+muvA9fMw/Ebg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.11/jquery.lazy.min.js" integrity="sha512-eviLb3jW7+OaVLz5N3B5F0hpluwkLb8wTXHOTy0CyNaZM5IlShxX1nEbODak/C0k9UdsrWjqIBKOFY0ELCCArw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 	@vite('resources/js/frontend/script.js')
+	
+	<script>
+	$('#client-slider').owlCarousel({
+    nav: false,
+    loop: true,
+    responsiveClass: true,
+    responsive: {
+      0: {
+        margin: 8,
+        items: 1,
+      },
+      400: {
+        margin: 12,
+        items: 2,
+      },
+      700: {
+        items: 3,
+        margin: 14,
+      },
+      1200: {
+        items: 4,
+        margin: 16,
+      },
+    },
+    autoplay: true,
+    autoplayTimeout: 5000,
+    autoplayHoverPause: true,
+    lazyLoad: true,
+  });
+	</script>
 </body>
 
 </html>
