@@ -210,10 +210,12 @@ return [
     // assets admin
     'admin_assets_list' => [
         'sash' => [
+            '/assets/templates/admin/sash/',
             'https://assets.iseplutpi.site/sash/assets/',
             'http://localhost:8080/aplikasi/assets/sash/assets/',
         ],
         'rockeradmin_vertical' => [
+            '/assets/templates/admin/rockeradmin/',
             'https://assets.iseplutpi.site/rockeradmin/vertical/',
             'http://localhost:8080/aplikasi/assets/rockeradmin/vertical/',
         ],
