@@ -3,6 +3,8 @@
 namespace App\Console\Commands;
 
 // important
+
+use App\Models\Article;
 use App\Models\Menu\Admin as MenuAdmin;
 use App\Models\Menu\Frontend as MenuFrontend;
 use App\Models\RoleHasMenu;
@@ -51,6 +53,9 @@ use App\Models\Contact\ListContact;
 use App\Models\Contact\Message;
 use App\Models\FooterLinkList;
 use Illuminate\Console\Command;
+
+
+// landing page
 
 class backup extends Command
 {
@@ -160,6 +165,9 @@ class backup extends Command
             ],
             'industry' => [
                 Industry::tableName,
+            ],
+            'landingpage' => [
+                Article::tableName,
             ],
         ];
         if ($opt_users == 1 || $arg_type == 'users') echo shell_exec('php artisan iseed users --force --chunksize=100');

@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Model;
 use Haruncpi\LaravelUserActivity\Traits\Loggable;
 use Illuminate\Support\Facades\Cache;
 
-class Articles extends Model
+class Article extends Model
 {
     use HasFactory, Sluggable, Loggable;
 
@@ -18,13 +18,12 @@ class Articles extends Model
         'description',
         'date',
         'link',
-        'show',
     ];
 
     protected $primaryKey = 'id';
     protected $table = 'articles';
     const tableName = 'articles';
-    const feCacheKey = 'feArticles';
+    const feCacheKey = 'feArticle';
     const settingKey = 'setting.articles';
 
     public function sluggable(): array

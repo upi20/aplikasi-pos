@@ -92,7 +92,7 @@ use App\Http\Controllers\Admin\Address\ProvinceController;
 use App\Http\Controllers\Admin\Address\RegencieController;
 use App\Http\Controllers\Admin\Address\DistrictController;
 use App\Http\Controllers\Admin\Address\VillageController;
-
+use App\Http\Controllers\Admin\ArticleController;
 // Bussiness Matching =================================================================================================
 use App\Http\Controllers\Admin\BusinessMatching\TenantController;
 use App\Http\Controllers\Admin\BusinessMatching\PengunjungController;
@@ -573,6 +573,22 @@ Route::prefix($prefix)->controller(TNCController::class)->group(function () use 
     Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
 });
 
+
+
+
+// 
+
+$prefix = 'article';
+Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
+    $name = "$name.$prefix"; // admin.article
+    Route::get('/', 'index')->name($name)->middleware("permission:$name");
+    Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+    Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+    Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+    Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+    Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+    Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+});
 
 
 
