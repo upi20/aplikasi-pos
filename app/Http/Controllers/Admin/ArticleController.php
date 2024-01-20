@@ -112,8 +112,9 @@ class ArticleController extends Controller
 
     public function setting(Request $request)
     {
-        setting_set("$this->key.title", $request->title);
-        setting_set("$this->key.sub_title", $request->sub_title);
+        setting_set("$this->key.visible", $request->visible != null, true);
+        setting_set("$this->key.title", $request->title, true);
+        setting_set("$this->key.sub_title", $request->sub_title, true);
         return response()->json([]);
     }
 
@@ -125,8 +126,9 @@ class ArticleController extends Controller
     public function getSetting()
     {
         return (object)[
-            'title' => setting_get("$this->key.title"),
-            'sub_title' => setting_get("$this->key.sub_title"),
+            'visible' => setting_get("$this->key.visible", db: true),
+            'title' => setting_get("$this->key.title", db: true),
+            'sub_title' => setting_get("$this->key.sub_title", db: true),
         ];
     }
 

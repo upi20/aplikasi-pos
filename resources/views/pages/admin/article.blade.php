@@ -43,31 +43,29 @@
                             data-bs-parent="#setting_list_container">
                             <div class="accordion-body">
                                 <form action="javascript:void(0)" class="ml-md-3 mb-md-3" id="setting_form">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" name="visible" type="checkbox" id="settingTampilkan"
+                                            {{ $setting->visible ? 'checked' : '' }}>
+                                        <label class="form-check-label" for="settingTampilkan">Tampilkan</label>
+                                    </div>
 
                                     <div class="row">
                                         <div class="col-lg-6">
                                             <div class="form-group">
-                                                <label class="form-label mb-1" for="title">Judul<span
-                                                        class="text-danger">*</span></label>
-                                                <input type="text" id="title" name="title" class="form-control"
-                                                    placeholder="Judul" value="{{ $setting->title }}" required />
+                                                <label class="form-label mb-1" for="setting_title">Judul<span class="text-danger">*</span></label>
+                                                <input type="text" id="setting_title" name="title" class="form-control" placeholder="Judul" value="{{ $setting->title }}" required />
                                             </div>
                                         </div>
                                         <div class="col-lg-6">
                                             <div class="form-group">
-                                                <label class="form-label mb-1" for="sub_title">Sub Judul<span
-                                                        class="text-danger">*</span></label>
-                                                <input type="text" id="sub_title" name="sub_title"
-                                                    class="form-control" placeholder="Judul"
-                                                    value="{{ $setting->sub_title }}" required />
+                                                <label class="form-label mb-1" for="sub_title">Sub Judul<span class="text-danger">*</span></label>
+                                                <input type="text" id="sub_title" name="sub_title" class="form-control" placeholder="Judul" value="{{ $setting->sub_title }}" required />
                                             </div>
                                         </div>
                                     </div>
                                 </form>
                                 <div style="clear: both"></div>
-                                <button type="submit" form="setting_form"
-                                    class="btn btn-rounded btn-sm btn-secondary mt-2" data-toggle="tooltip"
-                                    title="Simpan perubahan">
+                                <button type="submit" form="setting_form" class="btn btn-rounded btn-sm btn-secondary mt-2" data-toggle="tooltip" title="Simpan perubahan">
                                     <li class="fas fa-save mr-1"></li> Simpan Perubahan
                                 </button>
                             </div>
@@ -80,8 +78,7 @@
                 <thead>
                     <tr>
                         <th>
-                            <input type="checkbox" id="checkboxAll" onclick="checkBoxSetAll(this)"
-                                class="form-check-input position-relative ms-1">
+                            <input type="checkbox" id="checkboxAll" onclick="checkBoxSetAll(this)" class="form-check-input position-relative ms-1">
                         </th>
                         <th>No</th>
                         <th>Judul</th>
