@@ -71,7 +71,6 @@ use App\Http\Controllers\Admin\Home\HeroController;
 use App\Http\Controllers\Admin\Home\JourneyController;
 use App\Http\Controllers\Admin\Home\JourneyItemController;
 use App\Http\Controllers\Admin\Home\NetworkController;
-use App\Http\Controllers\Admin\Home\ServiceController;
 use App\Http\Controllers\Admin\Home\ServiceItemController;
 use App\Http\Controllers\Admin\Home\SupportController;
 use App\Http\Controllers\Admin\Home\PathnerController;
@@ -159,6 +158,7 @@ use App\Http\Controllers\Admin\Product\PayrollManagementController;
 use App\Http\Controllers\Admin\Product\RecruitmentProcessController;
 use App\Http\Controllers\Admin\Product\ToolsController;
 use App\Http\Controllers\Admin\Register\RegisterController;
+use App\Http\Controllers\Admin\ServiceController;
 use App\Http\Controllers\Admin\Team\KateogriController;
 use App\Http\Controllers\Admin\TNC\TNCController;
 
@@ -576,8 +576,7 @@ Route::prefix($prefix)->controller(TNCController::class)->group(function () use 
 
 
 
-// 
-
+// Landing Page
 $prefix = 'article';
 Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
     $name = "$name.$prefix"; // admin.article
@@ -587,6 +586,19 @@ Route::prefix($prefix)->controller(ArticleController::class)->group(function () 
     Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
     Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
     Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+    Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+});
+
+$prefix = 'service';
+Route::prefix($prefix)->controller(ServiceController::class)->group(function () use ($name, $prefix) {
+    $name = "$name.$prefix"; // admin.service
+    Route::get('/', 'index')->name($name)->middleware("permission:$name");
+    Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+    Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+    Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+    Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+    Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+    Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
     Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
 });
 
