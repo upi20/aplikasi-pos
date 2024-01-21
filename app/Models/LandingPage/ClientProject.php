@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\LandingPage;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Haruncpi\LaravelUserActivity\Traits\Loggable;
@@ -21,9 +21,9 @@ class ClientProject extends Model
     ];
 
     protected $primaryKey = 'id';
-    protected $table = 'client_project';
-    const tableName = 'client_project';
-    const image_folder = '/upload/client/project';
+    protected $table = 'landing_page_client_project';
+    const tableName = 'landing_page_client_project';
+    const image_folder = '/upload/landing_page/client/project';
 
     public function sluggable(): array
     {

@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\LandingPage;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -19,10 +19,10 @@ class Service extends Model
     ];
 
     protected $primaryKey = 'id';
-    protected $table = 'services';
-    const tableName = 'services';
-    const feCacheKey = 'feService';
-    const settingKey = 'setting.services';
+    protected $table = 'landing_page_services';
+    const tableName = 'landing_page_services';
+    const feCacheKey = 'landingPageService';
+    const settingKey = 'setting.landing_page.services';
 
     public static function getFeViewData()
     {

@@ -1,34 +1,31 @@
 <?php
 
-namespace App\Http\Controllers\Admin;
+namespace App\Http\Controllers\Admin\LandingPage;
 
 use App\Http\Controllers\Controller;
-use App\Models\Client;
-use App\Models\ClientProject;
+use App\Models\LandingPage\Client;
 use Illuminate\Http\Request;
 use League\Config\Exception\ValidationException;
 use Yajra\DataTables\Facades\DataTables;
 
-class ClientProjectController extends Controller
+class ClientController extends Controller
 {
     private $validate_model = [
-        'client_id' => ['required', 'integer'],
         'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg',
         'urutan' => ['nullable', 'integer'],
         'title' => ['required', 'string'],
     ];
 
-    private $image_folder = ClientProject::image_folder;
+    private $image_folder = Client::image_folder;
+    private $key = Client::settingKey;
 
-    public function index(Request $request, Client $client)
+    public function index(Request $request)
     {
-        if (is_null($client->title)) return redirect(route(h_prefix(min: 1)));
-
-        $page_attr = adminBreadcumb(h_prefix(min: 2), isChild: true, title: 'Client Project');
-        $page_attr['navigation'] = h_prefix(min: 2);
-
-        $view = path_view('pages.admin.client_project');
-        $data = compact('page_attr', 'view', 'client');
+        if (request()->ajax()) return $this->datatable($request);
+        $page_attr = adminBreadcumb(h_prefix());
+        $setting = $this->getSetting();
+        $view = path_view('pages.admin.landing_page.client');
+        $data = compact('page_attr', 'setting', 'view');
         $data['compact'] = $data;
         return view($view, $data);
     }
@@ -38,11 +35,10 @@ class ClientProjectController extends Controller
         try {
             $request->validate($this->validate_model);
 
-            $model = new ClientProject();
-            $urutan = $request->urutan ?? ((ClientProject::max('urutan') ?? 0) + 1);
+            $model = new Client();
+            $urutan = $request->urutan ?? ((Client::max('urutan') ?? 0) + 1);
             $model->urutan = $urutan;
             $model->title = $request->title;
-            $model->client_id = $request->client_id;
             $model->save();
 
             // simpan foto
@@ -68,15 +64,14 @@ class ClientProjectController extends Controller
     public function update(Request $request): mixed
     {
         try {
-            $model = ClientProject::findOrFail($request->id);
+            $model = Client::findOrFail($request->id);
             $request->validate(array_merge(['id' => [
                 'required', 'int',
             ]], $this->validate_model));
 
-            $urutan = $request->urutan ?? ((ClientProject::max('urutan') ?? 0) + 1);
+            $urutan = $request->urutan ?? ((Client::max('urutan') ?? 0) + 1);
             $model->urutan = $urutan;
             $model->title = $request->title;
-            $model->client_id = $request->client_id;
             $model->save();
 
             // foto handle
@@ -107,7 +102,7 @@ class ClientProjectController extends Controller
         }
     }
 
-    public function delete(ClientProject $model): mixed
+    public function delete(Client $model): mixed
     {
         try {
             $model->delete();
@@ -133,7 +128,7 @@ class ClientProjectController extends Controller
     {
         try {
             foreach ($request->ids as $id) {
-                $return = $this->delete(ClientProject::find($id));
+                $return = $this->delete(Client::find($id));
                 if ($return->getStatusCode() != 200) {
                     return response()->json($return->original, $return->getStatusCode());
                 }
@@ -149,22 +144,38 @@ class ClientProjectController extends Controller
 
     public function find(Request $request)
     {
-        $get = ClientProject::findOrFail($request->id);
+        $get = Client::findOrFail($request->id);
         $get->foto_link = $get->fotoUrl();
         return $get;
     }
 
-    public function perbaiki_urutan(Request $request)
+    public function setting(Request $request)
     {
-        return ClientProject::perbaiki_urutan($request->client_id);
+        setting_set("$this->key.visible", $request->visible != null, true);
+        setting_set("$this->key.title", $request->title, true);
+        setting_set("$this->key.sub_title", $request->sub_title, true);
+        return response()->json([]);
     }
 
-    public function datatable(Request $request)
+    public function perbaiki_urutan(Request $request)
     {
-        $model = ClientProject::query();
-        if (isset($request->filter['client_id'])) $model->whereClientId($request->filter['client_id']);
+        return Client::perbaiki_urutan();
+    }
+
+    public function getSetting()
+    {
+        return (object)[
+            'visible' => setting_get("$this->key.visible", db: true),
+            'title' => setting_get("$this->key.title", db: true),
+            'sub_title' => setting_get("$this->key.sub_title", db: true),
+        ];
+    }
+
+    private function datatable(Request $request)
+    {
+        $model = Client::query();
         return DataTables::eloquent($model)
-            ->addColumn('foto_link', function (ClientProject $client) {
+            ->addColumn('foto_link', function (Client $client) {
                 return $client->fotoUrl();
             })
             ->toJson();

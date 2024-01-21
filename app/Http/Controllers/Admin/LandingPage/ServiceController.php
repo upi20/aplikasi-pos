@@ -1,9 +1,9 @@
 <?php
 
-namespace App\Http\Controllers\Admin;
+namespace App\Http\Controllers\Admin\LandingPage;
 
 use App\Http\Controllers\Controller;
-use App\Models\Service;
+use App\Models\LandingPage\Service;
 use Illuminate\Http\Request;
 use League\Config\Exception\ValidationException;
 use Yajra\DataTables\Facades\DataTables;
@@ -23,7 +23,7 @@ class ServiceController extends Controller
         if (request()->ajax()) return $this->datatable($request);
         $page_attr = adminBreadcumb(h_prefix());
         $setting = $this->getSetting();
-        $view = path_view('pages.admin.service');
+        $view = path_view('pages.admin.landing_page.service');
         $data = compact('page_attr', 'setting', 'view');
         $data['compact'] = $data;
         return view($view, $data);

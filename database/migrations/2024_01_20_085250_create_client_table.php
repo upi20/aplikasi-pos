@@ -1,6 +1,6 @@
 <?php
 
-use App\Models\Client;
+use App\Models\LandingPage\Client;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;

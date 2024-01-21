@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\LandingPage;
 
 use Cviebrock\EloquentSluggable\Sluggable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
@@ -21,10 +21,10 @@ class Article extends Model
     ];
 
     protected $primaryKey = 'id';
-    protected $table = 'articles';
-    const tableName = 'articles';
-    const feCacheKey = 'feArticle';
-    const settingKey = 'setting.articles';
+    protected $table = 'landing_page_articles';
+    const tableName = 'landing_page_articles';
+    const feCacheKey = 'landingPageArticle';
+    const settingKey = 'setting.landing_page.articles';
 
     public function sluggable(): array
     {
