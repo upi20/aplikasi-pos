@@ -16,7 +16,6 @@ use App\Models\Utility\NotifDepanAtas;
 use App\Models\Versioning;
 
 // career
-use App\Models\Home\Client;
 use App\Models\Home\Contribution;
 use App\Models\Home\Journey;
 use App\Models\Home\JourneyItem;
@@ -58,6 +57,8 @@ use Illuminate\Console\Command;
 // landing page
 use App\Models\Service;
 use App\Models\Article;
+use App\Models\Client;
+use App\Models\ClientProject;
 
 class backup extends Command
 {
@@ -171,6 +172,8 @@ class backup extends Command
             'landingpage' => [
                 Article::tableName,
                 Service::tableName,
+                Client::tableName,
+                ClientProject::tableName,
             ],
         ];
         if ($opt_users == 1 || $arg_type == 'users') echo shell_exec('php artisan iseed users --force --chunksize=100');
