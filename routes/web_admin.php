@@ -49,7 +49,6 @@ use App\Http\Controllers\Admin\Setting\FrontController;
 use App\Http\Controllers\Admin\Setting\HomeController;
 use App\Http\Controllers\Admin\Setting\HomeSliderController;
 use App\Http\Controllers\Admin\Setting\VisiMisiController;
-use App\Http\Controllers\Admin\Setting\AboutController;
 
 // Utility ============================================================================================================
 use App\Http\Controllers\Admin\Utility\HariBesarNasionalController;
@@ -166,6 +165,7 @@ use App\Http\Controllers\Admin\LandingPage\ServiceController;
 use App\Http\Controllers\Admin\LandingPage\ClientController;
 use App\Http\Controllers\Admin\LandingPage\ClientProjectController;
 use App\Http\Controllers\Admin\LandingPage\HeroController;
+use App\Http\Controllers\Admin\LandingPage\AboutController;
 // ====================================================================================================================
 // ====================================================================================================================
 
@@ -585,23 +585,18 @@ $prefix = 'landing_page';
 Route::prefix($prefix)->group(function () use ($name, $prefix) {
     $name = "$name.$prefix"; // admin.landing_page
 
-    $prefix = 'hero';
+    $prefix = 'home';
     Route::prefix($prefix)->controller(HeroController::class)->group(function () use ($name, $prefix) {
-        $name = "$name.$prefix"; // admin.landing_page.hero
+        $name = "$name.$prefix"; // admin.landing_page.home
         Route::get('/', 'index')->name($name)->middleware("permission:$name");
         Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
     });
 
-    $prefix = 'article';
-    Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
-        $name = "$name.$prefix"; // admin.landing_page.article
+    $prefix = 'about';
+    Route::prefix($prefix)->controller(AboutController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.setting.about
         Route::get('/', 'index')->name($name)->middleware("permission:$name");
-        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
-        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
         Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
-        Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
-        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
-        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
     });
 
     $prefix = 'service';
@@ -645,6 +640,18 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
             Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
             Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
         });
+    });
+
+    $prefix = 'article';
+    Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.article
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
     });
 });
 
@@ -805,13 +812,6 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
     $prefix = 'visi_misi';
     Route::prefix($prefix)->controller(VisiMisiController::class)->group(function () use ($name, $prefix) {
         $name = "$name.$prefix"; // admin.setting.visi_misi
-        Route::get('/', 'index')->name($name)->middleware("permission:$name");
-        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
-    });
-
-    $prefix = 'about';
-    Route::prefix($prefix)->controller(AboutController::class)->group(function () use ($name, $prefix) {
-        $name = "$name.$prefix"; // admin.setting.about
         Route::get('/', 'index')->name($name)->middleware("permission:$name");
         Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
     });
