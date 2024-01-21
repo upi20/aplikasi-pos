@@ -130,13 +130,13 @@ class backup extends Command
             //     RoleHasMenu::tableName,
             //     MenuFrontend::tableName,
             // ],
-            // 'utility' => [
-            //     NotifDepanAtas::tableName,
-            //     NotifAdminAtas::tableName,
-            //     HariBesarNasional::tableName,
-            //     Versioning::tableName,
-            //     Setting::tableName,
-            // ],
+            'utility' => [
+                NotifDepanAtas::tableName,
+                NotifAdminAtas::tableName,
+                HariBesarNasional::tableName,
+                Versioning::tableName,
+                Setting::tableName,
+            ],
             // 'contact' => [
             //     ListContact::tableName,
             //     Message::tableName,

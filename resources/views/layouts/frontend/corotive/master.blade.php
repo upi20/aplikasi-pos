@@ -372,7 +372,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 						<img class="image-banner d-none md-none lg-block xl-none" src="{{asset('assets/frontend/images/main-slider/1.jpg')}}" alt="Hero Large">
 						<!-- xl -->
 						<img class="image-banner d-none md-none lg-none xl-block xxl-none" src="{{asset('assets/frontend/images/main-slider/1.jpg')}}" alt="Hero Extra large">
-						<!-- xl -->
+						<!-- xxl -->
 						<img class="image-banner d-none md-none lg-none xl-none xxl-block" src="{{asset('assets/frontend/images/main-slider/1.jpg')}}" alt="Hero Extra extra large">
 					</figure>
 				</div>

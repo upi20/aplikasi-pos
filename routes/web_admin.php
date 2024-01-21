@@ -66,7 +66,7 @@ use App\Http\Controllers\Admin\Home\PengurusController;
 use App\Http\Controllers\Admin\Home\ProgramPembelajaranController;
 use App\Http\Controllers\Admin\Home\TestimonialController;
 use App\Http\Controllers\Admin\Home\ContributionController;
-use App\Http\Controllers\Admin\Home\HeroController;
+
 use App\Http\Controllers\Admin\Home\JourneyController;
 use App\Http\Controllers\Admin\Home\JourneyItemController;
 use App\Http\Controllers\Admin\Home\NetworkController;
@@ -165,6 +165,7 @@ use App\Http\Controllers\Admin\LandingPage\ArticleController;
 use App\Http\Controllers\Admin\LandingPage\ServiceController;
 use App\Http\Controllers\Admin\LandingPage\ClientController;
 use App\Http\Controllers\Admin\LandingPage\ClientProjectController;
+use App\Http\Controllers\Admin\LandingPage\HeroController;
 // ====================================================================================================================
 // ====================================================================================================================
 
@@ -583,6 +584,14 @@ Route::prefix($prefix)->controller(TNCController::class)->group(function () use 
 $prefix = 'landing_page';
 Route::prefix($prefix)->group(function () use ($name, $prefix) {
     $name = "$name.$prefix"; // admin.landing_page
+
+    $prefix = 'hero';
+    Route::prefix($prefix)->controller(HeroController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.hero
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+    });
+
     $prefix = 'article';
     Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
         $name = "$name.$prefix"; // admin.landing_page.article
