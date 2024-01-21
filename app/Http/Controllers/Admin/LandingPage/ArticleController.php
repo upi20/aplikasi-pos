@@ -1,30 +1,29 @@
 <?php
 
-namespace App\Http\Controllers\Admin;
+namespace App\Http\Controllers\Admin\LandingPage;
 
 use App\Http\Controllers\Controller;
-use App\Models\Client;
+use App\Models\LandingPage\Article;
 use Illuminate\Http\Request;
 use League\Config\Exception\ValidationException;
 use Yajra\DataTables\Facades\DataTables;
 
-class ClientController extends Controller
+class ArticleController extends Controller
 {
     private $validate_model = [
-        'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg',
-        'urutan' => ['nullable', 'integer'],
         'title' => ['required', 'string'],
+        'date' => ['required', 'date'],
+        'link' => ['required', 'string'],
     ];
 
-    private $image_folder = Client::image_folder;
-    private $key = Client::settingKey;
+    private $key = Article::settingKey;
 
     public function index(Request $request)
     {
         if (request()->ajax()) return $this->datatable($request);
         $page_attr = adminBreadcumb(h_prefix());
         $setting = $this->getSetting();
-        $view = path_view('pages.admin.client');
+        $view = path_view('pages.admin.landing_page.article');
         $data = compact('page_attr', 'setting', 'view');
         $data['compact'] = $data;
         return view($view, $data);
@@ -35,23 +34,13 @@ class ClientController extends Controller
         try {
             $request->validate($this->validate_model);
 
-            $model = new Client();
-            $urutan = $request->urutan ?? ((Client::max('urutan') ?? 0) + 1);
-            $model->urutan = $urutan;
+            $model = new Article();
             $model->title = $request->title;
+            $model->date = $request->date;
+            $model->link = $request->link;
             $model->save();
+            Article::feClearCache();
 
-            // simpan foto
-            $foto = '';
-            if ($image = $request->file('foto')) {
-                $foto = $model->slug . date('YmdHis') . '.' . $image->getClientOriginalExtension();
-                $image->move(public_path($this->image_folder), $foto);
-            }
-
-            $model->foto = $foto;
-            $model->save();
-
-            Client::feClearCache();
             return response()->json();
         } catch (ValidationException $error) {
             return response()->json([
@@ -64,34 +53,16 @@ class ClientController extends Controller
     public function update(Request $request): mixed
     {
         try {
-            $model = Client::findOrFail($request->id);
+            $model = Article::findOrFail($request->id);
             $request->validate(array_merge(['id' => [
                 'required', 'int',
             ]], $this->validate_model));
 
-            $urutan = $request->urutan ?? ((Client::max('urutan') ?? 0) + 1);
-            $model->urutan = $urutan;
             $model->title = $request->title;
+            $model->date = $request->date;
+            $model->link = $request->link;
             $model->save();
-
-            // foto handle
-            $foto = '';
-            if ($image = $request->file('foto')) {
-                $foto = $model->slug . date('YmdHis') . '.' . $image->getClientOriginalExtension();
-                $image->move(public_path($this->image_folder), $foto);
-
-                // delete foto
-                if ($model->foto) {
-                    $path = public_path("$this->image_folder/$model->foto");
-                    delete_file($path);
-                }
-
-                // save foto
-                $model->foto = $foto;
-                $model->save();
-            }
-
-            Client::feClearCache();
+            Article::feClearCache();
 
             return response()->json();
         } catch (ValidationException $error) {
@@ -102,19 +73,11 @@ class ClientController extends Controller
         }
     }
 
-    public function delete(Client $model): mixed
+    public function delete(Article $model): mixed
     {
         try {
             $model->delete();
-
-            // delete foto
-            if ($model->foto) {
-                $path = public_path("$this->image_folder/$model->foto");
-                delete_file($path);
-            }
-
-            Client::feClearCache();
-
+            Article::feClearCache();
             return response()->json();
         } catch (ValidationException $error) {
             return response()->json([
@@ -128,7 +91,7 @@ class ClientController extends Controller
     {
         try {
             foreach ($request->ids as $id) {
-                $return = $this->delete(Client::find($id));
+                $return = $this->delete(Article::find($id));
                 if ($return->getStatusCode() != 200) {
                     return response()->json($return->original, $return->getStatusCode());
                 }
@@ -144,9 +107,7 @@ class ClientController extends Controller
 
     public function find(Request $request)
     {
-        $get = Client::findOrFail($request->id);
-        $get->foto_link = $get->fotoUrl();
-        return $get;
+        return Article::findOrFail($request->id);
     }
 
     public function setting(Request $request)
@@ -159,7 +120,7 @@ class ClientController extends Controller
 
     public function perbaiki_urutan(Request $request)
     {
-        return Client::perbaiki_urutan();
+        return Article::perbaiki_urutan();
     }
 
     public function getSetting()
@@ -171,12 +132,11 @@ class ClientController extends Controller
         ];
     }
 
-    private function datatable(Request $request)
-    {
-        $model = Client::query();
+    private function datatable(Request $request){
+        $model = Article::query();
         return DataTables::eloquent($model)
-            ->addColumn('foto_link', function (Client $client) {
-                return $client->fotoUrl();
+            ->addColumn('date_str', function (Article $article) {
+                return carbon_parse($article->date, 'd F Y');
             })
             ->toJson();
     }

@@ -90,7 +90,7 @@ use App\Http\Controllers\Admin\Address\ProvinceController;
 use App\Http\Controllers\Admin\Address\RegencieController;
 use App\Http\Controllers\Admin\Address\DistrictController;
 use App\Http\Controllers\Admin\Address\VillageController;
-use App\Http\Controllers\Admin\ArticleController;
+
 // Bussiness Matching =================================================================================================
 use App\Http\Controllers\Admin\BusinessMatching\TenantController;
 use App\Http\Controllers\Admin\BusinessMatching\PengunjungController;
@@ -157,12 +157,14 @@ use App\Http\Controllers\Admin\Product\PayrollManagementController;
 use App\Http\Controllers\Admin\Product\RecruitmentProcessController;
 use App\Http\Controllers\Admin\Product\ToolsController;
 use App\Http\Controllers\Admin\Register\RegisterController;
-use App\Http\Controllers\Admin\ServiceController;
 use App\Http\Controllers\Admin\Team\KateogriController;
 use App\Http\Controllers\Admin\TNC\TNCController;
-use App\Http\Controllers\Admin\ClientController;
-use App\Http\Controllers\Admin\ClientProjectController;
 
+// Landing Page =======================================================================================================
+use App\Http\Controllers\Admin\LandingPage\ArticleController;
+use App\Http\Controllers\Admin\LandingPage\ServiceController;
+use App\Http\Controllers\Admin\LandingPage\ClientController;
+use App\Http\Controllers\Admin\LandingPage\ClientProjectController;
 // ====================================================================================================================
 // ====================================================================================================================
 
@@ -578,35 +580,24 @@ Route::prefix($prefix)->controller(TNCController::class)->group(function () use 
 
 
 // Landing Page ======================================================================================
-$prefix = 'article';
-Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
-    $name = "$name.$prefix"; // admin.article
-    Route::get('/', 'index')->name($name)->middleware("permission:$name");
-    Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
-    Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
-    Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
-    Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
-    Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
-    Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
-});
-
-$prefix = 'service';
-Route::prefix($prefix)->controller(ServiceController::class)->group(function () use ($name, $prefix) {
-    $name = "$name.$prefix"; // admin.service
-    Route::get('/', 'index')->name($name)->middleware("permission:$name");
-    Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
-    Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
-    Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
-    Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
-    Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
-    Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
-    Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
-});
-
-$prefix = 'client';
+$prefix = 'landing_page';
 Route::prefix($prefix)->group(function () use ($name, $prefix) {
-    $name = "$name.$prefix"; // admin.client
-    Route::controller(ClientController::class)->group(function () use ($name) {
+    $name = "$name.$prefix"; // admin.landing_page
+    $prefix = 'article';
+    Route::prefix($prefix)->controller(ArticleController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.article
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'service';
+    Route::prefix($prefix)->controller(ServiceController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.service
         Route::get('/', 'index')->name($name)->middleware("permission:$name");
         Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
         Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
@@ -617,25 +608,36 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
         Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
     });
 
-    $prefix = 'project';
-    Route::prefix($prefix)->controller(ClientProjectController::class)->group(function () use ($name, $prefix) {
-        $name = "$name.$prefix"; // admin.client.project
-        Route::get('/datatable', 'datatable')->name("$name.datatable")->middleware("permission:$name.datatable");
-        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
-        Route::get('/', 'index')->name($name)->middleware("permission:$name");
-        Route::get('/{client:slug}', 'index')->name($name)->middleware("permission:$name");
-        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
-        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
-        Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
-        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
-        Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
-        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    $prefix = 'client';
+    Route::prefix($prefix)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.client
+        Route::controller(ClientController::class)->group(function () use ($name) {
+            Route::get('/', 'index')->name($name)->middleware("permission:$name");
+            Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+            Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+            Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+            Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+            Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+            Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
+            Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+        });
+
+        $prefix = 'project';
+        Route::prefix($prefix)->controller(ClientProjectController::class)->group(function () use ($name, $prefix) {
+            $name = "$name.$prefix"; // admin.landing_page.client.project
+            Route::get('/datatable', 'datatable')->name("$name.datatable")->middleware("permission:$name.datatable");
+            Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+            Route::get('/', 'index')->name($name)->middleware("permission:$name");
+            Route::get('/{client:slug}', 'index')->name($name)->middleware("permission:$name");
+            Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+            Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+            Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+            Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+            Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
+            Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+        });
     });
 });
-
-
-
-
 
 
 $prefix = 'utility';

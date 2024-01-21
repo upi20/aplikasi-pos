@@ -55,10 +55,10 @@ use Illuminate\Console\Command;
 
 
 // landing page
-use App\Models\Service;
-use App\Models\Article;
-use App\Models\Client;
-use App\Models\ClientProject;
+use App\Models\LandingPage\Service;
+use App\Models\LandingPage\Article;
+use App\Models\LandingPage\Client;
+use App\Models\LandingPage\ClientProject;
 
 class backup extends Command
 {
@@ -109,66 +109,64 @@ class backup extends Command
         }
 
         $tables =  [
-            'artikel' => [
-                Artikel::tableName,
-                Tag::tableName,
-                Kategori::tableName,
-                TagArtikel::tableName,
-                KategoriArtikel::tableName,
-            ],
-            'frontend' => [
-                SocialMedia::tableName,
-                FooterLinkList::tableName,
-            ],
-            'permissions' => [
-                $tableNames['roles'],
-                $tableNames['permissions'],
-                $tableNames['model_has_permissions'],
-                $tableNames['model_has_roles'],
-                $tableNames['role_has_permissions'],
-                MenuAdmin::tableName,
-                RoleHasMenu::tableName,
-                MenuFrontend::tableName,
-            ],
-            'utility' => [
-                NotifDepanAtas::tableName,
-                NotifAdminAtas::tableName,
-                HariBesarNasional::tableName,
-                Versioning::tableName,
-                Setting::tableName,
-            ],
-            'contact' => [
-                ListContact::tableName,
-                Message::tableName,
-            ],
-            'home' => [
-                Testimonial::tableName,
-                Client::tableName,
-                Support::tableName,
-                SupportItem::tableName,
-                Service::tableName,
-                ServiceItem::tableName,
-                Journey::tableName,
-                JourneyItem::tableName,
-                Contribution::tableName,
-            ],
-            'product' => [
-                RecruitmentProcess::tableName,
-                Methodology::tableName,
-                MethodologyItem::tableName,
-                Tools::tableName,
-                ToolsItem::tableName,
-                ContractManagement::tableName,
-                AvailableFor::tableName,
-                HeadcountManagement::tableName,
-                HeadcountManagementItem::tableName,
-                PayrollManagement::tableName,
-                Solution::tableName,
-                SolutionItem::tableName,
-            ],
-            'industry' => [
-                Industry::tableName,
-            ],
+            // 'artikel' => [
+            //     Artikel::tableName,
+            //     Tag::tableName,
+            //     Kategori::tableName,
+            //     TagArtikel::tableName,
+            //     KategoriArtikel::tableName,
+            // ],
+            // 'frontend' => [
+            //     SocialMedia::tableName,
+            //     FooterLinkList::tableName,
+            // ],
+            // 'permissions' => [
+            //     $tableNames['roles'],
+            //     $tableNames['permissions'],
+            //     $tableNames['model_has_permissions'],
+            //     $tableNames['model_has_roles'],
+            //     $tableNames['role_has_permissions'],
+            //     MenuAdmin::tableName,
+            //     RoleHasMenu::tableName,
+            //     MenuFrontend::tableName,
+            // ],
+            // 'utility' => [
+            //     NotifDepanAtas::tableName,
+            //     NotifAdminAtas::tableName,
+            //     HariBesarNasional::tableName,
+            //     Versioning::tableName,
+            //     Setting::tableName,
+            // ],
+            // 'contact' => [
+            //     ListContact::tableName,
+            //     Message::tableName,
+            // ],
+            // 'home' => [
+            //     Testimonial::tableName,
+            //     Support::tableName,
+            //     SupportItem::tableName,
+            //     ServiceItem::tableName,
+            //     Journey::tableName,
+            //     JourneyItem::tableName,
+            //     Contribution::tableName,
+            // ],
+            // 'product' => [
+            //     RecruitmentProcess::tableName,
+            //     Methodology::tableName,
+            //     MethodologyItem::tableName,
+            //     Tools::tableName,
+            //     ToolsItem::tableName,
+            //     ContractManagement::tableName,
+            //     AvailableFor::tableName,
+            //     HeadcountManagement::tableName,
+            //     HeadcountManagementItem::tableName,
+            //     PayrollManagement::tableName,
+            //     Solution::tableName,
+            //     SolutionItem::tableName,
+            // ],
+            // 'industry' => [
+            //     Industry::tableName,
+            // ],
             'landingpage' => [
                 Article::tableName,
                 Service::tableName,

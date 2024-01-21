@@ -1,8 +1,7 @@
 <?php
 
-namespace App\Models;
+namespace App\Models\LandingPage;
 
-use App\Models\ClientProject;
 use Cviebrock\EloquentSluggable\Sluggable;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
@@ -22,11 +21,11 @@ class Client extends Model
     ];
 
     protected $primaryKey = 'id';
-    protected $table = 'clients';
-    const tableName = 'clients';
-    const feCacheKey = 'feClient';
-    const settingKey = 'setting.client';
-    const image_folder = '/upload/client';
+    protected $table = 'landing_page_clients';
+    const tableName = 'landing_page_clients';
+    const feCacheKey = 'landingPageClient';
+    const settingKey = 'setting.landing_page.client';
+    const image_folder = '/upload/landing_page/client';
 
     public function sluggable(): array
     {

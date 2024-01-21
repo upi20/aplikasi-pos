@@ -69,5 +69,9 @@ class DatabaseSeeder extends Seeder
         $this->call(ProductHcItemTableSeeder::class);
         $this->call(ProductPayrollManagementTableSeeder::class);
         $this->call(FooterLinkListTableSeeder::class);
+        $this->call(LandingPageArticlesTableSeeder::class);
+        $this->call(LandingPageServicesTableSeeder::class);
+        $this->call(LandingPageClientsTableSeeder::class);
+        $this->call(LandingPageClientProjectTableSeeder::class);
     }
 }

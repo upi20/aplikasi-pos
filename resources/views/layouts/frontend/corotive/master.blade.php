@@ -181,9 +181,6 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 									<a href="#client" class="scroll-to-target" data-offset="-70" data-name="client" data-target="#client">Client</a>
 								</li>
 								<li class="nav-menu-item">
-									<a href="#project" class="scroll-to-target" data-offset="-70" data-name="project" data-target="#project">Project</a>
-								</li>
-								<li class="nav-menu-item">
 									<a href="#article" class="scroll-to-target" data-offset="-60" data-name="article" data-target="#article">Article</a>
 								</li>
 								<li class="nav-menu-item">
