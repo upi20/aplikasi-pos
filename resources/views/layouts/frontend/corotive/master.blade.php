@@ -865,7 +865,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 									</span>
 								</h1>
 								<ul class="social-icon-two">
-									<li><a href="#"><i class="fab fa-twitter"></i></a></li>
+									{{-- <li><a href="#"><i class="fab fa-twitter"></i></a></li> --}}
 									<li><a href="#"><i class="fab fa-facebook"></i></a></li>
 									<li><a href="#"><i class="fa-brands fa-tiktok"></i></a></li>
 									<li><a href="#"><i class="fab fa-instagram"></i></a></li>
@@ -881,6 +881,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 										<ul class="user-links">
 											<li>Pasirwangi Raya Kav. 3 Bandung, </li>
 											<li>West Java, Indonesia.</li>
+											{{-- dd(explode("\n", $setting->footer_address)); --}}
 										</ul>
 									</div>
 								</div>

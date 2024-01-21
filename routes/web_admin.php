@@ -166,6 +166,8 @@ use App\Http\Controllers\Admin\LandingPage\ClientController;
 use App\Http\Controllers\Admin\LandingPage\ClientProjectController;
 use App\Http\Controllers\Admin\LandingPage\HeroController;
 use App\Http\Controllers\Admin\LandingPage\AboutController;
+use App\Http\Controllers\Admin\LandingPage\ContactController;
+
 // ====================================================================================================================
 // ====================================================================================================================
 
@@ -594,7 +596,7 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
 
     $prefix = 'about';
     Route::prefix($prefix)->controller(AboutController::class)->group(function () use ($name, $prefix) {
-        $name = "$name.$prefix"; // admin.setting.about
+        $name = "$name.$prefix"; // admin.landing_page.about
         Route::get('/', 'index')->name($name)->middleware("permission:$name");
         Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
     });
@@ -652,6 +654,14 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
         Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
         Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
         Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'contact';
+    Route::prefix($prefix)->controller(ContactController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.contact
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::post('/update_cta', 'update_cta')->name("$name.update_cta")->middleware("permission:$name.update_cta");
+        Route::post('/update_footer', 'update_footer')->name("$name.update_footer")->middleware("permission:$name.update_cta");
     });
 });
 
