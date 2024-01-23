@@ -127,6 +127,11 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			filter: none;
 			animation: fadeIn 0.5s ease; 
 		}
+		
+		.client-list .card:hover{
+			background-color: #fafafa;
+		}
+
 		@keyframes fadeIn {
       from {
         opacity: 0;
@@ -445,7 +450,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<div class="inner">
 									<i class="icon flaticon-pen-tool"></i>
 									<h4 class="title"><a href="javascript:void(0)">Exhibition</a></h4>
-									<div class="text">We create a unique public display, regarding to your objectives..</div>
+									<div class="text">We create a unique public display, regarding to your objectives.</div>
 								</div>
 							</div>
 						</div>
@@ -499,10 +504,10 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 				
 				<div class="client-list owl-carousel owl-theme wow fadeInRight" id="client-slider">
 						@foreach ($clients as $client)
-								<div class="item">
+								<div class="item" onclick="showClient('{{ $client->id }}')">
 										<div class="card wow fadeInRight" data-wow-delay="0.1s">
 												<div class="card-body">
-														<img class="owl-lazy" data-src="{{ $client->fotoUrl() }}" alt="{{ $client->nama }}">
+														<img class="owl-lazy" data-src="{{ $client->fotoUrl() }}" alt="{{ $client->title }}">
 												</div>
 										</div>
 								</div>
@@ -512,254 +517,6 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		</section>
 		<!-- End Services Section-->
 	
-		{{-- <!-- Project Section -->
-		<section class="project-section-two" id="project">
-			<div class="bg bg-pattern-13"></div>
-			<div class="auto-container">
-				<div class="sec-title">
-					<div class="row">
-						<div class="col-lg-6">
-							<h2 class="words-rotate-in text-split">Our <span class="color1">Project</span></h2>
-						</div>
-					</div>
-				</div>
-				<!--MixitUp Galery-->
-				<div class="mixitup-gallery">
-					<!--Filter-->
-					<div class="filters">
-						<ul class="filter-btns">
-							<li class="active filter clink" data-role="button" data-filter="all">SHOW ALL</li>
-							<li class="filter clink" data-role="button" data-filter=".djarum">Djarum</li>
-							<li class="filter clink" data-role="button" data-filter=".tri">3 Tri</li>
-							<li class="filter clink" data-role="button" data-filter=".trans7">Trans 7</li>
-							<li class="filter clink" data-role="button" data-filter=".net">NET.</li>
-							<li class="filter clink" data-role="button" data-filter=".kawasaki">Kawasaki</li>
-							<li class="filter clink" data-role="button" data-filter=".kemenkopukm">KEMENKOPUKM</li>
-							<li class="filter clink" data-role="button" data-filter=".other">Other</li>
-						</ul>
-					</div>    
-					
-					@php
-						$client_col = " col-md-6 col-sm-12";
-					@endphp
-					<div class="filter-list row">
-
-						
-						<div class="project-block-two mix all djarum {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/djarum-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/djarum-1.png')}}" alt="djarum">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix djarum {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/djarum-2.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/djarum-2.png')}}" alt="djarum-2.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						
-
-						
-
-						<div class="project-block-two mix all tri {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/tri-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/tri-1.png')}}" alt="tri-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix tri {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/tri-2.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/tri-2.png')}}" alt="tri-2.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix tri {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/tri-3.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/tri-3.png')}}" alt="tri-3.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-
-						
-
-						<div class="project-block-two mix all trans7 {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/trans7-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/trans7-1.png')}}" alt="trans7-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix trans7 {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/trans7-2.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/trans7-2.png')}}" alt="trans7-2.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-
-						
-
-						<div class="project-block-two mix all net {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/net-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/net-1.png')}}" alt="net-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-						
-
-						<div class="project-block-two mix all kawasaki {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/kawasaki-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/kawasaki-1.png')}}" alt="kawasaki-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix kawasaki {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/kawasaki-2.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/kawasaki-2.png')}}" alt="kawasaki-2.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-						
-
-						<div class="project-block-two mix all kemenkopukm {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/kemenkopukm-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/kemenkopukm-1.png')}}" alt="kemenkopukm-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix kemenkopukm {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/kemenkopukm-2.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/kemenkopukm-2.png')}}" alt="kemenkopukm-2.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-						
-
-						<div class="project-block-two mix other {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/pouyen-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/pouyen-1.png')}}" alt="pouyen-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix other {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/bayer-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/bayer-1.png')}}" alt="bayer-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix other {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/harris-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/harris-1.png')}}" alt="harris-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix other {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/showa-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/showa-1.png')}}" alt="showa-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-						<div class="project-block-two mix other {{$client_col}}">
-							<div class="inner-box">
-								<div class="image-box">
-									<figure class="image">
-										<a href="{{asset('assets/projects/galenium-1.png')}}" class="lightbox-image" data-fancybox="gallery">
-											<img class="lazy" data-src="{{asset('assets/projects/galenium-1.png')}}" alt="galenium-1.png">
-										</a>
-									</figure>
-								</div>
-							</div>
-						</div>
-
-					</div>
-				</div>
-			</div>
-		</section>
-		<!--End Project Section --> --}}
-
 		<!-- News Section -->
 		<section class="news-section style-two" id="article">
 			<div class="bg bg-pattern-15"></div>
@@ -914,6 +671,19 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 		<!--End Main Footer -->
 	</div>
 	
+
+	<!-- Modal -->
+	<div class="modal fade" id="modalClient" tabindex="-1" aria-labelledby="modalClientLabel" aria-hidden="true">
+		<div class="modal-dialog modal-xl">
+			<div class="modal-content bg-dark">
+				<div class="modal-header">
+					<h5 class="modal-title text-white" id="modalClientLabel"></h5>
+					<button type="button" class="text-white btn btn-sm" data-bs-dismiss="modal" aria-label="Close">X</button>
+				</div>
+				<div class="modal-body" id="modalClientBody">
+				</div>
+			</div>
+		</div>
 	<!-- Scroll To Top -->
 	<a href="https://wa.me/+6281388993637" class="whatsapp" target="_blank">
 		<i class="fa-brands fa-whatsapp"></i>
@@ -968,6 +738,21 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
     autoplayHoverPause: true,
     lazyLoad: true,
   });
+
+	const clients = JSON.parse(`@json($clients)`);
+	function showClient(id){
+		$('#modalClient').modal('show');
+		$('#modalClientLabel').html('');
+		$('#modalClientBody').html('');
+		const client = clients.find(e=> e.id == id);
+		if (client) {
+			$('#modalClientLabel').html(client.title);
+			client.projects.forEach(project => {
+				$('#modalClientBody').append(`<h6 class="mb-1 text-white">${project.title}</h6>
+					<img src="${project.foto_url}" alt="${project.title}" class="w-100 mb-5">`);
+			});
+		}
+	}
 	</script>
 </body>
 
