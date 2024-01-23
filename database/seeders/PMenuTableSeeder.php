@@ -40,64 +40,12 @@ class PMenuTableSeeder extends Seeder
                 'icon' => 'fas fa-users',
                 'route' => 'admin.user',
                 'sequence' => 44,
-                'active' => 1,
+                'active' => 0,
                 'type' => 1,
                 'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-28 02:50:07',
+                'updated_at' => '2024-01-23 22:21:46',
             ),
             2 => 
-            array (
-                'id' => 351,
-                'parent_id' => NULL,
-                'title' => 'Article',
-                'icon' => 'fas fa-file-alt',
-                'route' => NULL,
-                'sequence' => 24,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            3 => 
-            array (
-                'id' => 352,
-                'parent_id' => 351,
-                'title' => 'List Article',
-                'icon' => NULL,
-                'route' => 'admin.artikel.data',
-                'sequence' => 25,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            4 => 
-            array (
-                'id' => 353,
-                'parent_id' => 351,
-                'title' => 'Article Categories',
-                'icon' => NULL,
-                'route' => 'admin.artikel.kategori',
-                'sequence' => 26,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            5 => 
-            array (
-                'id' => 354,
-                'parent_id' => 351,
-                'title' => 'Article Tags',
-                'icon' => NULL,
-                'route' => 'admin.artikel.tag',
-                'sequence' => 27,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            6 => 
             array (
                 'id' => 361,
                 'parent_id' => NULL,
@@ -110,33 +58,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:50:28',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            7 => 
-            array (
-                'id' => 363,
-                'parent_id' => 397,
-                'title' => 'Sosial Media',
-                'icon' => 'fas fa-share-alt',
-                'route' => 'admin.social_media',
-                'sequence' => 35,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            8 => 
-            array (
-                'id' => 364,
-                'parent_id' => NULL,
-                'title' => 'Contact',
-                'icon' => 'fas fa-phone',
-                'route' => 'admin.kontak.message',
-                'sequence' => 28,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2022-08-05 23:50:28',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            9 => 
+            3 => 
             array (
                 'id' => 367,
                 'parent_id' => NULL,
@@ -149,7 +71,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:50:28',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            10 => 
+            4 => 
             array (
                 'id' => 368,
                 'parent_id' => 367,
@@ -162,7 +84,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:50:28',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            11 => 
+            5 => 
             array (
                 'id' => 369,
                 'parent_id' => 367,
@@ -175,7 +97,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:50:28',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            12 => 
+            6 => 
             array (
                 'id' => 373,
                 'parent_id' => NULL,
@@ -188,7 +110,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:50:28',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            13 => 
+            7 => 
             array (
                 'id' => 386,
                 'parent_id' => NULL,
@@ -201,7 +123,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-05 23:54:09',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            14 => 
+            8 => 
             array (
                 'id' => 393,
                 'parent_id' => NULL,
@@ -214,7 +136,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-08 22:41:26',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            15 => 
+            9 => 
             array (
                 'id' => 394,
                 'parent_id' => 393,
@@ -227,7 +149,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-08 22:41:53',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            16 => 
+            10 => 
             array (
                 'id' => 397,
                 'parent_id' => NULL,
@@ -240,7 +162,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-14 21:10:57',
                 'updated_at' => '2023-11-27 04:50:36',
             ),
-            17 => 
+            11 => 
             array (
                 'id' => 398,
                 'parent_id' => 397,
@@ -253,7 +175,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-14 21:11:42',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            18 => 
+            12 => 
             array (
                 'id' => 399,
                 'parent_id' => 397,
@@ -266,7 +188,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-14 21:52:45',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            19 => 
+            13 => 
             array (
                 'id' => 401,
                 'parent_id' => 393,
@@ -279,7 +201,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-17 21:19:05',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            20 => 
+            14 => 
             array (
                 'id' => 402,
                 'parent_id' => 393,
@@ -292,7 +214,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-18 16:42:00',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            21 => 
+            15 => 
             array (
                 'id' => 404,
                 'parent_id' => 403,
@@ -305,7 +227,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-18 18:55:08',
                 'updated_at' => '2022-08-20 14:04:25',
             ),
-            22 => 
+            16 => 
             array (
                 'id' => 405,
                 'parent_id' => 361,
@@ -318,7 +240,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-20 14:12:45',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            23 => 
+            17 => 
             array (
                 'id' => 406,
                 'parent_id' => 361,
@@ -331,33 +253,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-08-20 14:16:07',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            24 => 
-            array (
-                'id' => 407,
-                'parent_id' => 364,
-                'title' => 'Messages',
-                'icon' => NULL,
-                'route' => 'admin.kontak.message',
-                'sequence' => 30,
-                'active' => 0,
-                'type' => 1,
-                'created_at' => '2022-08-21 08:38:20',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            25 => 
-            array (
-                'id' => 409,
-                'parent_id' => 364,
-                'title' => 'Contact List',
-                'icon' => NULL,
-                'route' => 'admin.kontak.list',
-                'sequence' => 29,
-                'active' => 0,
-                'type' => 1,
-                'created_at' => '2022-08-21 08:40:08',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            26 => 
+            18 => 
             array (
                 'id' => 411,
                 'parent_id' => NULL,
@@ -370,7 +266,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2022-09-15 21:18:04',
                 'updated_at' => '2023-11-27 04:50:36',
             ),
-            27 => 
+            19 => 
             array (
                 'id' => 426,
                 'parent_id' => NULL,
@@ -383,7 +279,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2023-04-25 10:52:08',
                 'updated_at' => '2023-11-27 04:50:36',
             ),
-            28 => 
+            20 => 
             array (
                 'id' => 448,
                 'parent_id' => NULL,
@@ -396,7 +292,7 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2023-06-14 04:57:57',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            29 => 
+            21 => 
             array (
                 'id' => 494,
                 'parent_id' => 397,
@@ -409,317 +305,96 @@ class PMenuTableSeeder extends Seeder
                 'created_at' => '2023-10-09 20:01:48',
                 'updated_at' => '2023-11-28 02:50:07',
             ),
-            30 => 
+            22 => 
             array (
                 'id' => 495,
                 'parent_id' => NULL,
                 'title' => 'Home',
                 'icon' => 'fas fa-home',
-                'route' => NULL,
+                'route' => 'admin.landing_page.home',
                 'sequence' => 3,
                 'active' => 1,
                 'type' => 1,
                 'created_at' => '2023-11-22 23:24:52',
-                'updated_at' => '2023-12-05 19:57:21',
+                'updated_at' => '2024-01-23 22:01:04',
             ),
-            31 => 
+            23 => 
             array (
                 'id' => 496,
                 'parent_id' => NULL,
-                'title' => 'Pengaturan Halaman',
+                'title' => 'Landing Page',
                 'icon' => NULL,
                 'route' => NULL,
                 'sequence' => 2,
                 'active' => 1,
                 'type' => 0,
                 'created_at' => '2023-11-22 23:25:09',
-                'updated_at' => '2023-11-22 23:25:25',
+                'updated_at' => '2024-01-23 21:59:31',
             ),
-            32 => 
+            24 => 
             array (
                 'id' => 497,
-                'parent_id' => 495,
-                'title' => 'Testimonial',
-                'icon' => NULL,
-                'route' => 'admin.home.testimonial',
+                'parent_id' => NULL,
+                'title' => 'Contact',
+                'icon' => 'fas fa-phone',
+                'route' => 'admin.landing_page.contact',
                 'sequence' => 8,
                 'active' => 1,
                 'type' => 1,
                 'created_at' => '2023-11-22 23:26:53',
-                'updated_at' => '2023-11-23 15:22:10',
+                'updated_at' => '2024-01-23 22:15:18',
             ),
-            33 => 
-            array (
-                'id' => 498,
-                'parent_id' => 495,
-                'title' => 'Clients',
-                'icon' => NULL,
-                'route' => 'admin.home.client',
-                'sequence' => 9,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-23 00:39:25',
-                'updated_at' => '2023-11-23 15:22:10',
-            ),
-            34 => 
+            25 => 
             array (
                 'id' => 499,
-                'parent_id' => 495,
-                'title' => 'Hero',
-                'icon' => NULL,
-                'route' => 'admin.home.hero',
-                'sequence' => 4,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-23 08:34:16',
-                'updated_at' => '2023-11-23 08:34:23',
-            ),
-            35 => 
-            array (
-                'id' => 500,
-                'parent_id' => 495,
-                'title' => 'Support',
-                'icon' => NULL,
-                'route' => 'admin.home.support',
+                'parent_id' => NULL,
+                'title' => 'Service',
+                'icon' => 'fab fa-slack',
+                'route' => 'admin.landing_page.service',
                 'sequence' => 5,
                 'active' => 1,
                 'type' => 1,
-                'created_at' => '2023-11-23 10:23:08',
-                'updated_at' => '2023-11-23 10:23:17',
+                'created_at' => '2023-11-23 08:34:16',
+                'updated_at' => '2024-01-23 22:15:59',
             ),
-            36 => 
+            26 => 
+            array (
+                'id' => 500,
+                'parent_id' => NULL,
+                'title' => 'About',
+                'icon' => 'fas fa-file-alt',
+                'route' => 'admin.landing_page.about',
+                'sequence' => 4,
+                'active' => 1,
+                'type' => 1,
+                'created_at' => '2023-11-23 10:23:08',
+                'updated_at' => '2024-01-23 22:16:26',
+            ),
+            27 => 
             array (
                 'id' => 501,
-                'parent_id' => 495,
-                'title' => 'Network',
-                'icon' => NULL,
-                'route' => 'admin.home.network',
+                'parent_id' => NULL,
+                'title' => 'Client',
+                'icon' => 'fas fa-users',
+                'route' => 'admin.landing_page.client',
                 'sequence' => 6,
                 'active' => 1,
                 'type' => 1,
                 'created_at' => '2023-11-23 11:20:27',
-                'updated_at' => '2023-11-23 11:20:31',
+                'updated_at' => '2024-01-23 22:15:33',
             ),
-            37 => 
+            28 => 
             array (
                 'id' => 502,
-                'parent_id' => 495,
-                'title' => 'Service',
-                'icon' => NULL,
-                'route' => 'admin.home.service',
+                'parent_id' => NULL,
+                'title' => 'Article',
+                'icon' => 'fas fa-file-alt',
+                'route' => 'admin.landing_page.article',
                 'sequence' => 7,
                 'active' => 1,
                 'type' => 1,
                 'created_at' => '2023-11-23 15:22:03',
-                'updated_at' => '2023-11-23 15:22:10',
-            ),
-            38 => 
-            array (
-                'id' => 503,
-                'parent_id' => 495,
-                'title' => 'Journey',
-                'icon' => NULL,
-                'route' => 'admin.home.journey',
-                'sequence' => 10,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-23 19:39:11',
-                'updated_at' => '2023-11-24 08:43:42',
-            ),
-            39 => 
-            array (
-                'id' => 504,
-                'parent_id' => 495,
-                'title' => 'Contribution',
-                'icon' => NULL,
-                'route' => 'admin.home.contribution',
-                'sequence' => 11,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-23 20:58:53',
-                'updated_at' => '2023-11-24 08:43:42',
-            ),
-            40 => 
-            array (
-                'id' => 505,
-                'parent_id' => NULL,
-                'title' => 'Opportunity',
-                'icon' => 'fas fa-user-edit',
-                'route' => 'admin.opportunity',
-                'sequence' => 23,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-24 08:43:34',
-                'updated_at' => '2023-12-05 19:52:46',
-            ),
-            41 => 
-            array (
-                'id' => 506,
-                'parent_id' => NULL,
-                'title' => 'Industry',
-                'icon' => 'fab fa-slack',
-                'route' => 'admin.industry.industry',
-                'sequence' => 22,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-24 13:00:47',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            42 => 
-            array (
-                'id' => 507,
-                'parent_id' => NULL,
-                'title' => 'Product',
-                'icon' => 'fas fa-cubes',
-                'route' => NULL,
-                'sequence' => 12,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-24 13:37:59',
-                'updated_at' => '2023-11-24 13:38:08',
-            ),
-            43 => 
-            array (
-                'id' => 508,
-                'parent_id' => 507,
-                'title' => 'Solution',
-                'icon' => NULL,
-                'route' => 'admin.product.solution',
-                'sequence' => 21,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-24 14:14:27',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            44 => 
-            array (
-                'id' => 509,
-                'parent_id' => NULL,
-                'title' => 'Terms and conditions',
-                'icon' => 'fas fa-file-alt',
-                'route' => 'admin.tnc',
-                'sequence' => 31,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-26 16:31:11',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            45 => 
-            array (
-                'id' => 510,
-                'parent_id' => 507,
-                'title' => 'Hero',
-                'icon' => NULL,
-                'route' => 'admin.product.hero',
-                'sequence' => 13,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:48:39',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            46 => 
-            array (
-                'id' => 511,
-                'parent_id' => 507,
-                'title' => 'Recruitment Process',
-                'icon' => NULL,
-                'route' => 'admin.product.recruitment_process',
-                'sequence' => 14,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:48:55',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            47 => 
-            array (
-                'id' => 512,
-                'parent_id' => 507,
-                'title' => 'Methodology',
-                'icon' => NULL,
-                'route' => 'admin.product.methodology',
-                'sequence' => 15,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:49:14',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            48 => 
-            array (
-                'id' => 513,
-                'parent_id' => 507,
-                'title' => 'Tools',
-                'icon' => NULL,
-                'route' => 'admin.product.tools',
-                'sequence' => 16,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:49:27',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            49 => 
-            array (
-                'id' => 514,
-                'parent_id' => 507,
-                'title' => 'Contract Management',
-                'icon' => NULL,
-                'route' => 'admin.product.contract_management',
-                'sequence' => 17,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:49:41',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            50 => 
-            array (
-                'id' => 515,
-                'parent_id' => 507,
-                'title' => 'Available for',
-                'icon' => NULL,
-                'route' => 'admin.product.available_for',
-                'sequence' => 18,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:49:57',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            51 => 
-            array (
-                'id' => 516,
-                'parent_id' => 507,
-                'title' => 'Headcount Management',
-                'icon' => NULL,
-                'route' => 'admin.product.headcount_management',
-                'sequence' => 19,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:50:12',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            52 => 
-            array (
-                'id' => 517,
-                'parent_id' => 507,
-                'title' => 'Payroll Management',
-                'icon' => NULL,
-                'route' => 'admin.product.payroll_management',
-                'sequence' => 20,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-27 04:50:27',
-                'updated_at' => '2023-11-27 04:50:36',
-            ),
-            53 => 
-            array (
-                'id' => 518,
-                'parent_id' => 397,
-                'title' => 'List Footer Link',
-                'icon' => NULL,
-                'route' => 'admin.footer_link_list',
-                'sequence' => 36,
-                'active' => 1,
-                'type' => 1,
-                'created_at' => '2023-11-28 02:49:59',
-                'updated_at' => '2023-11-28 02:50:07',
+                'updated_at' => '2024-01-23 22:15:46',
             ),
         ));
         
