@@ -109,6 +109,31 @@ class SettingsTableSeeder extends Seeder
                 'created_at' => '2023-11-27 04:17:39',
                 'updated_at' => '2023-12-05 19:53:03',
             ),
+            8 => 
+            array (
+                'id' => 16,
+                'key' => 'setting.landing_page.services.visible',
+                'value' => '1',
+                'created_at' => '2024-01-23 23:27:18',
+                'updated_at' => '2024-01-23 23:27:18',
+            ),
+            9 => 
+            array (
+                'id' => 17,
+                'key' => 'setting.landing_page.services.title',
+                'value' => 'Our <span class="color1">Services</span>',
+                'created_at' => '2024-01-23 23:27:18',
+                'updated_at' => '2024-01-23 23:27:18',
+            ),
+            10 => 
+            array (
+                'id' => 18,
+                'key' => 'setting.landing_page.services.sub_title',
+                'value' => 'Infinite Possibilities, Impeccable Events,
+Trust Us for Perfection.',
+                'created_at' => '2024-01-23 23:27:18',
+                'updated_at' => '2024-01-23 23:27:31',
+            ),
         ));
         
         

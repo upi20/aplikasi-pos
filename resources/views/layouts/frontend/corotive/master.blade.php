@@ -127,6 +127,11 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 			filter: none;
 			animation: fadeIn 0.5s ease; 
 		}
+		
+		.client-list .card:hover{
+			background-color: #fafafa;
+		}
+
 		@keyframes fadeIn {
       from {
         opacity: 0;
@@ -445,7 +450,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<div class="inner">
 									<i class="icon flaticon-pen-tool"></i>
 									<h4 class="title"><a href="javascript:void(0)">Exhibition</a></h4>
-									<div class="text">We create a unique public display, regarding to your objectives..</div>
+									<div class="text">We create a unique public display, regarding to your objectives.</div>
 								</div>
 							</div>
 						</div>
@@ -502,7 +507,7 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 								<div class="item">
 										<div class="card wow fadeInRight" data-wow-delay="0.1s">
 												<div class="card-body">
-														<img class="owl-lazy" data-src="{{ $client->fotoUrl() }}" alt="{{ $client->nama }}">
+														<img class="owl-lazy" data-src="{{ $client->fotoUrl() }}" alt="{{ $client->title }}">
 												</div>
 										</div>
 								</div>
