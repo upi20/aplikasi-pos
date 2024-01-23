@@ -20,6 +20,10 @@ class ClientProject extends Model
         'foto',
     ];
 
+    protected $appends = [
+        'foto_url'
+    ];
+
     protected $primaryKey = 'id';
     protected $table = 'landing_page_client_project';
     const tableName = 'landing_page_client_project';
@@ -38,6 +42,12 @@ class ClientProject extends Model
     public function fotoUrl()
     {
         $foto = $this->attributes['foto'];
+        return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
+    }
+
+    public function getfotoUrlAttribute()
+    {
+        $foto = $this->foto;
         return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
     }
 

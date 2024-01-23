@@ -39,7 +39,7 @@ class ClientProjectController extends Controller
             $request->validate($this->validate_model);
 
             $model = new ClientProject();
-            $urutan = $request->urutan ?? ((ClientProject::max('urutan') ?? 0) + 1);
+            $urutan = $request->urutan ?? ((ClientProject::whereClientId($request->client_id)->max('urutan') ?? 0) + 1);
             $model->urutan = $urutan;
             $model->title = $request->title;
             $model->client_id = $request->client_id;
@@ -73,7 +73,7 @@ class ClientProjectController extends Controller
                 'required', 'int',
             ]], $this->validate_model));
 
-            $urutan = $request->urutan ?? ((ClientProject::max('urutan') ?? 0) + 1);
+            $urutan = $request->urutan ?? ((ClientProject::whereClientId($request->client_id)->max('urutan') ?? 0) + 1);
             $model->urutan = $urutan;
             $model->title = $request->title;
             $model->client_id = $request->client_id;
