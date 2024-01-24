@@ -28,6 +28,70 @@ class HomeController extends Controller
     {
         Tracker::hit();
 
+
+        // Hero =========================================================================
+        $hero = (array)(new HeroController())->getSetting();
+        $hero['intro'] = (array) $hero['intro'];
+
+        // Support ======================================================================
+        $support = (object)[
+            'setting' => (new SupportController())->getSetting(),
+            'datas' => Support::getFeViewData(),
+        ];
+
+        // Network ======================================================================
+        $network = (array)(new NetworkController())->getSetting();
+
+        // Service ======================================================================
+        $service = (object)[
+            'setting' => (new ServiceController())->getSetting(),
+            'datas' => Service::getFeViewData(),
+        ];
+
+        // Testimonial ==================================================================
+        $testimonial = (object)[
+            'setting' => (new TestimonialController())->getSetting(),
+            'datas' => Testimonial::getFeViewData(),
+        ];
+
+        // Client =======================================================================
+        $client = (object)[
+            'setting' => (new ClientController())->getSetting(),
+            'datas' => Client::getFeViewData(),
+        ];
+
+        // Journey =======================================================================
+        $journey = (object)[
+            'setting' => (new JourneyController())->getSetting(),
+            'datas' => Journey::getFeViewData(),
+        ];
+
+        // Contribution =======================================================================
+        $contribution = (object)[
+            'setting' => (new ContributionController())->getSetting(),
+        ];
+
+        $clients = Client::getFeViewData();
+
+        $data = compact(
+            'hero',
+            'support',
+            'network',
+            'client',
+            'clients',
+            'testimonial',
+            'service',
+            'journey',
+            'contribution',
+        );
+        $data['compact'] = $data;
+        return view('pages.frontend.landing_page.index', $data);
+    }
+    
+    public function index2(Request $request)
+    {
+        Tracker::hit();
+
         $page_attr = [
             'title' => 'Career',
             'navigation' => 'home',
