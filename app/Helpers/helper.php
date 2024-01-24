@@ -639,3 +639,12 @@ if (!function_exists('get_version')) {
         return Versioning::current();
     }
 }
+
+if (!function_exists('newLineHtml')) {
+    function newLineHtml($str)
+    {
+        return str_replace("\n", "<br>", $str);
+    }
+}
+
+

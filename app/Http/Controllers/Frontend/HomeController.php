@@ -12,13 +12,13 @@ use App\Models\Home\Journey;
 use App\Http\Controllers\Controller;
 use App\Http\Controllers\Admin\Home\ClientController;
 use App\Http\Controllers\Admin\Home\ContributionController;
-use App\Http\Controllers\Admin\Home\HeroController;
 use App\Http\Controllers\Admin\Home\JourneyController;
 use App\Http\Controllers\Admin\Home\NetworkController;
 use App\Http\Controllers\Admin\Home\ServiceController;
 use App\Http\Controllers\Admin\Home\SupportController;
 use App\Http\Controllers\Admin\Home\TestimonialController;
 
+use App\Http\Controllers\Admin\LandingPage\HeroController;
 use Illuminate\Http\Request;
 
 class HomeController extends Controller
@@ -28,10 +28,10 @@ class HomeController extends Controller
     {
         Tracker::hit();
 
-
-        // Hero =========================================================================
-        $hero = (array)(new HeroController())->getSetting();
-        $hero['intro'] = (array) $hero['intro'];
+        // Home =========================================================================
+        $home = (object)[
+            'setting' => (new HeroController())->getSetting(),
+        ];
 
         // Support ======================================================================
         $support = (object)[
@@ -74,7 +74,7 @@ class HomeController extends Controller
         $clients = Client::getFeViewData();
 
         $data = compact(
-            'hero',
+            'home',
             'support',
             'network',
             'client',
@@ -87,7 +87,7 @@ class HomeController extends Controller
         $data['compact'] = $data;
         return view('pages.frontend.landing_page.index', $data);
     }
-    
+
     public function index2(Request $request)
     {
         Tracker::hit();

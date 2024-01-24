@@ -9,9 +9,10 @@
         {{-- Main Header --}}
         @include('pages.frontend.landing_page._header')
 
-
         {{-- Home Section --}}
-        @include('pages.frontend.landing_page._home')
+        @if ($home->setting->visible)
+            @include('pages.frontend.landing_page._home', ['setting' => $home->setting])
+        @endif
 
 
         {{-- About Section --}}
