@@ -26,11 +26,7 @@ use Illuminate\Http\Request;
 
 // home default =======================================================================================================
 Route::controller(HomeController::class)->group(function () {
-    Route::get('/', function(){
-        $clients = Client::getFeViewData();
-        return view('layouts.frontend.corotive.master', compact('clients'));
-    })->name("home");
-    Route::post('/contribution', 'contribution')->name("home.contribution");
+    Route::get('/', 'index')->name("home");
 });
 
 // Product ============================================================================================================

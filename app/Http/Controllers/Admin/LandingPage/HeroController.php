@@ -9,7 +9,7 @@ class HeroController extends Controller
 {
     private $key = 'setting.landing_page.hero';
     private $image_folder = '/upload/landing_page/hero';
-    private $fotoSizes = [
+    public $fotoSizes = [
         'sm' => '576 X 720 Pixel',
         'md' => '768 X 720 Pixel',
         'lg' => '992 X 720 Pixel',

@@ -2,6 +2,7 @@ var THEMEMASCOT = {};
 (function ($) {
 	"use strict";
 	var currentMenu = '';
+	var pageTitle = document.title;
 	//Hide Loading Box (Preloader)
 	function handlePreloader() {
 		if ($('.preloader').length) {
@@ -32,14 +33,14 @@ var THEMEMASCOT = {};
 			const name = names[i];
 			const top = Number($(`#${name}`).offset().top);
 			if (names[i + 1] == undefined) {
-				if (windowpos >= top-300) {
+				if (windowpos >= top - 300) {
 					if (currentMenu != name) currentMenu = name;
 				}
 			} else {
 				const nameNext = names[i + 1];
 				const bottom = $(`#${nameNext}`);
 				if (bottom.length == 0) continue
-				if (windowpos >= top-300 && windowpos <= Number(bottom.offset().top)+300) {
+				if (windowpos >= top - 300 && windowpos <= Number(bottom.offset().top) + 300) {
 					if (currentMenu != name) currentMenu = name;
 				}
 			}
@@ -48,6 +49,7 @@ var THEMEMASCOT = {};
 		if (latesMenu != currentMenu) {
 			$('.nav-menu-item').removeClass('active');
 			$(`a[data-name=${currentMenu}]`).each((i, e) => {
+				if (e.innerText != '') document.title = `${e.innerText} | ${pageTitle}`;
 				$(e).parent().addClass('active');
 			});
 		}

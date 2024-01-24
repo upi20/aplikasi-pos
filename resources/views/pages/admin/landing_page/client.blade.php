@@ -59,13 +59,13 @@
                                         <div class="col-lg-6">
                                             <div class="form-group">
                                                 <label class="form-label mb-1" for="setting_title">Judul<span class="text-danger">*</span></label>
-                                                <input type="text" id="setting_title" name="title" class="form-control" placeholder="Judul" value="{{ $setting->title }}" required />
+                                                <textarea id="setting_title" name="title" class="form-control" placeholder="Judul" rows="1">{!! $setting->title !!}</textarea>
                                             </div>
                                         </div>
                                         <div class="col-lg-6">
                                             <div class="form-group">
                                                 <label class="form-label mb-1" for="sub_title">Sub Judul<span class="text-danger">*</span></label>
-                                                <input type="text" id="sub_title" name="sub_title" class="form-control" placeholder="Judul" value="{{ $setting->sub_title }}" required />
+                                                <textarea id="sub_title" name="sub_title" class="form-control" placeholder="Sub Judul" rows="1">{!! $setting->sub_title !!}</textarea>
                                             </div>
                                         </div>
                                     </div>

@@ -3,59 +3,39 @@
 namespace App\Http\Controllers\Frontend;
 
 use App\Models\Tracker;
-use App\Models\Home\Client;
-use App\Models\Home\Service;
-use App\Models\Home\Support;
-use App\Models\Home\Testimonial;
-use App\Models\Home\Journey;
+use Illuminate\Http\Request;
 
 use App\Http\Controllers\Controller;
-use App\Http\Controllers\Admin\Home\ClientController;
-use App\Http\Controllers\Admin\Home\ContributionController;
-use App\Http\Controllers\Admin\Home\HeroController;
-use App\Http\Controllers\Admin\Home\JourneyController;
-use App\Http\Controllers\Admin\Home\NetworkController;
-use App\Http\Controllers\Admin\Home\ServiceController;
-use App\Http\Controllers\Admin\Home\SupportController;
-use App\Http\Controllers\Admin\Home\TestimonialController;
-
-use Illuminate\Http\Request;
+use App\Http\Controllers\Admin\LandingPage\AboutController;
+use App\Http\Controllers\Admin\LandingPage\ArticleController;
+use App\Http\Controllers\Admin\LandingPage\ClientController;
+use App\Http\Controllers\Admin\LandingPage\ContactController;
+use App\Http\Controllers\Admin\LandingPage\HeroController;
+use App\Http\Controllers\Admin\LandingPage\ServiceController;
+use App\Models\LandingPage\Article;
+use App\Models\LandingPage\Client;
+use App\Models\LandingPage\Service;
 
 class HomeController extends Controller
 {
-
     public function index(Request $request)
     {
         Tracker::hit();
 
-        $page_attr = [
-            'title' => 'Career',
-            'navigation' => 'home',
+        // Home =========================================================================
+        $home = (object)[
+            'setting' => (new HeroController())->getSetting(),
         ];
 
-        // Hero =========================================================================
-        $hero = (array)(new HeroController())->getSetting();
-        $hero['intro'] = (array) $hero['intro'];
-
-        // Support ======================================================================
-        $support = (object)[
-            'setting' => (new SupportController())->getSetting(),
-            'datas' => Support::getFeViewData(),
+        // About US =====================================================================
+        $about = (object)[
+            'setting' => (new AboutController())->getSetting(),
         ];
-
-        // Network ======================================================================
-        $network = (array)(new NetworkController())->getSetting();
 
         // Service ======================================================================
         $service = (object)[
             'setting' => (new ServiceController())->getSetting(),
             'datas' => Service::getFeViewData(),
-        ];
-
-        // Testimonial ==================================================================
-        $testimonial = (object)[
-            'setting' => (new TestimonialController())->getSetting(),
-            'datas' => Testimonial::getFeViewData(),
         ];
 
         // Client =======================================================================
@@ -64,34 +44,24 @@ class HomeController extends Controller
             'datas' => Client::getFeViewData(),
         ];
 
-        // Journey =======================================================================
-        $journey = (object)[
-            'setting' => (new JourneyController())->getSetting(),
-            'datas' => Journey::getFeViewData(),
+        // Article ======================================================================
+        $article = (object)[
+            'setting' => (new ArticleController())->getSetting(),
+            'datas' => Article::getFeViewData(),
         ];
 
-        // Contribution =======================================================================
-        $contribution = (object)[
-            'setting' => (new ContributionController())->getSetting(),
-        ];
+        // Contact =======================================================================
+        $contact = (new ContactController())->getSetting();
 
         $data = compact(
-            'page_attr',
-            'hero',
-            'support',
-            'network',
-            'client',
-            'testimonial',
+            'home',
+            'about',
             'service',
-            'journey',
-            'contribution',
+            'client',
+            'article',
+            'contact',
         );
         $data['compact'] = $data;
-        return view('pages.frontend.home.index', $data);
-    }
-
-    public function contribution(Request $request)
-    {
-        return (new ContributionController())->insert($request);
+        return view('pages.frontend.landing_page.index', $data);
     }
 }

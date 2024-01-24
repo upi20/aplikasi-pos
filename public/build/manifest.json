@@ -15,7 +15,7 @@
     "src": "resources/css/app.css"
   },
   "resources/css/frontend/style.css": {
-    "file": "assets/style-fca456e1.css",
+    "file": "assets/style-7eaf01c9.css",
     "isEntry": true,
     "src": "resources/css/frontend/style.css"
   },
@@ -229,7 +229,7 @@
     "src": "resources/js/app.js"
   },
   "resources/js/frontend/script.js": {
-    "file": "assets/script-ed1fb17d.js",
+    "file": "assets/script-62419c4e.js",
     "isEntry": true,
     "src": "resources/js/frontend/script.js"
   }
