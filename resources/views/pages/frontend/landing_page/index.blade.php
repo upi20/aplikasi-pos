@@ -14,34 +14,56 @@
             @include('pages.frontend.landing_page._home', ['setting' => $home->setting])
         @endif
 
-
         {{-- About Section --}}
-        @include('pages.frontend.landing_page._aobut-us')
-
+        @if ($about->setting->visible)
+            @include('pages.frontend.landing_page._aobut-us', ['setting' => $about->setting])
+        @endif
 
         {{-- Services Section --}}
-        @include('pages.frontend.landing_page._services')
-
+        @if ($service->setting->visible)
+            @include('pages.frontend.landing_page._services', [
+                'setting' => $service->setting,
+                'services' => $service->datas,
+            ])
+        @endif
 
         {{-- Client Section --}}
-        @include('pages.frontend.landing_page._client')
+        @if ($client->setting->visible)
+            @include('pages.frontend.landing_page._client', [
+                'setting' => $client->setting,
+                'clients' => $client->datas,
+            ])
+        @endif
 
         {{-- Article Section --}}
-        @include('pages.frontend.landing_page._article')
+        @if ($article->setting->visible)
+            @include('pages.frontend.landing_page._article', [
+                'setting' => $article->setting,
+                'articles' => $article->datas,
+            ])
+        @endif
 
         {{-- Call To Action Section --}}
-        @include('pages.frontend.landing_page._cta')
+        @if ($contact->cta_visible)
+            @include('pages.frontend.landing_page._cta', ['setting' => $contact])
+        @endif
 
         {{-- Main Footer --}}
-        <footer class="main-footer style-three">
+        <footer class="main-footer style-three" {!! $contact->cta_visible ? '' : 'id="contact-us"' !!}>
             <div class="bg bg-pattern-15"></div>
-            @include('pages.frontend.landing_page._contact-us')
+            @if ($contact->footer_visible)
+                @include('pages.frontend.landing_page._contact-us', ['setting' => $contact])
+            @endif
 
             {{-- Footer Bottom --}}
             <div class="footer-bottom">
                 <div class="auto-container">
                     <div class="inner-container">
-                        <div class="copyright-text">© Copyright 2024 by <a href="#">Silhouette-X</a></div>
+                        <div class="copyright-text">
+                            {!! str_parse(setting_get(set_admin('app.copyright')), [
+                                ['search' => '__version__', 'replace' => get_version()],
+                            ]) !!}
+                        </div>
                     </div>
                 </div>
             </div>

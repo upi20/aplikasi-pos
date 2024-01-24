@@ -21,26 +21,40 @@
                             </li>
                         @endif
 
-                        <li class="nav-menu-item">
-                            <a href="#aobut-us" class="scroll-to-target" data-offset="-70" data-name="aobut-us"
-                                data-target="#aobut-us">About Us</a>
-                        </li>
-                        <li class="nav-menu-item">
-                            <a href="#services" class="scroll-to-target" data-offset="-70" data-name="services"
-                                data-target="#services">Services</a>
-                        </li>
-                        <li class="nav-menu-item">
-                            <a href="#client" class="scroll-to-target" data-offset="-70" data-name="client"
-                                data-target="#client">Client</a>
-                        </li>
-                        <li class="nav-menu-item">
-                            <a href="#article" class="scroll-to-target" data-offset="-60" data-name="article"
-                                data-target="#article">Article</a>
-                        </li>
-                        <li class="nav-menu-item">
-                            <a href="#contact-us" class="scroll-to-target" data-offset="-140" data-name="contact-us"
-                                data-target="#contact-us">Contact us</a>
-                        </li>
+                        @if ($about->setting->visible)
+                            <li class="nav-menu-item">
+                                <a href="#aobut-us" class="scroll-to-target" data-offset="-70" data-name="aobut-us"
+                                    data-target="#aobut-us">About Us</a>
+                            </li>
+                        @endif
+
+                        @if ($service->setting->visible)
+                            <li class="nav-menu-item">
+                                <a href="#services" class="scroll-to-target" data-offset="-70" data-name="services"
+                                    data-target="#services">Services</a>
+                            </li>
+                        @endif
+
+                        @if ($client->setting->visible)
+                            <li class="nav-menu-item">
+                                <a href="#client" class="scroll-to-target" data-offset="-70" data-name="client"
+                                    data-target="#client">Client</a>
+                            </li>
+                        @endif
+
+                        @if ($article->setting->visible)
+                            <li class="nav-menu-item">
+                                <a href="#article" class="scroll-to-target" data-offset="-60" data-name="article"
+                                    data-target="#article">Article</a>
+                            </li>
+                        @endif
+
+                        @if ($contact->cta_visible || $contact->footer_visible)
+                            <li class="nav-menu-item">
+                                <a href="#contact-us" class="scroll-to-target" data-offset="-140" data-name="contact-us"
+                                    data-target="#contact-us">Contact us</a>
+                            </li>
+                        @endif
                     </ul>
                 </nav>
                 {{-- Main Menu End --}}

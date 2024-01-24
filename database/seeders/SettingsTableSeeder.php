@@ -134,6 +134,56 @@ Trust Us for Perfection.',
                 'created_at' => '2024-01-23 23:27:18',
                 'updated_at' => '2024-01-23 23:27:31',
             ),
+            11 => 
+            array (
+                'id' => 19,
+                'key' => 'setting.landing_page.client.visible',
+                'value' => '1',
+                'created_at' => '2024-01-24 22:09:20',
+                'updated_at' => '2024-01-24 22:09:20',
+            ),
+            12 => 
+            array (
+                'id' => 20,
+                'key' => 'setting.landing_page.client.title',
+                'value' => 'Our <span class="color1">Clients</span>',
+                'created_at' => '2024-01-24 22:09:20',
+                'updated_at' => '2024-01-24 22:09:20',
+            ),
+            13 => 
+            array (
+                'id' => 21,
+                'key' => 'setting.landing_page.client.sub_title',
+                'value' => 'Building Trust, Creating Experiences: 
+Your Events, Our Commitment.',
+                'created_at' => '2024-01-24 22:09:20',
+                'updated_at' => '2024-01-24 22:10:38',
+            ),
+            14 => 
+            array (
+                'id' => 22,
+                'key' => 'setting.landing_page.articles.visible',
+                'value' => '1',
+                'created_at' => '2024-01-24 22:25:19',
+                'updated_at' => '2024-01-24 22:25:19',
+            ),
+            15 => 
+            array (
+                'id' => 23,
+                'key' => 'setting.landing_page.articles.title',
+                'value' => 'Our News Updates',
+                'created_at' => '2024-01-24 22:25:19',
+                'updated_at' => '2024-01-24 22:25:19',
+            ),
+            16 => 
+            array (
+                'id' => 24,
+                'key' => 'setting.landing_page.articles.sub_title',
+                'value' => 'Check Our
+Recent Articles',
+                'created_at' => '2024-01-24 22:25:19',
+                'updated_at' => '2024-01-24 22:26:05',
+            ),
         ));
         
         

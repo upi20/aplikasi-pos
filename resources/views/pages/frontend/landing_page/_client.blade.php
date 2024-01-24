@@ -3,11 +3,10 @@
         <div class="sec-title mb-15">
             <div class="row">
                 <div class="col-lg-6 col-md-6">
-                    <h2 class="words-rotate-in text-split">Our <span class="color1">Clients</span></h2>
+                    <h2 class="words-rotate-in text-split">{!! newLineHtml($setting->title) !!}</h2>
                 </div>
                 <div class="col-lg-6 col-md-6 d-flex justify-content-end wow fadeInRight" data-wow-delay="600ms">
-                    <div class="text">Building Trust, Creating Experiences: <br>Your Events, Our Commitment.
-                    </div>
+                    <div class="text">{!! newLineHtml($setting->sub_title) !!}</div>
                 </div>
             </div>
         </div>

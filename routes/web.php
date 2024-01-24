@@ -27,7 +27,6 @@ use Illuminate\Http\Request;
 // home default =======================================================================================================
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', 'index')->name("home");
-    Route::post('/contribution', 'contribution')->name("home.contribution");
 });
 
 // Product ============================================================================================================
