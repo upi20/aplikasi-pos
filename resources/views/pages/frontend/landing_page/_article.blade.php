@@ -66,10 +66,8 @@
                     <div class="inner-box">
                         <div class="image-box">
                             <figure class="image">
-                                <img class="lazy" data-src="{{ asset('assets/frontend/images/resource/news-2.jpg') }}"
-                                    altArticle="{{$article->title}}">
-                                <iframe class="yt-embed" src="https://www.youtube.com/embed/{{get_youtube_id($article->link)}}" frameborder="0"
-                                    allowfullscreen></iframe>
+                                <img class="lazy" data-src="{{ asset('assets/frontend/images/resource/news-2.jpg') }}" altArticle="{{$article->title}}">
+                                <div class="article-yt-item" data-yt_id="{{get_youtube_id($article->link)}}"></div>
                                 <span class="date">{{carbon_parse($article->date, 'd M Y')}}</span>
                             </figure>
                         </div>
@@ -86,3 +84,10 @@
         </div>
     </div>
 </section>
+<script>
+    $(window).on('load', function(){
+        $('.article-yt-item').each(function(){
+            this.innerHTML = `<iframe class="yt-embed" src="https://www.youtube.com/embed/${this.dataset.yt_id}" frameborder="0" allowfullscreen></iframe>`;
+        });
+    });
+</script>
