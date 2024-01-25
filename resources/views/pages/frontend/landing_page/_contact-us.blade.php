@@ -1,3 +1,15 @@
+<style>
+    .social-icon-two li a:hover{
+        color: white;
+        background-color: var(--theme-color1);
+    }
+
+    .social-icon-two li a::before {
+        background-color: rgba(0, 0, 0, 0);
+        -webkit-transition: all 0ms ease;
+        transition: all 0ms ease;
+    }
+</style>
 <div class="widgets-section">
     <div class="auto-container">
         <div class="row">
