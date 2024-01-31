@@ -93,22 +93,6 @@
                                 class="form-control" placeholder="Ex: 6285987321050"
                                 value="{{ setting_get(set_front('app.no_whatsapp')) }}" required />
                         </div>
-
-                        <div class="form-group">
-                            <label class="form-label mb-1" for="{{ set_front('app.email') }}">Email
-                                <span class="text-danger">*</span></label>
-                            <input type="email" id="{{ set_front('app.email') }}" name="email" class="form-control"
-                                placeholder="Ex: email@web.com" value="{{ setting_get(set_front('app.email')) }}"
-                                required />
-                        </div>
-
-                        <div class="form-group">
-                            <label class="form-label mb-1" for="{{ set_front('app.address') }}">Alamat
-                                <span class="text-danger">*</span></label>
-                            <input type="text" id="{{ set_front('app.address') }}" name="address"
-                                class="form-control" placeholder="Bandung, Indonesia"
-                                value="{{ setting_get(set_front('app.address')) }}" required />
-                        </div>
                     </form>
                     <div class="text-end mt-3">
                         <button type="submit" class="btn btn-primary" form="app-form">

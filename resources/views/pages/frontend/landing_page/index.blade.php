@@ -72,7 +72,7 @@
     </div>
 
     {{-- Scroll To Top --}}
-    <a href="https://wa.me/+6281388993637" class="whatsapp" target="_blank">
+    <a href="https://wa.me/+{{setting_get(set_front('app.no_whatsapp'))}}" class="whatsapp" target="_blank">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
     <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-angle-up"></span></div>
