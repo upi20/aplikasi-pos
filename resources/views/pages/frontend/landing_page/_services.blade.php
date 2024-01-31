@@ -16,8 +16,7 @@
                 <div class="service-block col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInUp">
                     <div class="inner-box">
                         <figure class="image">
-                            <img class="lazy" data-src="{{ asset('assets/service-2.jpg') }}"
-                                alt="Service Background">
+                            <img class="lazy" data-src="{!! $setting->foto_link !!}" alt="Service Background">
                         </figure>
                         <div class="content">
                             <div class="inner">
