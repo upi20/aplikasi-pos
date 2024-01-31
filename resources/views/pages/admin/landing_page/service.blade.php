@@ -67,6 +67,16 @@
                                                 <textarea id="sub_title" name="sub_title" class="form-control" placeholder="Sub Judul" rows="1">{{ $setting->sub_title }}</textarea>
                                             </div>
                                         </div>
+                                        <div class="col-lg-6">
+                                            <div class="form-group">
+                                                <label class="form-label mb-1" for="foto">Foto</label>
+                                                <input type="file" id="foto" name="foto" class="form-control" accept="image/*" />
+                                                <small>Resolusi gambar yang direkomendasikan 370 X 343</small>
+                                                @if ($setting->foto)
+                                                    <img src="{{ $setting->foto_link }}" alt="{{ $setting->title }}" style="max-height: 300px; display:block">
+                                                @endif
+                                            </div>
+                                        </div>
                                     </div>
                                 </form>
                                 <div style="clear: both"></div>

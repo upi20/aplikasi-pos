@@ -184,6 +184,14 @@ Recent Articles',
                 'created_at' => '2024-01-24 22:25:19',
                 'updated_at' => '2024-01-24 22:26:05',
             ),
+            17 => 
+            array (
+                'id' => 25,
+                'key' => 'setting.landing_page.services.foto',
+                'value' => '20240131184057.jpg',
+                'created_at' => '2024-01-31 18:40:57',
+                'updated_at' => '2024-01-31 18:40:57',
+            ),
         ));
         
         

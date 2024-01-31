@@ -17,6 +17,7 @@ class ServiceController extends Controller
     ];
 
     private $key = Service::settingKey;
+    private $image_folder = '/upload/landing_page/service';
 
     public function index(Request $request)
     {
@@ -114,6 +115,19 @@ class ServiceController extends Controller
 
     public function setting(Request $request)
     {
+        $old_foto = setting_get("$this->key.foto");
+        if ($image = $request->file("foto")) {
+            $foto = date('YmdHis') . "." . $image->getClientOriginalExtension();
+            $image->move(public_path($this->image_folder), $foto);
+
+            // delete foto
+            if ($old_foto) {
+                $path = public_path("$this->image_folder/$old_foto");
+                delete_file($path);
+            }
+            $old_foto = $foto;
+            setting_set("$this->key.foto", $foto, true);
+        }
         setting_set("$this->key.visible", $request->visible != null, true);
         setting_set("$this->key.title", $request->title, true);
         setting_set("$this->key.sub_title", $request->sub_title, true);
@@ -131,6 +145,8 @@ class ServiceController extends Controller
             'visible' => setting_get("$this->key.visible", db: true),
             'title' => setting_get("$this->key.title", db: true),
             'sub_title' => setting_get("$this->key.sub_title", db: true),
+            'foto' => setting_get("$this->key.foto", db: true),
+            'foto_link' => url($this->image_folder . '/' . setting_get("$this->key.foto", db: true)),
         ];
     }
 
