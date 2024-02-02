@@ -5,7 +5,7 @@
             <div class="logo-box">
                 <div class="logo">
                     <a href="{{ url('') }}">
-                        <img class="lazy" data-src="{{ asset('logo-putih.png') }}" alt="Tronis" title="Tronis">
+                        <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
                     </a>
                 </div>
             </div>
@@ -76,7 +76,7 @@
             <div class="upper-box">
                 <div class="nav-logo">
                     <a href="{{ url('') }}">
-                        <img class="lazy" data-src="{{ asset('logo-putih.png') }}" alt="Logo" title="Logo">
+                        <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
                     </a>
                 </div>
                 <div class="close-btn"><i class="icon fa fa-times"></i></div>
@@ -138,7 +138,7 @@
                 {{-- Logo --}}
                 <div class="logo">
                     <a href="{{ url('') }}" title="">
-                        <img class="lazy" data-src="{{ asset('logo-putih.png') }}" alt="Logo" title="Logo">
+                        <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
                     </a>
                 </div>
 
@@ -172,7 +172,7 @@
     <div class="inner-box">
         <div class="upper-box">
             <div class="nav-logo"><a href="{{ url('') }}">
-                    <img class="lazy" data-src="{{ asset('logo-putih.png') }}" alt="Logo" title="Logo"></a>
+                    <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo"></a>
             </div>
             <div class="close-btn"><i class="icon fa fa-times"></i></div>
         </div>
