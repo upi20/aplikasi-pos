@@ -3,8 +3,10 @@
 @section('content')
     <div class="page-wrapper dark-layout">
 
-        {{-- Preloader --}}
-        @include('pages.frontend.landing_page._preloader')
+        @if (setting_get(set_front('app.preloader')))
+            {{-- Preloader --}}
+            @include('pages.frontend.landing_page._preloader')
+        @endif
 
         {{-- Main Header --}}
         @include('pages.frontend.landing_page._header')
@@ -72,7 +74,7 @@
     </div>
 
     {{-- Scroll To Top --}}
-    <a href="https://wa.me/+{{setting_get(set_front('app.no_whatsapp'))}}" class="whatsapp" target="_blank">
+    <a href="https://wa.me/+{{ setting_get(set_front('app.no_whatsapp')) }}" class="whatsapp" target="_blank">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
     <div class="scroll-to-top scroll-to-target" data-target="html"><span class="fa fa-angle-up"></span></div>
