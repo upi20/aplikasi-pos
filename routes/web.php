@@ -12,39 +12,14 @@ use App\Http\Controllers\LoaderController;
 // ====================================================================================================================
 // Frontend ===========================================================================================================
 use App\Http\Controllers\Frontend\HomeController;
-use App\Http\Controllers\Frontend\KontakController;
-use App\Http\Controllers\Frontend\ArtikelController;
-use App\Http\Controllers\Frontend\IndustryController;
-use App\Http\Controllers\Frontend\ProductController;
-use App\Http\Controllers\Frontend\RegisterController;
-use App\Http\Controllers\Frontend\TNCController;
 use App\Http\Controllers\SitemapController;
 use App\Http\Controllers\SocialiteController;
-use App\Models\LandingPage\Client;
 use Illuminate\Http\Request;
 // ====================================================================================================================
 
 // home default =======================================================================================================
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', 'index')->name("home");
-});
-
-// Product ============================================================================================================
-$prefix = 'product';
-Route::controller(ProductController::class)->prefix($prefix)->group(function () use ($prefix) {
-    Route::get('/', 'index')->name($prefix);
-});
-
-// Industry ============================================================================================================
-$prefix = 'industry';
-Route::controller(IndustryController::class)->prefix($prefix)->group(function () use ($prefix) {
-    Route::get('/', 'index')->name($prefix);
-});
-
-// Register ============================================================================================================
-$prefix = 'opportunity';
-Route::controller(RegisterController::class)->prefix($prefix)->group(function () use ($prefix) {
-    Route::get('/', 'index')->name($prefix);
 });
 
 // auth ===============================================================================================================
@@ -68,12 +43,6 @@ Route::controller(SocialiteController::class)->group(function () {
     Route::get('/auth/{provider}/callback', 'handleProvideCallback')->name('login.porvider.callback');
 });
 
-Route::prefix('filemanager')->group(function () {
-    Route::get('/', '\UniSharp\LaravelFilemanager\controllers\LfmController@show');
-    Route::post('/upload', '\UniSharp\LaravelFilemanager\controllers\UploadController@upload');
-})->middleware("role:" . env('ROLE_SUPER_ADMIN', 'Super Admin'));
-// ====================================================================================================================
-
 // dashboard ==========================================================================================================
 Route::get('/dashboard', function () {
     if (!auth()->check()) return Redirect::route('login');
@@ -85,29 +54,6 @@ Route::get('/dashboard', function () {
     // default
     return Redirect::route('home');
 })->name("dashboard");
-// ====================================================================================================================
-
-// article ============================================================================================================
-$prefix = 'article';
-Route::controller(ArtikelController::class)->prefix($prefix)->group(function () use ($prefix) {
-    Route::get('/', 'index')->name($prefix);
-    Route::get('/{model:slug}', 'detail')->name("$prefix.detail");
-});
-// ====================================================================================================================
-
-// Kontak =============================================================================================================
-$name = 'contact';
-Route::controller(KontakController::class)->prefix($name)->group(function () use ($name) {
-    Route::get('/', 'index')->name($name);
-    Route::post('/send', 'insert')->name("$name.send");
-});
-// ====================================================================================================================
-
-// Terms and conditions ===============================================================================================
-$name = 'tnc';
-Route::controller(TNCController::class)->prefix($name)->group(function () use ($name) {
-    Route::get('/', 'index')->name($name);
-});
 // ====================================================================================================================
 
 // Utility ============================================================================================================
