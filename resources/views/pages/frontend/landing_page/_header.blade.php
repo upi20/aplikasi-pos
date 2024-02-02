@@ -90,27 +90,53 @@
                     {{-- Contact Info Box --}}
                     <div class="contact-info-box">
                         <i class="icon fa-solid fa-phone"></i>
-                        <span class="title">Contact Us</span>
-                        <a href="https://wa.me/+6281388993637" target="_blank">Andri +62 813-8899-3637</a>
-                        <a href="https://wa.me/+628112222046" target="_blank">Fangga +62 811-2222-046</a>
+                        <span class="title">{{ $contact->footer_contact_title }}</span>
+                        @for ($i = 1; $i <= 4; $i++)
+                            @if ($contact->{"footer_contact_whatsapp_".$i."_no"})
+                                <a href="https://wa.me/+62{{ $contact->{"footer_contact_whatsapp_".$i."_no"} }}" target="_blank">
+                                    {{ $contact->{"footer_contact_whatsapp_".$i."_name"} }}
+                                    +62{{ $contact->{"footer_contact_whatsapp_".$i."_no"} }}
+                                </a><br>
+                            @endif
+                        @endfor
                     </div>
                 </li>
                 <li>
                     {{-- Contact Info Box --}}
                     <div class="contact-info-box">
                         <i class="icon fa-solid fa-envelope"></i>
-                        <span class="title">Send Email</span>
-                        <a href="mailto:jabateratselamanya@gmail.com">jabateratselamanya@gmail.com</a>
+                        <span class="title">{{ $contact->footer_contact_title }}</span>
+                        @for ($i = 1; $i <= 4; $i++)
+                            @if ($contact->{"footer_contact_email_$i"})
+                                <a href="mailto:{{ $contact->{"footer_contact_email_$i"} }}">
+                                    {{ $contact->{"footer_contact_email_$i"} }}
+                                </a><br>
+                            @endif
+                        @endfor
                     </div>
                 </li>
             </ul>
 
 
             <ul class="social-links">
-                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-                <li><a href="#"><i class="fa-brands fa-tiktok"></i></li>
-                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                @if ($contact->footer_sosmed_facebook)
+                    <li>
+                        <a href="{{ $contact->footer_sosmed_facebook }}">
+                            <i class="fab fa-facebook"></i></a>
+                    </li>
+                @endif
+                @if ($contact->footer_sosmed_tiktok)
+                    <li>
+                        <a href="{{ $contact->footer_sosmed_tiktok }}">
+                            <i class="fa-brands fa-tiktok"></i></a>
+                    </li>
+                @endif
+                @if ($contact->footer_sosmed_instagram)
+                    <li>
+                        <a href="{{ $contact->footer_sosmed_instagram }}">
+                            <i class="fab fa-instagram"></i></a>
+                    </li>
+                @endif
             </ul>
         </nav>
     </div>{{-- End Mobile Menu --}}
@@ -163,60 +189,3 @@
     </div>{{-- End Sticky Menu --}}
 </header>
 {{-- End Main Header --}}
-
-{{-- Hidden bar back drop --}}
-<div class="hidden-bar-back-drop"></div>
-
-{{-- Hidden Bar --}}
-<section class="hidden-bar">
-    <div class="inner-box">
-        <div class="upper-box">
-            <div class="nav-logo"><a href="{{ url('') }}">
-                    <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo"></a>
-            </div>
-            <div class="close-btn"><i class="icon fa fa-times"></i></div>
-        </div>
-
-        <div class="text-box">
-            <h4 class="title">Innovative Tech Solutions Partner</h4>
-            <div class="text">Sed ut perspiciatis unde omnis natus error voluptatem santium doloremque
-                laudantium, totam rem aperiam, eaque ipsa quae ab nllo inventore veritatis quasi architecto
-                beatae vitae</div>
-        </div>
-
-        <ul class="contact-list-two">
-            <li>
-                {{-- Contact Info Box --}}
-                <div class="contact-info-box">
-                    <i class="icon lnr-icon-phone-handset"></i>
-                    <span class="title">Call Now</span>
-                    <a href="tel:+92880098670">+92 (8800) - 98670</a>
-                </div>
-            </li>
-            <li>
-                {{-- Contact Info Box --}}
-                <div class="contact-info-box">
-                    <span class="icon lnr-icon-envelope1"></span>
-                    <span class="title">Send Email</span>
-                    <a href="mailto:help@company.com">help@company.com</a>
-                </div>
-            </li>
-            <li>
-                {{-- Contact Info Box --}}
-                <div class="contact-info-box">
-                    <span class="icon lnr-icon-clock"></span>
-                    <span class="title">Send Email</span>
-                    Mon - Sat 8:00 - 6:30, Sunday - CLOSED
-                </div>
-            </li>
-        </ul>
-
-        <ul class="social-links">
-            <li><a href="#"><i class="fab fa-twitter"></i></a></li>
-            <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
-            <li><a href="#"><i class="fab fa-pinterest"></i></a></li>
-            <li><a href="#"><i class="fab fa-instagram"></i></a></li>
-        </ul>
-    </div>
-</section>
-{{-- End Hidden Bar --}}
