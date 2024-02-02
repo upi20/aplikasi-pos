@@ -3,54 +3,12 @@
 namespace App\Console\Commands;
 
 // important
-
-
 use App\Models\Menu\Admin as MenuAdmin;
 use App\Models\Menu\Frontend as MenuFrontend;
 use App\Models\RoleHasMenu;
 use App\Models\Setting;
-use App\Models\SocialMedia;
-use App\Models\Utility\HariBesarNasional;
 use App\Models\Utility\NotifAdminAtas;
 use App\Models\Utility\NotifDepanAtas;
-use App\Models\Versioning;
-
-// career
-use App\Models\Home\Contribution;
-use App\Models\Home\Journey;
-use App\Models\Home\JourneyItem;
-// use App\Models\Home\Service;
-use App\Models\Home\ServiceItem;
-use App\Models\Home\Support;
-use App\Models\Home\SupportItem;
-use App\Models\Home\Testimonial;
-
-// product
-use App\Models\Product\AvailableFor;
-use App\Models\Product\ContractManagement;
-use App\Models\Product\HeadcountManagement;
-use App\Models\Product\HeadcountManagementItem;
-use App\Models\Product\Methodology;
-use App\Models\Product\MethodologyItem;
-use App\Models\Product\PayrollManagement;
-use App\Models\Product\RecruitmentProcess;
-use App\Models\Product\Solution;
-use App\Models\Product\SolutionItem;
-use App\Models\Product\Tools;
-use App\Models\Product\ToolsItem;
-
-// industry
-use App\Models\Industry\Industry;
-
-// Artikel
-use App\Models\Artikel\Artikel;
-use App\Models\Artikel\Kategori;
-use App\Models\Artikel\KategoriArtikel;
-use App\Models\Artikel\Tag;
-use App\Models\Artikel\TagArtikel;
-use App\Models\Contact\ListContact;
-use App\Models\Contact\Message;
-use App\Models\FooterLinkList;
 use Illuminate\Console\Command;
 
 
@@ -109,17 +67,6 @@ class backup extends Command
         }
 
         $tables =  [
-            // 'artikel' => [
-            //     Artikel::tableName,
-            //     Tag::tableName,
-            //     Kategori::tableName,
-            //     TagArtikel::tableName,
-            //     KategoriArtikel::tableName,
-            // ],
-            // 'frontend' => [
-            //     SocialMedia::tableName,
-            //     FooterLinkList::tableName,
-            // ],
             'permissions' => [
                 $tableNames['roles'],
                 $tableNames['permissions'],
@@ -133,40 +80,8 @@ class backup extends Command
             'utility' => [
                 NotifDepanAtas::tableName,
                 NotifAdminAtas::tableName,
-                HariBesarNasional::tableName,
-                Versioning::tableName,
                 Setting::tableName,
             ],
-            // 'contact' => [
-            //     ListContact::tableName,
-            //     Message::tableName,
-            // ],
-            // 'home' => [
-            //     Testimonial::tableName,
-            //     Support::tableName,
-            //     SupportItem::tableName,
-            //     ServiceItem::tableName,
-            //     Journey::tableName,
-            //     JourneyItem::tableName,
-            //     Contribution::tableName,
-            // ],
-            // 'product' => [
-            //     RecruitmentProcess::tableName,
-            //     Methodology::tableName,
-            //     MethodologyItem::tableName,
-            //     Tools::tableName,
-            //     ToolsItem::tableName,
-            //     ContractManagement::tableName,
-            //     AvailableFor::tableName,
-            //     HeadcountManagement::tableName,
-            //     HeadcountManagementItem::tableName,
-            //     PayrollManagement::tableName,
-            //     Solution::tableName,
-            //     SolutionItem::tableName,
-            // ],
-            // 'industry' => [
-            //     Industry::tableName,
-            // ],
             'landingpage' => [
                 Article::tableName,
                 Service::tableName,

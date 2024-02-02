@@ -60,9 +60,7 @@
                 <div class="auto-container">
                     <div class="inner-container">
                         <div class="copyright-text">
-                            {!! str_parse(setting_get(set_admin('app.copyright')), [
-                                ['search' => '__version__', 'replace' => get_version()],
-                            ]) !!}
+                            {!! setting_get(set_admin('app.copyright')) !!}
                         </div>
                     </div>
                 </div>

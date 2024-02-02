@@ -83,11 +83,6 @@ class User extends Authenticatable
         return asset('assets/image/anggota_default.png');
     }
 
-    public function peserta()
-    {
-        return $this->hasOne(Peserta::class, 'user_id', 'id');
-    }
-
     // static function
     public static function datatable(Request $request)
     {

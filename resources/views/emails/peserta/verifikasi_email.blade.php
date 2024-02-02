@@ -132,9 +132,7 @@
                                 style="mso-line-height-rule: exactly; padding-left: 48px; padding-right: 48px; font-family: Montserrat, -apple-system, 'Segoe UI', sans-serif; font-size: 14px; color: #eceff1;">
                                 <p
                                     style="font-family: 'Montserrat', sans-serif; mso-line-height-rule: exactly; color: #263238; text-align: center">
-                                    {!! str_parse(setting_get(set_front('app.copyright')), [
-                                        ['search' => '__version__', 'replace' => get_version()],
-                                    ]) !!}
+                                    {!! setting_get(set_front('app.copyright')) !!}
                                 </p>
                             </td>
                         </tr>

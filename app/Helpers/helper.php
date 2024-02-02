@@ -13,7 +13,6 @@ use MatthiasMullie\Minify\CSS;
 use App\Models\Menu\Admin as MenuAdmin;
 use App\Models\Setting;
 use App\Models\SettingActivity;
-use App\Models\Versioning;
 use Carbon\Carbon;
 use Cocur\Slugify\Slugify;
 use Illuminate\Support\Facades\Route;
@@ -226,32 +225,6 @@ if (!function_exists('get_youtube_id')) {
     }
 }
 
-if (!function_exists('feKontakList')) {
-    function feKontakList()
-    {
-        return ListContact::getFeViewData();
-    }
-}
-
-if (!function_exists('feSocialMedia')) {
-    function feSocialMedia()
-    {
-        return (object)[
-            'setting' => (new SocialMediaController())->getSetting(),
-            'datas' => SocialMedia::getFeViewData(),
-        ];
-    }
-}
-
-if (!function_exists('feFooterLinkList')) {
-    function feFooterLinkList()
-    {
-        return (object)[
-            'setting' => (new FooterLinkListController())->getSetting(),
-            'datas' => FooterLinkList::getFeViewData(),
-        ];
-    }
-}
 
 if (!function_exists('get_file_attr_attribute')) {
     function get_file_attr_attribute(string $file)
@@ -630,13 +603,6 @@ if (!function_exists('removeUrl')) {
     function removeUrl($stringWithUrl)
     {
         return $stringWithUrl ? strip_tags($stringWithUrl) : $stringWithUrl;
-    }
-}
-
-if (!function_exists('get_version')) {
-    function get_version()
-    {
-        return Versioning::current();
     }
 }
 
