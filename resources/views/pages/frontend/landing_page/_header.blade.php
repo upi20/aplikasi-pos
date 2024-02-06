@@ -59,11 +59,6 @@
                 </nav>
                 {{-- Main Menu End --}}
             </div>
-            <div class="outer-box">
-                <div class="mobile-nav-toggler">
-                    <i class="icon fa-solid fa-bars"></i>
-                </div>
-            </div>
         </div>
     </div>
 

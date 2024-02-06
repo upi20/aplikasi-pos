@@ -5,7 +5,7 @@
 
         @if (setting_get(set_front('app.preloader')))
             {{-- Preloader --}}
-            @include('pages.frontend.landing_page._preloader')
+            {{-- @include('pages.frontend.landing_page._preloader') --}}
         @endif
 
         {{-- Main Header --}}
@@ -89,4 +89,21 @@
             </div>
         </div>
     </div>
+@endsection
+
+@section('javascript')
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typeit/5.0.2/typeit.min.js" integrity="sha512-izh01C0sD66AuIVp4kRaEsvCSEC5bgs3n8Bm8Db/GhqJWei47La76LGf8Lbm8UHdIOsn+I7SxbeVLKb1k2ExMA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $(document).ready(function(){
+            (new TypeIt('#hero-title', {
+                strings: "WE ARE <span>FULL SERVICE</span> AGENCY",
+                speed: 75,
+                waitUntilVisible: true,
+                // loop: true,
+                afterComplete: () => {
+                    console.log('tes');
+                },
+            }));
+        });
+    </script>
 @endsection
