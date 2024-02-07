@@ -17,10 +17,12 @@
 
     .about-bg-right {
         height: 100%;
-        width: 30%;
+        width: 50%;
         right: 0;
         bottom: 0;
         position: absolute;
+        object-fit: contain;
+        object-position: right bottom;
     }
 
     .about-title {
@@ -98,6 +100,11 @@
         font-size: 14px;
         color: #BDBDBD !important;
     }
+
+    .about-row{
+        position: relative;
+        z-index: 1;
+    }
 </style>
 <section class="about-section" id="aobut-us">
     <div class="about-bg-left wow fadeInLeft"></div>
@@ -105,7 +112,7 @@
         <h2 class="about-title wow fadeInDown">
             ABOUT US
         </h2>
-        <div class="row">
+        <div class="row about-row">
             <div class="col-lg-4 col-md-6 p-0 m-0">
                 <div class="about-text-1">
                     <span class="wow fadeInLeft">
@@ -146,6 +153,8 @@
                 </div>
             </div>
             <div class="col-lg-4 col-md-6 d-lg-block d-none"></div>
+        </div>
+        <div class="row">
             <div class="col-12 p-0 m-0">
                 <div class="about-text-bottom-container">
                     <h3 class="about-text-bottom-1">WE TURN IDEA INTO A WORKS OF ART</h3>
