@@ -78,6 +78,11 @@
         font-family: 'Poppins', sans-serif;
         font-weight: 700;
         background-color: #808080;
+        color: black;
+    }
+
+    .btn-home:hover {
+        background-color: #fafafa;
     }
 
     .home-img-1 {
@@ -186,7 +191,7 @@
             </div>
 
             <div class="d-flex justify-content-center w-100 wow fadeInDown" data-wow-delay="3000ms">
-                <button class="btn-home">LET'S COLLABORATE</button>
+                <a href="https://wa.me/+{{ setting_get(set_front('app.no_whatsapp')) }}" target="_blank" class="btn-home">LET'S COLLABORATE</a>
             </div>
         </div>
     </div>

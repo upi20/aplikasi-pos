@@ -5,7 +5,7 @@
             <div class="logo-box">
                 <div class="logo">
                     <a href="{{ url('') }}">
-                        <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
+                        <img src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
                     </a>
                 </div>
             </div>
@@ -71,7 +71,7 @@
             <div class="upper-box">
                 <div class="nav-logo">
                     <a href="{{ url('') }}">
-                        <img class="lazy" data-src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
+                        <img src="{{ setting_get(set_front('app.foto_light_landscape_mode')) }}" alt="Logo" title="Logo">
                     </a>
                 </div>
                 <div class="close-btn"><i class="icon fa fa-times"></i></div>

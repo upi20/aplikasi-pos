@@ -39,10 +39,10 @@
 
         {{-- Article Section --}}
         @if ($article->setting->visible)
-            @include('pages.frontend.landing_page._article', [
+            {{-- @include('pages.frontend.landing_page._article', [
                 'setting' => $article->setting,
                 'articles' => $article->datas,
-            ])
+            ]) --}}
         @endif
 
         {{-- Call To Action Section --}}
