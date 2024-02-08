@@ -62,6 +62,7 @@
         font-size: 12px;
         bottom: 48px;
         left: 16px;
+        width: 100%;
     }
 
     #home .desc {
@@ -162,6 +163,26 @@
 
         100% {
             opacity: 0.15;
+        }
+    }
+
+    @media(max-width: 768px){
+        .btn-home {
+            margin-top: 90px;
+        }
+
+        .home-img-2 {
+            top: 145px;
+        }
+    }
+
+    @media(max-width: 576px){
+        .btn-home {
+            margin-top: 90px;
+        }
+
+        .home-img-2 {
+            top: 145px;
         }
     }
 </style>

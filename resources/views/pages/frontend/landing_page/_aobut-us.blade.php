@@ -46,7 +46,6 @@
     }
 
     .about-text-2 {
-        background-color: #000;
         padding: 32px 24px;
         margin: 0;
         border-right: 2px solid #373735;
