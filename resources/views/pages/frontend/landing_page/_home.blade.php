@@ -177,12 +177,39 @@
     }
 
     @media(max-width: 576px){
+        .auto-container.custom {
+            padding-top: 220px;
+        }
+
         .btn-home {
             margin-top: 90px;
         }
 
+        .home-title {
+            font-size: 50px;
+        }
+
         .home-img-2 {
             top: 145px;
+        }
+
+        .home-img-1 {
+            top: -60px;
+        }
+
+        .home-img-2 {
+            top: 160px;
+        }
+
+        .home-image-checklist {
+            position: absolute;
+            width: 100%;
+            top: -60px;
+        }
+
+        .home-image-checklist img {
+            width: 996px;
+            margin-left: 60px;
         }
     }
 </style>

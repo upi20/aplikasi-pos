@@ -96,7 +96,6 @@
     <script>
         $(document).ready(function(){
             (new TypeIt('#hero-title', {
-                strings: "WE ARE <span>FULL SERVICE</span> AGENCY",
                 speed: 75,
                 waitUntilVisible: true,
                 // loop: true,
