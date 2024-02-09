@@ -229,7 +229,7 @@
                 <img src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
             </div>
             <h1 class="home-title" id="hero-title">
-                WE ARE <span>FULL SERVICE</span> AGENCY
+                BRING <span>SEAMLESS</span> AND <span>MEMORABLE</span> EVENT
             </h1>
             <div class="home-image-checklist d-flex justify-content-center">
                 <img src="{{ asset('upload/landing_page/checklist.png') }}" alt="Checklist">
