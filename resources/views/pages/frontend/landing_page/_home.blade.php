@@ -7,7 +7,7 @@
     }
 
     .home-title {
-        font-size: 64px;
+        font-size: 50px;
         text-align: center;
         font-weight: 100;
         font-family: 'Poppins';
