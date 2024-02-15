@@ -1,18 +1,64 @@
-<section class="services-section mb-60" id="client">
-    <div class="auto-container">
-        <div class="sec-title mb-15">
-            <div class="row">
-                <div class="col-lg-6 col-md-6">
-                    <h2 class="words-rotate-in text-split">{!! newLineHtml($setting->title) !!}</h2>
-                </div>
-                <div class="col-lg-6 col-md-6 d-flex justify-content-end wow fadeInRight" data-wow-delay="600ms">
-                    <div class="text">{!! newLineHtml($setting->sub_title) !!}</div>
-                </div>
-            </div>
-        </div>
+<style>
+    .owl-nav {
+        position: absolute;
+        width: 100%;
+        top: 50px;
+        display: flex;
+        justify-content: space-between;
+    }
 
-        <div class="client-list owl-carousel owl-theme wow fadeInRight" id="client-slider">
-            @foreach ($clients as $client)
+    .owl-nav .nav-button {
+        font-size: 48px;
+    }
+
+    .nav-button.owl-next {
+        margin-right: -64px;
+        text-align: right;
+    }
+
+    .nav-button.owl-prev {
+        margin-left: -64px;
+    }
+
+    .services-section {
+        background-color: #000000;
+        padding-top: 60px;
+    }
+
+    .services-section .text-start .divider {
+        height: 10px;
+    }
+
+    .services-section .text-start {
+        color: #000000;
+        background-color: #3C3C3C;
+        width: 100%;
+        line-height: 40px;
+    }
+
+    .services-section .body{
+        background-color: #1B1B1B;
+        padding: 60px 0;
+    }
+    .services-section .suuuuu{
+        background-color: #3C3C3C;
+        height: 32px;
+        position: absolute;
+        top: 30px;
+    }
+</style>
+<section class="services-section mb-60" id="client">
+    <h2 class="about-title text-start mb-0 wow fadeInDown">
+        <div class="auto-container">
+            <span>OUR</span>
+            <div class="divider"></div>
+            <span>CLIENT</span>
+        </div>
+    </h2>
+    <div class="body">
+        <div class="auto-container">
+            <div class="client-list owl-carousel owl-theme wow fadeInRight" id="client-slider">
+                @foreach ($clients as $client)
                 <div class="item client-item" data-client_id="{{ $client->id }}">
                     <div class="card wow fadeInRight" data-wow-delay="0.1s">
                         <div class="card-body">
@@ -20,7 +66,8 @@
                         </div>
                     </div>
                 </div>
-            @endforeach
+                @endforeach
+            </div>
         </div>
     </div>
 </section>
@@ -28,9 +75,10 @@
 <script>
     $(document).ready(() => {
         $('#client-slider').owlCarousel({
-            nav: false,
+            nav: true,
             loop: true,
             responsiveClass: true,
+            navText: [`<div class="nav-button owl-prev"><</div>`, `<div class="nav-button owl-next">></div>`],
             responsive: {
                 0: {
                     margin: 8,
@@ -55,22 +103,26 @@
             lazyLoad: true,
         });
 
-        const clients = JSON.parse(`@json($clients)`);
-        $('.client-item').click(function(params) {
-            showClient(this.dataset.client_id);
-        })
-        function showClient(id) {
-            $('#modalClient').modal('show');
-            $('#modalClientLabel').html('');
-            $('#modalClientBody').html('');
-            const client = clients.find(e => e.id == id);
-            if (client) {
-                $('#modalClientLabel').html(client.title);
-                client.projects.forEach(project => {
-                    $('#modalClientBody').append(`<h6 class="mb-1 text-white">${project.title}</h6>
-                    <img src="${project.foto_url}" alt="${project.title}" class="w-100 mb-5">`);
-                });
-            }
-        }
+        // const clients = JSON.parse(`@json($clients)`);
+        // $('.client-item').click(function(params) {
+        //     showClient(this.dataset.client_id);
+        // })
+        // function showClient(id) {
+        //     $('#modalClient').modal('show');
+        //     $('#modalClientLabel').html('');
+        //     $('#modalClientBody').html('');
+        //     const client = clients.find(e => e.id == id);
+        //     if (client) {
+        //         $('#modalClientLabel').html(client.title);
+        //         client.projects.forEach(project => {
+        //             $('#modalClientBody').append(`<h6 class="mb-1 text-white">${project.title}</h6>
+        //             <img src="${project.foto_url}" alt="${project.title}" class="w-100 mb-5">`);
+        //         });
+        //     }
+        // }
+
+        // owl.on('changed.owl.carousel', function(event) {
+        //     console.log(event);
+        // })
     });
 </script>
