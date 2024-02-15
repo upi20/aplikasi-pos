@@ -1,5 +1,13 @@
 @extends('layouts.frontend.corotive.master')
 
+@section('stylesheet')
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;700;900&display=swap" rel="stylesheet">
+
+@endsection
+
 @section('content')
     <div class="page-wrapper dark-layout">
 
@@ -39,10 +47,10 @@
 
         {{-- Article Section --}}
         @if ($article->setting->visible)
-            {{-- @include('pages.frontend.landing_page._article', [
+            @include('pages.frontend.landing_page._article', [
                 'setting' => $article->setting,
                 'articles' => $article->datas,
-            ]) --}}
+            ])
         @endif
 
         {{-- Call To Action Section --}}
@@ -103,6 +111,19 @@
                     console.log('tes');
                 },
             }));
+
+            {
+                const autoHeight = [
+                    '.column .foot',
+                ];
+                for (element of autoHeight) {
+                    let height = 0;
+                    $(element).each((i, e) => {
+                        height = height < e.offsetHeight ? e.offsetHeight : height;
+                    })
+                    $(element).height(height);
+                }
+            }
         });
     </script>
 @endsection
