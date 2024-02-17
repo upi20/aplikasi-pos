@@ -20,34 +20,34 @@
         margin-left: -64px;
     }
 
-    .services-section {
+    .services-client {
         background-color: #000000;
         padding-top: 60px;
     }
 
-    .services-section .text-start .divider {
+    .services-client .text-start .divider {
         height: 10px;
     }
 
-    .services-section .text-start {
+    .services-client .text-start {
         color: #000000;
         background-color: #3C3C3C;
         width: 100%;
         line-height: 40px;
     }
 
-    .services-section .body{
+    .services-client .body{
         background-color: #1B1B1B;
         padding: 60px 0;
     }
-    .services-section .suuuuu{
+    .services-client .suuuuu{
         background-color: #3C3C3C;
         height: 32px;
         position: absolute;
         top: 30px;
     }
 </style>
-<section class="services-section mb-60" id="client">
+<section class="services-client mb-60" id="client">
     <h2 class="about-title text-start mb-0 wow fadeInDown">
         <div class="auto-container">
             <span>OUR</span>

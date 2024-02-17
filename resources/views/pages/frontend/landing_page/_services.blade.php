@@ -146,7 +146,7 @@
 </style>
 <section class="services-section" id="services">
     <img src="{{asset('upload/frontend/services/bg-atas.webp')}}" class="services-bg-left wow fadeInLeft" alt="Background">
-    <div class="container-full service-body">
+    <div class="container-full service-body mb-0">
         <h2 class="about-title text-center wow fadeInDown">
             OUR SERVICE
         </h2>
