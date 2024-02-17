@@ -183,15 +183,15 @@
         }
 
         .home-title {
-            font-size: 50px;
+            font-size: 45px;
         }
 
         .home-img-2 {
-            top: 145px;
+            top: 200px;
         }
 
         .home-img-1 {
-            top: -60px;
+            top: -45px;
         }
 
         .home-img-2 {
@@ -208,6 +208,10 @@
             width: 996px;
             margin-left: 60px;
         }
+    }
+
+    @media(max-width: 576px){
+        
     }
 </style>
 
