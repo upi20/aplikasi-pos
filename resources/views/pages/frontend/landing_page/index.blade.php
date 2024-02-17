@@ -1,3 +1,6 @@
+@php
+    $contact->cta_visible = false;
+@endphp
 @extends('layouts.frontend.corotive.master')
 
 @section('stylesheet')
@@ -5,7 +8,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;700;900&display=swap" rel="stylesheet">
-
 @endsection
 
 @section('content')
@@ -47,6 +49,9 @@
 
         {{-- Banner --}}
         <img src="{{asset('upload/landing_page/5. poster.webp')}}" alt="Banner" class="w-100  wow fadeInUp">
+
+        {{-- Galery/Project --}}
+        @include('pages.frontend.landing_page._project')
 
         {{-- Article Section --}}
         @if ($article->setting->visible)
