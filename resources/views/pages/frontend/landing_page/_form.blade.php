@@ -14,17 +14,16 @@
   .form-img-1 {
     position: absolute;
     width: 100%;
-    top: -47px;
     animation: customUp 0.5s ease-in-out forwards;
     animation-delay: 5s;
     transform: translate(0, 130%);
     opacity: 0;
+    top: 16px;
   }
 
   .form-img-2 {
     position: absolute;
     width: 100%;
-    top: 122px;
     animation: customDown 0.5s ease-in-out forwards;
     animation-delay: 5s;
     transform: translate(0, -130%);
@@ -40,12 +39,6 @@
   .form-img-2 img {
     width: 200px;
     margin-right: 24px;
-  }
-
-  .home-image-checklist {
-    position: absolute;
-    width: 100%;
-    top: -212px;
   }
 
   .home-image-checklist img {
@@ -71,14 +64,47 @@
     text-align: center;
     font-weight: 100;
     font-family: 'Poppins';
+    margin-top: 64px;
+  }
+
+  .form-section .form-control{
+    background-color: rgba(0, 0, 0, 0);
+    padding: 16px;
+    padding-left: 0;
+    height: 32px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid #808080;
+    border-radius: 0;
+  }
+
+  .form-section .form-control:focus{
+    border-bottom: 1px solid #fafafa;
+  }
+
+  .form-section .container-full {
+    padding: 90px 16px;
+  }
+
+  .btn-submit{
+    background-color: #808080;
+    margin-top: 24px;
+    border-radius: 24px;
+    padding: 6px 24px;
+  }
+
+  .btn-submit:hover{
+    background-color: #fafafa;
   }
 </style>
+
 <section class="form-section" id="form">
   <img src="{{asset('upload/landing_page/form-background.webp')}}" class="form-bg-left wow fadeInLeft" alt="Background">
-  <div class="container">
+  <div class="container-full">
     <div class="row">
       <div class="col-lg-2 d-none d-lg-block"></div>
-      <div class="col-lg-5 col-md-6 position-relative">
+      <div class="col-lg-6 col-md-6 position-relative">
         <div class="form-img-1 d-flex justify-content-center">
           <img src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
         </div>
@@ -89,7 +115,31 @@
           <img src="{{ asset('upload/landing_page/kurung-bawah.png') }}" alt="Kurung Bawah">
         </div>
       </div>
-      <div class="col-lg-5 col-md-6"></div>
+      <div class="col-lg-4 col-md-6" style="z-index: 1">
+        <div class="d-block d-md-none">
+          <br>
+          <br>
+          <br>
+          <br>
+        </div>
+        <form action="">
+          <div class="form-group mb-2">
+            <label for="name" class="form-label fw-bold mb-0">NAME:</label>
+            <input type="text" class="form-control" id="name" id="name">
+          </div>
+          <div class="form-group mb-2">
+            <label for="email" class="form-label fw-bold mb-0">EMAIL:</label>
+            <input type="email" class="form-control" id="email" id="email">
+          </div>
+          <div class="form-group mb-2">
+            <label for="phone_number" class="form-label fw-bold mb-0">PHONE NUMBER:</label>
+            <input type="text" class="form-control" id="phone_number" id="phone_number">
+          </div>
+          <div class="text-end">
+            <button class="btn btn-submit fw-bold">SUBMIT</button>
+          </div>
+        </form>
+      </div>
     </div>
 
   </div>
