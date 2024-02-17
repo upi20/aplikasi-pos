@@ -1,6 +1,6 @@
 <style>
     .bg-pattern-22 {
-        background-image: url(/upload/landing_page/bg-home.png);
+        background-image: url(/upload/landing_page/bg-home.webp);
     }
 
     .home-title {

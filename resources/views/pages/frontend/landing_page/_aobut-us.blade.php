@@ -160,5 +160,5 @@
         </div>
 
     </div>
-    <img class="about-bg-right wow fadeInRight" src="{{asset('upload/landing_page/about-bg-right.png')}}" class="About bg right">
+    <img class="about-bg-right wow fadeInRight" src="{{asset('upload/landing_page/about-bg-right.webp')}}" class="About bg right">
 </section>
