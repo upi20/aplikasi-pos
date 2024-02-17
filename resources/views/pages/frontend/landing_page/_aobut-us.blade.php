@@ -121,27 +121,27 @@
                     <h5 class="wow fadeInDown">OUR SPECIALIZATION</h5>
                     <div class="row">
                         <div class="col-lg-4 col-6 wow fadeInRight">
-                            <img class="about-icon" src="{{asset('upload/landing_page/about/1.png')}}"
+                            <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/1.png')}}"
                                 alt="Live Concert">
                             <h6>LIVE CONCERT</h6>
                         </div>
                         <div class="col-lg-4 col-6 wow fadeInRight" data-wow-delay="100ms">
-                            <img class="about-icon" src="{{asset('upload/landing_page/about/2.png')}}"
+                            <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/2.png')}}"
                                 alt="EXHBITION">
                             <h6>EXHBITION</h6>
                         </div>
                         <div class="col-lg-4 col-6 wow fadeInRight" data-wow-delay="200ms">
-                            <img class="about-icon" src="{{asset('upload/landing_page/about/3.png')}}"
+                            <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/3.png')}}"
                                 alt="GATHERING">
                             <h6>GATHERING</h6>
                         </div>
                         <div class="col-lg-4 col-6 wow fadeInRight" data-wow-delay="300ms">
-                            <img class="about-icon" src="{{asset('upload/landing_page/about/4.png')}}"
+                            <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/4.png')}}"
                                 alt="GATHERING">
                             <h6>MANPOWER SERVICES</h6>
                         </div>
                         <div class="col-lg-4 col-6 wow fadeInRight" data-wow-delay="400ms">
-                            <img class="about-icon" src="{{asset('upload/landing_page/about/5.png')}}"
+                            <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/5.png')}}"
                                 alt="DIGITAL CAPIGN">
                             <h6>DIGITAL CAPIGN</h6>
                         </div>
@@ -160,5 +160,5 @@
         </div>
 
     </div>
-    <img class="about-bg-right wow fadeInRight" src="{{asset('upload/landing_page/about-bg-right.webp')}}" class="About bg right">
+    <img class="about-bg-right wow fadeInRight lazy" data-src="{{asset('upload/landing_page/about-bg-right.webp')}}" class="About bg right">
 </section>

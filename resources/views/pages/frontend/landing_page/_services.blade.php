@@ -145,7 +145,7 @@
     }
 </style>
 <section class="services-section" id="services">
-    <img src="{{asset('upload/frontend/services/bg-atas.webp')}}" class="services-bg-left wow fadeInLeft" alt="Background">
+    <img class="services-bg-left wow fadeInLeft lazy" data-src="{{asset('upload/frontend/services/bg-atas.webp')}}" alt="Background">
     <div class="container-full service-body mb-0">
         <h2 class="about-title text-center wow fadeInDown">
             OUR SERVICE
@@ -154,9 +154,9 @@
         <div class="column column1 text-center wow fadeInLeft" data-wow-delay="0.1s">
             <div class="head"></div>
             <div class="body">
-                <img src="{{asset('upload/frontend/services/live concert-03.webp')}}" alt="Background" class="bgbody">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/live concert-03.webp')}}" alt="Background">
                 <h3>LIVE CONCERT</h3>
-                <img src="{{asset('upload/frontend/services/1.png')}}" alt="Icon Body" class="iconbody">
+                <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/1.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
                 We bringing yout the live concert createive concept and execution that also can bringin new exprerience for you target audience.
@@ -165,9 +165,9 @@
         <div class="column column2 text-center wow fadeInLeft" data-wow-delay="0.2s">
             <div class="head"></div>
             <div class="body">
-                <img src="{{asset('upload/frontend/services/exhibition-08.webp')}}" alt="Background" class="bgbody">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/exhibition-08.webp')}}" alt="Background">
                 <h3>EXHIBITION</h3>
-                <img src="{{asset('upload/frontend/services/2.png')}}" alt="Icon Body" class="iconbody">
+                <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/2.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
                 We create a unique public display, regarding to your objectives.
@@ -176,9 +176,9 @@
         <div class="column column3 text-center wow fadeInLeft" data-wow-delay="0.3s">
             <div class="head"></div>
             <div class="body">
-                <img src="{{asset('upload/frontend/services/gathering-12.webp')}}" alt="Background" class="bgbody">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/gathering-12.webp')}}" alt="Background">
                 <h3>GATHERING</h3>
-                <img src="{{asset('upload/frontend/services/3.png')}}" alt="Icon Body" class="iconbody">
+                <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/3.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
                 We bring the creative gathering concept and take a deep look about your company value to make it fit with the gathering activity.
@@ -187,9 +187,9 @@
         <div class="column column4 text-center wow fadeInLeft" data-wow-delay="0.4s">
             <div class="head"></div>
             <div class="body">
-                <img src="{{asset('upload/frontend/services/digital campaign-20.webp')}}" alt="Background" class="bgbody">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/digital campaign-20.webp')}}" alt="Background">
                 <h3>MANPOWER SERVICES</h3>
-                <img src="{{asset('upload/frontend/services/4.png')}}" alt="Icon Body" class="iconbody">
+                <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/4.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
                 We provide you the best team to handle your event.
@@ -198,9 +198,9 @@
         <div class="column column5 text-center wow fadeInLeft" data-wow-delay="0.5s">
             <div class="head"></div>
             <div class="body">
-                <img src="{{asset('upload/frontend/services/manpower-16.webp')}}" alt="Background" class="bgbody">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/manpower-16.webp')}}" alt="Background">
                 <h3>DIGITAL CAMPAIGN</h3>
-                <img src="{{asset('upload/frontend/services/5.png')}}" alt="Icon Body" class="iconbody">
+                <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/5.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
                 We bring the campaign's objectives include increasing brand awerness generating leads, promoting a particular product and new store involes social media platform instagram and TikTok.

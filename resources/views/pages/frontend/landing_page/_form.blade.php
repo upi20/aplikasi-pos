@@ -100,19 +100,19 @@
 </style>
 
 <section class="form-section" id="form">
-  <img src="{{asset('upload/landing_page/form-background.webp')}}" class="form-bg-left wow fadeInLeft" alt="Background">
+  <img class="form-bg-left wow fadeInLeft lazy" data-src="{{asset('upload/landing_page/form-background.webp')}}" alt="Background">
   <div class="container-full">
     <div class="row">
       <div class="col-lg-2 d-none d-lg-block"></div>
       <div class="col-lg-6 col-md-6 position-relative">
         <div class="form-img-1 d-flex justify-content-center">
-          <img src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
+          <img class="lazy" data-src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
         </div>
         <h1 class="form-title fw-bold" id="hero-title">
           LETS'S MAKE<br>SOMETHING GREAT<br>TOGETHER!
         </h1>
         <div class="form-img-2  d-flex justify-content-center">
-          <img src="{{ asset('upload/landing_page/kurung-bawah.png') }}" alt="Kurung Bawah">
+          <img class="lazy" data-src="{{ asset('upload/landing_page/kurung-bawah.png') }}" alt="Kurung Bawah">
         </div>
       </div>
       <div class="col-lg-4 col-md-6" style="z-index: 1">
