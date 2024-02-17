@@ -45,6 +45,9 @@
             ])
         @endif
 
+        {{-- Banner --}}
+        <img src="{{asset('upload/landing_page/5. poster.webp')}}" alt="Banner" class="w-100  wow fadeInUp">
+
         {{-- Article Section --}}
         @if ($article->setting->visible)
             @include('pages.frontend.landing_page._article', [

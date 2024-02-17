@@ -47,7 +47,7 @@
         top: 30px;
     }
 </style>
-<section class="services-client mb-60" id="client">
+<section class="services-client" id="client">
     <h2 class="about-title text-start mb-0 wow fadeInDown">
         <div class="auto-container">
             <span>OUR</span>
