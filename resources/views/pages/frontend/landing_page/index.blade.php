@@ -70,23 +70,9 @@ $contact->cta_visible = false;
     @endif
 
     {{-- Main Footer --}}
-    <footer class="main-footer style-three" {!! $contact->cta_visible ? '' : 'id="contact-us"' !!}>
-        <div class="bg bg-pattern-15"></div>
-        @if ($contact->footer_visible)
+    @if ($contact->footer_visible)
         @include('pages.frontend.landing_page._contact-us', ['setting' => $contact])
-        @endif
-
-        {{-- Footer Bottom --}}
-        <div class="footer-bottom">
-            <div class="auto-container">
-                <div class="inner-container">
-                    <div class="copyright-text">
-                        {!! setting_get(set_admin('app.copyright')) !!}
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
+    @endif
     {{-- End Main Footer --}}
 </div>
 
