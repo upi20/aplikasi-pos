@@ -187,7 +187,7 @@
         <div class="column column4 text-center wow fadeInLeft" data-wow-delay="0.4s">
             <div class="head"></div>
             <div class="body">
-                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/digital campaign-20.webp')}}" alt="Background">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/pic - manpower-16.webp')}}" alt="Background">
                 <h3>MANPOWER SERVICES</h3>
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/4.png')}}" alt="Icon Body" >
             </div>
@@ -198,7 +198,7 @@
         <div class="column column5 text-center wow fadeInLeft" data-wow-delay="0.5s">
             <div class="head"></div>
             <div class="body">
-                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/manpower-16.webp')}}" alt="Background">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/pic - digital arketing-20.webp')}}" alt="Background">
                 <h3>DIGITAL CAMPAIGN</h3>
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/5.png')}}" alt="Icon Body" >
             </div>
