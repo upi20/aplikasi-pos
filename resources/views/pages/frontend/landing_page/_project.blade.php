@@ -79,27 +79,27 @@
     <div class="foot">
       <div class="container">
         <div class="row">
-          <div class="col-xl-4">
+          <div class="col-md-4">
             <img src="{{asset('upload/landing_page/client/trans-720240124001204.png')}}" alt="Client" class="client">
             <h4 class="project-title">NONTON BARENG<br>SUPERBIKE CHAMPIONSHIP</h4>
           </div>
 
-          <div class="col-xl-8 row">
-            <div class="col-xl-4">
+          <div class="col-md-8 row">
+            <div class="col-md-4">
               <h4 class="project-subtitle">VENUE</h4>
               <p class="project-desc venue">PLAZA BANDUNG SUPERMALL</p>
               <br>
               <h4 class="project-subtitle">AUDIENCE</h4>
               <p class="project-desc">500 Person Flow</p>
             </div>
-            <div class="col-xl-4">
+            <div class="col-md-4">
               <h4 class="project-subtitle">CONTENT</h4>
               <p class="project-desc">LIVE MUSIC</p>
               <p class="project-desc">MISS SUPERBIKE CONTEST</p>
               <p class="project-desc">MODEREN DANCE COMPETITION</p>
               <p class="project-desc">DANCE PERFORMS</p>
             </div>
-            <div class="col-xl-4">
+            <div class="col-md-4">
               <h4 class="project-subtitle">TALENT</h4>
               <p class="project-desc">WINDA & EMIL URBANS</p>
               <p class="project-desc">DIVA'S PERCUSION</p>
