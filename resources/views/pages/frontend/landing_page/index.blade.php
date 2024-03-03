@@ -97,32 +97,36 @@ $contact->cta_visible = false;
 @endsection
 
 @section('javascript')
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typeit/5.0.2/typeit.min.js"
-    integrity="sha512-izh01C0sD66AuIVp4kRaEsvCSEC5bgs3n8Bm8Db/GhqJWei47La76LGf8Lbm8UHdIOsn+I7SxbeVLKb1k2ExMA=="
-    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typeit/8.8.3/index.umd.min.js" integrity="sha512-ovtyZn8HiFLIvGRANKKGfWKCsmSQl5Powy3aIgKhUCUMi+5vJTxf64EPq1HfJCv6P8RY0KCItGoBs62BNNp2dA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
     $(document).ready(function(){
-            (new TypeIt('#hero-title', {
-                speed: 75,
-                waitUntilVisible: true,
-                // loop: true,
-                afterComplete: () => {
-                    console.log('tes');
-                },
-            }));
+        (new TypeIt('#hero-title', {
+            speed: 75,
+            waitUntilVisible: true,
+            // loop: true,
+            afterComplete: () => {
+                console.log('tes');
+                $('.home-img-1').addClass('anim');
+                $('.home-img-2').addClass('anim');
+                $('.home-image-checklist-top img').addClass('anim');
+                $('.left-3').addClass('anim');
+                $('.left-2').addClass('anim');
+                $('.btn-colaborate').addClass('anim');
+            },
+        }).go());
 
-            {
-                const autoHeight = [
-                    '.column .foot',
-                ];
-                for (element of autoHeight) {
-                    let height = 0;
-                    $(element).each((i, e) => {
-                        height = height < e.offsetHeight ? e.offsetHeight : height;
-                    })
-                    $(element).height(height);
-                }
+        {
+            const autoHeight = [
+                '.column .foot',
+            ];
+            for (element of autoHeight) {
+                let height = 0;
+                $(element).each((i, e) => {
+                    height = height < e.offsetHeight ? e.offsetHeight : height;
+                })
+                $(element).height(height);
             }
-        });
+        }
+    });
 </script>
 @endsection

@@ -108,7 +108,7 @@
         <div class="form-img-1 d-flex justify-content-center">
           <img class="lazy" data-src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
         </div>
-        <h1 class="form-title fw-bold" id="hero-title">
+        <h1 class="form-title fw-bold" id="form-title">
           LETS'S MAKE<br>SOMETHING GREAT<br>TOGETHER!
         </h1>
         <div class="form-img-2  d-flex justify-content-center">
