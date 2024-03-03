@@ -51,7 +51,9 @@ $contact->cta_visible = false;
     {{-- <img src="{{asset('upload/landing_page/5. poster.webp')}}" alt="Banner" class="w-100  wow fadeInUp"> --}}
 
     {{-- Galery/Project --}}
-    @include('pages.frontend.landing_page._project')
+    @include('pages.frontend.landing_page._project', [
+        'clients' => $client->datas,
+    ])
 
     {{-- form --}}
     @include('pages.frontend.landing_page._form')

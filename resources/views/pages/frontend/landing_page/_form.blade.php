@@ -99,7 +99,7 @@
   }
 </style>
 
-<section class="form-section" id="form">
+<section class="form-section" id="contact-us">
   <img class="form-bg-left wow fadeInLeft lazy" data-src="{{asset('upload/landing_page/form-background.webp')}}" alt="Background">
   <div class="container-full">
     <div class="row">

@@ -29,7 +29,7 @@
     }
 </style>
 
-<footer class="main-footer style-three" {!! $contact->cta_visible ? '' : 'id="contact-us"' !!}>
+<footer class="main-footer style-three" {!! $contact->cta_visible ? '' : '' !!}>
     <img class="contact-bg-left wow fadeInLeft lazy" data-src="{{asset('upload/frontend/footer/silhouetes wireframe-36.webp')}}" alt="Background">
     <div class="widgets-section">
         <div class="auto-container">

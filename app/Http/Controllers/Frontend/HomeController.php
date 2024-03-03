@@ -41,7 +41,10 @@ class HomeController extends Controller
         // Client =======================================================================
         $client = (object)[
             'setting' => (new ClientController())->getSetting(),
-            'datas' => Client::getFeViewData(),
+            'datas' => Client::getFeViewData()->map(function($query){
+                $query->foto_link = $query->fotoUrl();
+                return $query;
+            }),
         ];
 
         // Article ======================================================================
