@@ -1,0 +1,71 @@
+<?php
+
+namespace App\Models\LandingPage;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Haruncpi\LaravelUserActivity\Traits\Loggable;
+use Cviebrock\EloquentSluggable\Sluggable;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\DB;
+
+class ClientGalery extends Model
+{
+    use HasFactory, Loggable, Sluggable;
+
+    protected $fillable = [
+        'client_id',
+        'urutan',
+        'title',
+        'slug',
+        'foto',
+        'date',
+    ];
+
+    protected $appends = [
+        'foto_url'
+    ];
+
+    protected $primaryKey = 'id';
+    protected $table = 'landing_page_client_galery';
+    const tableName = 'landing_page_client_galery';
+    const image_folder = '/upload/landing_page/client/galery';
+
+    public function sluggable(): array
+    {
+        return ['slug' => ['source' => ['client.title', 'title']]];
+    }
+
+    public function client()
+    {
+        return $this->belongsTo(Client::class, 'client_id', 'id');
+    }
+
+    public function fotoUrl()
+    {
+        $foto = $this->attributes['foto'];
+        return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
+    }
+
+    public function getfotoUrlAttribute()
+    {
+        $foto = $this->foto;
+        return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
+    }
+
+    public static function perbaiki_urutan($client_id)
+    {
+        DB::beginTransaction();
+        $details = static::whereClientId($client_id)->orderBy('urutan')->get();
+        foreach ($details as $k => $soal) {
+            $soal->urutan = $k + 1;
+            $soal->save();
+        }
+
+        DB::commit();
+
+        // reset cache
+        Client::feClearCache();
+
+        return $details;
+    }
+}

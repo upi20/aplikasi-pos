@@ -7,6 +7,7 @@
         $can_delete = auth_can(h_prefix('delete'));
         $can_project = auth_can(h_prefix('project'));
         $can_setting = auth_can(h_prefix('setting'));
+        $can_galery = auth_can(h_prefix('galery'));
     @endphp
     <div class="card mt-3">
         <div class="card-body">
@@ -182,6 +183,7 @@
                 'can_update' => $can_update ? 'true' : 'false',
                 'can_delete' => $can_delete ? 'true' : 'false',
                 'can_project' => $can_project ? 'true' : 'false',
+                'can_galery' => $can_galery ? 'true' : 'false',
                 'page_title' => $page_attr['title'],
             ],
         );

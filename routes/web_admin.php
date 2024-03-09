@@ -33,6 +33,7 @@ use App\Http\Controllers\Admin\LandingPage\ClientController;
 use App\Http\Controllers\Admin\LandingPage\ClientProjectController;
 use App\Http\Controllers\Admin\LandingPage\HeroController;
 use App\Http\Controllers\Admin\LandingPage\AboutController;
+use App\Http\Controllers\Admin\LandingPage\ClientGaleryController;
 use App\Http\Controllers\Admin\LandingPage\ContactController;
 
 // ====================================================================================================================
@@ -134,6 +135,21 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
         $prefix = 'project';
         Route::prefix($prefix)->controller(ClientProjectController::class)->group(function () use ($name, $prefix) {
             $name = "$name.$prefix"; // admin.landing_page.client.project
+            Route::get('/datatable', 'datatable')->name("$name.datatable")->middleware("permission:$name.datatable");
+            Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+            Route::get('/', 'index')->name($name)->middleware("permission:$name");
+            Route::get('/{client:slug}', 'index')->name($name)->middleware("permission:$name");
+            Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+            Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+            Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+            Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+            Route::post('/perbaiki_urutan', 'perbaiki_urutan')->name("$name.perbaiki_urutan")->middleware("permission:$name.update");
+            Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+        });
+
+        $prefix = 'galery';
+        Route::prefix($prefix)->controller(ClientGaleryController::class)->group(function () use ($name, $prefix) {
+            $name = "$name.$prefix"; // admin.landing_page.client.galery
             Route::get('/datatable', 'datatable')->name("$name.datatable")->middleware("permission:$name.datatable");
             Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
             Route::get('/', 'index')->name($name)->middleware("permission:$name");
