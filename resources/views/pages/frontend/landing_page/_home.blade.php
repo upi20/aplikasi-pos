@@ -263,11 +263,11 @@
     <div class="bg bg-pattern-22"></div>
 
 
-    <div class="container-left-3">
+    <div class="container-left-3 d-none d-md-block">
         <h4 class="left-3">BRINGING YOUR IDEAS TO LIFE</h4>
     </div>
 
-    <h4 class="left-2">BEYOND EXPECTATION</h4>
+    <h4 class="left-2  d-none d-md-block">BEYOND EXPECTATION</h4>
     <div class="auto-container custom">
         <div class="content-box">
             <div class="home-img-1 d-flex justify-content-center">
