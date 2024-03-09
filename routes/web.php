@@ -20,6 +20,7 @@ use Illuminate\Http\Request;
 // home default =======================================================================================================
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', 'index')->name("home");
+    Route::get('/home/projects', 'projects')->name("home.projects");
 });
 
 // auth ===============================================================================================================

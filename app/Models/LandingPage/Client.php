@@ -27,6 +27,8 @@ class Client extends Model
     const settingKey = 'setting.landing_page.client';
     const image_folder = '/upload/landing_page/client';
 
+    protected $appends = ['foto_link'];
+
     public function sluggable(): array
     {
         return ['slug' => ['source' => 'title']];
@@ -38,6 +40,12 @@ class Client extends Model
     }
 
     public function fotoUrl()
+    {
+        $foto = $this->attributes['foto'];
+        return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
+    }
+
+    public function getFotoLinkAttribute()
     {
         $foto = $this->attributes['foto'];
         return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');

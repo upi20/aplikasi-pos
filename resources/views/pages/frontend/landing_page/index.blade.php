@@ -53,6 +53,7 @@ $contact->cta_visible = false;
     {{-- Galery/Project --}}
     @include('pages.frontend.landing_page._project', [
         'clients' => $client->datas,
+        'projects' => $projects->datas,
     ])
 
     {{-- form --}}
