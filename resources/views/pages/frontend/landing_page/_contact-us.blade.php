@@ -85,13 +85,11 @@
                             <div class="footer-widget">
                                 <h6 class="widget-title">{{ $setting->footer_address_title }}</h6>
                                 <ul class="user-links">
-                                    {{-- @foreach (explode("\n", $setting->footer_address) as $addr)
+                                    @foreach (explode("\n", $setting->footer_address) as $addr)
                                         @if ($addr != '')
                                             <li>{!! $addr !!}</li>
                                             @endif
-                                    @endforeach --}}
-                                    <li>Jl. Venus Timur V No. 4</li>
-                                    <li>Bandung, 40286</li>
+                                    @endforeach
                                 </ul>
                             </div>
                         </div>
