@@ -65,6 +65,26 @@ $(document).ready(function () {
             data: 'title',
             name: 'title',
         },
+        {
+            data: 'venue',
+            name: 'venue',
+        },
+        {
+            data: 'audience',
+            name: 'audience',
+        },
+        {
+            data: 'content',
+            name: 'content',
+        },
+        {
+            data: 'talent',
+            name: 'talent',
+        },
+        {
+            data: 'date',
+            name: 'date',
+        },
         ...(can_update || can_delete ? [{
             data: 'id',
             name: 'id',
@@ -195,6 +215,11 @@ function editFunc(id) {
             $('#id').val(data.id);
             $('#urutan').val(data.urutan);
             $('#title').val(data.title);
+            $('#venue').val(data.venue);
+            $('#audience').val(data.audience);
+            $('#content').val(data.content);
+            $('#talent').val(data.talent);
+            $('#date').val(data.date);
             $('#lihat-foto').fadeIn();
             $('#lihat-foto').attr('onclick', `viewIcon('${data.foto_link}')`);
             $('#foto').removeAttr('required');

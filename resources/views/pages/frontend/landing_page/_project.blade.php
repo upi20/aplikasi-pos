@@ -68,16 +68,16 @@
 </style>
 
 <style>
-    .services-client {
+    .project-client {
         background-color: #000000;
         padding-top: 60px;
     }
 
-    .services-client .text-start .divider {
+    .project-client .text-start .divider {
         height: 10px;
     }
 
-    .services-client .text-start {
+    .project-client .text-start {
         color: #000000;
         background-color: #3C3C3C;
         width: 100%;
@@ -85,12 +85,13 @@
         line-height: 40px;
     }
 
-    .services-client .body {
-        background-color: #1B1B1B;
+    .project-client .body {
+        background-color: #000000;
         padding: 60px 0;
+        padding-top: 0;
     }
 
-    .services-client .suuuuu {
+    .project-client .suuuuu {
         background-color: #3C3C3C;
         height: 32px;
         position: absolute;
@@ -103,7 +104,7 @@
     }
 </style>
 
-<section class="services-client" id="project">
+<section class="project-client" id="project">
     <div class="body">
         <div class="auto-container">
             <div class="project-list owl-carousel owl-theme wow fadeInRight" id="galery-slider">
@@ -143,11 +144,15 @@
 
                     <div class="col-md-8 row">
                         <div class="col-md-4">
-                            <h4 class="project-subtitle">VENUE</h4>
-                            <div id="venue"></div>
-                            <br>
-                            <h4 class="project-subtitle">AUDIENCE</h4>
-                            <div id="audience"></div>
+                            <div>
+                                <h4 class="project-subtitle">VENUE</h4>
+                                <div id="venue"></div>
+                                <br>
+                            </div>
+                            <div>
+                                <h4 class="project-subtitle">AUDIENCE</h4>
+                                <div id="audience"></div>
+                            </div>
                         </div>
                         <div class="col-md-4">
                             <h4 class="project-subtitle">CONTENT</h4>
@@ -165,8 +170,6 @@
 </section>
 
 <script>
-    const clients = JSON.parse(`@json($clients)`);;
-    let projects = null;
     $(document).ready(() => {
 
         function setGalery(index) {
@@ -176,33 +179,48 @@
             $('img.client').attr('src', project.client.foto_link);
 
             // title
+            const title = $('#project-title');
+            if (project.title) title.parent().fadeIn();
+            else title.parent().hide();
             $('#project-title').html('');
             String(project.title).split(/\r?\n/).forEach(e => {
-                $('#project-title').append(`<h4 class="project-title">${e}</h4>`);
+                title.append(`<h4 class="project-title">${e}</h4>`);
             });
 
             // venue
-            $('#venue').html('');
+            const venue = $('#venue');
+            if (project.venue) venue.parent().fadeIn();
+            else venue.parent().hide();
+            venue.html('');
             String(project.venue).split(/\r?\n/).forEach(e => {
-                $('#venue').append(`<p class="project-desc venue">${e}</p>`);
+                venue.append(`<p class="project-desc venue">${e}</p>`);
             });
 
             // audience
-            $('#audience').html('');
+            const audience = $('#audience');
+            if (project.audience) audience.parent().fadeIn();
+            else audience.parent().hide();
+            audience.html('');
             String(project.audience).split(/\r?\n/).forEach(e => {
-                $('#audience').append(`<p class="project-desc">${e}</p>`);
+                audience.append(`<p class="project-desc">${e}</p>`);
             });
 
             // content
-            $('#content').html('');
+            const content = $('#content');
+            if (project.content) content.parent().fadeIn();
+            else content.parent().hide();
+            content.html('');
             String(project.content).split(/\r?\n/).forEach(e => {
-                $('#content').append(`<p class="project-desc">${e}</p>`);
+                content.append(`<p class="project-desc">${e}</p>`);
             });
 
             // talent
-            $('#talent').html('');
+            const talent = $('#talent');
+            if (project.talent) talent.parent().fadeIn();
+            else talent.parent().hide();
+            talent.html('');
             String(project.talent).split(/\r?\n/).forEach(e => {
-                $('#talent').append(`<p class="project-desc">${e}</p>`);
+                talent.append(`<p class="project-desc">${e}</p>`);
             });
         }
 

@@ -43,6 +43,11 @@ class ClientProjectController extends Controller
             $model->urutan = $urutan;
             $model->title = $request->title;
             $model->client_id = $request->client_id;
+            $model->venue = $request->venue;
+            $model->audience = $request->audience;
+            $model->content = $request->content;
+            $model->talent = $request->talent;
+            $model->date = $request->date;
             $model->save();
 
             // simpan foto
@@ -77,6 +82,11 @@ class ClientProjectController extends Controller
             $model->urutan = $urutan;
             $model->title = $request->title;
             $model->client_id = $request->client_id;
+            $model->venue = $request->venue;
+            $model->audience = $request->audience;
+            $model->content = $request->content;
+            $model->talent = $request->talent;
+            $model->date = $request->date;
             $model->save();
 
             // foto handle

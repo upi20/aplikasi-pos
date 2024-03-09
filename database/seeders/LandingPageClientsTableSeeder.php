@@ -149,6 +149,26 @@ class LandingPageClientsTableSeeder extends Seeder
                 'created_at' => '2024-01-24 00:24:59',
                 'updated_at' => '2024-01-24 00:31:17',
             ),
+            13 => 
+            array (
+                'id' => 18,
+                'urutan' => 1,
+                'title' => 'Richeesee Factory',
+                'slug' => 'richeesee-factory',
+                'foto' => 'richeesee-factory20240309185059.png',
+                'created_at' => '2024-03-09 18:47:58',
+                'updated_at' => '2024-03-09 18:50:59',
+            ),
+            14 => 
+            array (
+                'id' => 20,
+                'urutan' => 11,
+                'title' => 'dafdsafsadf',
+                'slug' => 'dafdsafsadf-2',
+                'foto' => 'dafdsafsadf-220240309185000.png',
+                'created_at' => '2024-03-09 18:50:00',
+                'updated_at' => '2024-03-09 18:50:00',
+            ),
         ));
         
         

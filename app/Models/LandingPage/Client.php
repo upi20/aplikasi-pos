@@ -47,7 +47,7 @@ class Client extends Model
 
     public function getFotoLinkAttribute()
     {
-        $foto = $this->attributes['foto'];
+        $foto = isset($this->attributes['foto']) ? $this->attributes['foto'] : '';
         return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
     }
 

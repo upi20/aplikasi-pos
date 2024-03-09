@@ -48,6 +48,11 @@
                         <th>Urutan</th>
                         <th>Foto</th>
                         <th>Nama</th>
+                        <th>Venue</th>
+                        <th>Audience</th>
+                        <th>Content</th>
+                        <th>Talent</th>
+                        <th>Tanggal</th>
                         {!! $can_delete || $can_update ? '<th>Aksi</th>' : '' !!}
                     </tr>
                 </thead>
@@ -58,7 +63,7 @@
 
     <!-- End Row -->
     <div class="modal fade" id="modal-default">
-        <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
             <div class="modal-content modal-content-demo">
                 <div class="modal-header">
                     <h6 class="modal-title" id="modal-default-title"></h6>
@@ -70,24 +75,65 @@
                     <form action="javascript:void(0)" id="MainForm" name="MainForm" method="POST"
                         enctype="multipart/form-data">
                         <input type="hidden" name="id" id="id">
-                        <input type="hidden" name="client_id" id="client_id" value="{{$client->id}}">
-                        <div class="form-group">
-                            <label class="form-label mb-1" for="urutan">Urutan</label>
-                            <input type="number" class="form-control" id="urutan" name="urutan"
-                                placeholder="Urutan Ditampilkan" />
-                        </div>
-                        <div class="form-group">
-                            <label class="form-label mb-1" for="title">Nama <span class="text-danger">*</span></label>
-                            <input type="text" class="form-control" id="title" name="title" placeholder="Nama"
-                                required="" />
-                        </div>
-                        <div class="form-group">
-                            <div class="flex">
-                                <label class="form-label mb-1" for="foto">Foto </label>
-                                <span class="badge bg-success" id="lihat-foto">Lihat</span>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="urutan">Urutan</label>
+                                    <input type="number" class="form-control" id="urutan" name="urutan"
+                                        placeholder="Urutan Ditampilkan" />
+                                </div>
                             </div>
-                            <input type="file" class="form-control" id="foto" name="foto" required />
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="title">Nama <span
+                                            class="text-danger">*</span></label>
+                                    <input type="text" class="form-control" id="title" name="title"
+                                        placeholder="Nama" required="" />
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="venue">Venue</label>
+                                    <textarea name="venue" class="form-control" id="venue" rows="3"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="audience">Audience</label>
+                                    <textarea name="audience" class="form-control" id="audience" rows="3"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="content">Content</label>
+                                    <textarea name="content" class="form-control" id="content" rows="3"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="talent">Talent</label>
+                                    <textarea name="talent" class="form-control" id="talent" rows="3"></textarea>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <div class="flex">
+                                        <label class="form-label mb-1" for="foto">Foto </label>
+                                        <span class="badge bg-success" id="lihat-foto">Lihat</span>
+                                    </div>
+                                    <input type="file" class="form-control" id="foto" name="foto" required />
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="date">Tanggal <span
+                                            class="text-danger">*</span></label>
+                                    <input type="date" class="form-control" id="date" name="date"
+                                        required="" />
+                                </div>
+                            </div>
                         </div>
+                        <input type="hidden" name="client_id" id="client_id" value="{{ $client->id }}">
                     </form>
                 </div>
                 <div class="modal-footer">

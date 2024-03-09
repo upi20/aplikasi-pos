@@ -18,6 +18,11 @@ class ClientProject extends Model
         'title',
         'slug',
         'foto',
+        'venue',
+        'audience',
+        'content',
+        'talent',
+        'date',
     ];
 
     protected $appends = [

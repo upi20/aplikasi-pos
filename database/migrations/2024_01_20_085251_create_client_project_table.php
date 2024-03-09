@@ -20,6 +20,11 @@ return new class extends Migration
             $table->text('title')->nullable()->default(null);
             $table->text('slug')->nullable()->default(null);
             $table->text('foto')->nullable()->default(null);
+            $table->text('venue')->nullable()->default(null);
+            $table->text('audience')->nullable()->default(null);
+            $table->text('content')->nullable()->default(null);
+            $table->text('talent')->nullable()->default(null);
+            $table->date('date')->nullable()->default(null);
             $table->timestamps();
             $table->foreign('client_id')->references('id')->on(Client::tableName)->cascadeOnDelete()->cascadeOnUpdate();
         });
