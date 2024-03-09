@@ -11,7 +11,7 @@ use Yajra\DataTables\Facades\DataTables;
 class ClientController extends Controller
 {
     private $validate_model = [
-        'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg',
+        'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg,webp',
         'urutan' => ['nullable', 'integer'],
         'title' => ['required', 'string'],
     ];

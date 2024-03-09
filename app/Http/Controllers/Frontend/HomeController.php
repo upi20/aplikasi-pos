@@ -14,6 +14,7 @@ use App\Http\Controllers\Admin\LandingPage\HeroController;
 use App\Http\Controllers\Admin\LandingPage\ServiceController;
 use App\Models\LandingPage\Article;
 use App\Models\LandingPage\Client;
+use App\Models\LandingPage\ClientGalery;
 use App\Models\LandingPage\ClientProject;
 use App\Models\LandingPage\Service;
 
@@ -62,6 +63,11 @@ class HomeController extends Controller
             'datas' => ClientProject::with('client')->orderBy('date', 'desc')->get(),
         ];
 
+        // Galery ======================================================================
+        $galerys = (object)[
+            'datas' => ClientGalery::with('client')->orderBy('date', 'desc')->get(),
+        ];
+
         $data = compact(
             'home',
             'about',
@@ -70,6 +76,7 @@ class HomeController extends Controller
             'article',
             'contact',
             'projects',
+            'galerys',
         );
         $data['compact'] = $data;
         return view('pages.frontend.landing_page.index', $data);

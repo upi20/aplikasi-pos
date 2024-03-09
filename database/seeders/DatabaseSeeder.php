@@ -30,5 +30,6 @@ class DatabaseSeeder extends Seeder
         $this->call(LandingPageServicesTableSeeder::class);
         $this->call(LandingPageClientsTableSeeder::class);
         $this->call(LandingPageClientProjectTableSeeder::class);
+        $this->call(LandingPageClientGaleryTableSeeder::class);
     }
 }

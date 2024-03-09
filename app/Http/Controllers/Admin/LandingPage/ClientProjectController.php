@@ -13,7 +13,7 @@ class ClientProjectController extends Controller
 {
     private $validate_model = [
         'client_id' => ['required', 'integer'],
-        'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg',
+        'foto' => 'nullable|image|mimes:jpeg,png,jpg,gif,svg,webp',
         'urutan' => ['nullable', 'integer'],
         'title' => ['required', 'string'],
     ];

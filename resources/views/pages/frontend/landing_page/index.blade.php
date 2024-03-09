@@ -47,13 +47,16 @@ $contact->cta_visible = false;
     ])
     @endif
 
-    {{-- Banner --}}
-    {{-- <img src="{{asset('upload/landing_page/5. poster.webp')}}" alt="Banner" class="w-100  wow fadeInUp"> --}}
-
     {{-- Galery/Project --}}
     @include('pages.frontend.landing_page._project', [
         'clients' => $client->datas,
         'projects' => $projects->datas,
+    ])
+
+    {{-- Galery/Project --}}
+    @include('pages.frontend.landing_page._galery', [
+        'clients' => $client->datas,
+        'galerys' => $galerys->datas,
     ])
 
     {{-- form --}}
