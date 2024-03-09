@@ -46,6 +46,10 @@
         position: absolute;
         top: 30px;
     }
+
+    .owl-theme .owl-dots .owl-dot.active span, .owl-theme .owl-dots .owl-dot:hover span{
+        background: var(--theme-color2);
+    }
 </style>
 <section class="services-client" id="client">
     <h2 class="about-title text-start mb-0 wow fadeInDown">
@@ -75,7 +79,7 @@
 <script>
     $(document).ready(() => {
         $('#client-slider').owlCarousel({
-            nav: true,
+            // nav: true,
             loop: true,
             responsiveClass: true,
             navText: [`<div class="nav-button owl-prev"><</div>`, `<div class="nav-button owl-next">></div>`],
