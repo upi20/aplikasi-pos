@@ -165,7 +165,7 @@
         <div class="column column2 text-center wow fadeInLeft" data-wow-delay="0.2s">
             <div class="head"></div>
             <div class="body">
-                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/exhibition-08.webp')}}" alt="Background">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/exhibition.webp')}}" alt="Background">
                 <h3>EXHIBITION</h3>
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/2.png')}}" alt="Icon Body" >
             </div>
@@ -176,7 +176,7 @@
         <div class="column column3 text-center wow fadeInLeft" data-wow-delay="0.3s">
             <div class="head"></div>
             <div class="body">
-                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/gathering-12.webp')}}" alt="Background">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/gathering.webp')}}" alt="Background">
                 <h3>GATHERING</h3>
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/3.png')}}" alt="Icon Body" >
             </div>
