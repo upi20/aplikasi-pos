@@ -21,7 +21,7 @@ class LandingPageArticlesTableSeeder extends Seeder
         \DB::table('landing_page_articles')->insert(array (
             0 => 
             array (
-                'id' => 1,
+                'id' => '1',
                 'title' => 'Itro - Never Let You Down',
                 'slug' => 'itro-never-let-you-down',
                 'description' => NULL,
@@ -32,7 +32,7 @@ class LandingPageArticlesTableSeeder extends Seeder
             ),
             1 => 
             array (
-                'id' => 2,
+                'id' => '2',
                 'title' => 'Janji - Heroes Tonight',
                 'slug' => 'janji-heroes-tonight',
                 'description' => NULL,
@@ -43,7 +43,7 @@ class LandingPageArticlesTableSeeder extends Seeder
             ),
             2 => 
             array (
-                'id' => 3,
+                'id' => '3',
                 'title' => 'Last Child X For Revenge - Duka X Serana',
                 'slug' => 'last-child-x-for-revenge-duka-x-serana',
                 'description' => NULL,
