@@ -21,7 +21,7 @@ class NotifAdminAtasTableSeeder extends Seeder
         \DB::table('notif_admin_atas')->insert(array (
             0 => 
             array (
-                'id' => 1,
+                'id' => '1',
                 'nama' => 'Pelatihan habis',
                 'deskripsi' => 'Mohon maaf. Semua pelatihan di tahun 2023 sudah selesai dan akan kembali dibuka pada dibulan Februari 2024',
                 'dari' => '2023-10-23',
