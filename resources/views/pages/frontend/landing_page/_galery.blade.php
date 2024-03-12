@@ -139,6 +139,5 @@
             autoplayHoverPause: true,
             lazyLoad: true,
         });
-        console.log(owl);
     });
 </script>

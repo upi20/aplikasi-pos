@@ -122,21 +122,21 @@
           <br>
           <br>
         </div>
-        <form action="">
+        <form id="contactForm">
           <div class="form-group mb-2">
             <label for="name" class="form-label fw-bold mb-0">NAME:</label>
-            <input type="text" class="form-control" id="name" id="name">
+            <input type="text" class="form-control" id="name" name="name" required>
           </div>
           <div class="form-group mb-2">
             <label for="email" class="form-label fw-bold mb-0">EMAIL:</label>
-            <input type="email" class="form-control" id="email" id="email">
+            <input type="email" class="form-control" id="email" name="email" required>
           </div>
           <div class="form-group mb-2">
             <label for="phone_number" class="form-label fw-bold mb-0">PHONE NUMBER:</label>
-            <input type="text" class="form-control" id="phone_number" id="phone_number">
+            <input type="text" class="form-control" id="phone_number" name="phone_number" inputmode="numeric" required>
           </div>
           <div class="text-end">
-            <button class="btn btn-submit fw-bold">SUBMIT</button>
+            <button class="btn btn-submit fw-bold" type="submit">SUBMIT</button>
           </div>
         </form>
       </div>

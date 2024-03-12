@@ -21,6 +21,7 @@ use Illuminate\Http\Request;
 Route::controller(HomeController::class)->group(function () {
     Route::get('/', 'index')->name("home");
     Route::get('/home/projects', 'projects')->name("home.projects");
+    Route::post('/home/contact', 'contact')->name("home.contact");
 });
 
 // auth ===============================================================================================================

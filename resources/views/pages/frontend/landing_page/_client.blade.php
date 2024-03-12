@@ -106,27 +106,5 @@
             autoplayHoverPause: true,
             lazyLoad: true,
         });
-
-        // const clients = JSON.parse(`@json($clients)`);
-        // $('.client-item').click(function(params) {
-        //     showClient(this.dataset.client_id);
-        // })
-        // function showClient(id) {
-        //     $('#modalClient').modal('show');
-        //     $('#modalClientLabel').html('');
-        //     $('#modalClientBody').html('');
-        //     const client = clients.find(e => e.id == id);
-        //     if (client) {
-        //         $('#modalClientLabel').html(client.title);
-        //         client.projects.forEach(project => {
-        //             $('#modalClientBody').append(`<h6 class="mb-1 text-white">${project.title}</h6>
-        //             <img src="${project.foto_url}" alt="${project.title}" class="w-100 mb-5">`);
-        //         });
-        //     }
-        // }
-
-        // owl.on('changed.owl.carousel', function(event) {
-        //     console.log(event);
-        // })
     });
 </script>

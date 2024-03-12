@@ -8,6 +8,7 @@ $contact->cta_visible = false;
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;700;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.6/sweetalert2.min.css" integrity="sha512-OWGg8FcHstyYFwtjfkiCoYHW2hG3PDWwdtczPAPUcETobBJOVCouKig8rqED0NMLcT9GtE4jw6IT1CSrwY87uw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 @endsection
 
 @section('content')
@@ -104,14 +105,26 @@ $contact->cta_visible = false;
 
 @section('javascript')
 <script src="https://cdnjs.cloudflare.com/ajax/libs/typeit/8.8.3/index.umd.min.js" integrity="sha512-ovtyZn8HiFLIvGRANKKGfWKCsmSQl5Powy3aIgKhUCUMi+5vJTxf64EPq1HfJCv6P8RY0KCItGoBs62BNNp2dA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.10.6/sweetalert2.all.min.js" integrity="sha512-wxqGjAncUDpYXzOA/WDPKAAbmSCJhJ0BqHJs/4h6L2y9xiXboIfNIelPtshy0IWjWott9TRy2pQfdPY+grMRWw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
+    function setBtnLoading(element, text, status = true) {
+        const el = $(element);
+        if (status) {
+            el.attr("disabled", "");
+            el.html(`<span class="spinner-border spinner-border-sm mr-1" role="status" aria-hidden="true"> </span> <span>${text}</span>`);
+        } else {
+            el.removeAttr("disabled");
+            el.html(text);
+        }
+    }
+
+
     $(document).ready(function(){
         (new TypeIt('#hero-title', {
             speed: 75,
             waitUntilVisible: true,
             // loop: true,
             afterComplete: () => {
-                console.log('tes');
                 $('.home-img-1').addClass('anim');
                 $('.home-img-2').addClass('anim');
                 $('.home-image-checklist-top img').addClass('anim');
@@ -133,6 +146,37 @@ $contact->cta_visible = false;
                 $(element).height(height);
             }
         }
+
+        $('#contactForm').submit(function (e) {
+            e.preventDefault();
+            var formData = new FormData(this);
+            setBtnLoading('button[type=submit]', 'SUBMIT');
+            $.ajax({
+            type: "POST",
+            url: "{{ route('home.contact') }}",
+            headers: { 'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content') },
+            data: formData,
+            cache: false,
+            contentType: false,
+            processData: false,
+            success: (data) => {
+                $('#contactForm').trigger("reset");
+                Swal.fire({ position: 'center', icon: 'success', title: 'Thank You', text: 'Data saved successfully.', showConfirmButton: false });
+            },
+            error: function (data) {
+                const res = data.responseJSON ?? {};
+                Swal.fire({
+                    position: 'center',
+                    icon: 'error',
+                    title: res.message ?? 'Something went wrong',
+                    showConfirmButton: false
+                })
+            },
+            complete: function () {
+                setBtnLoading('button[type=submit]', 'SUBMIT', false);
+            }
+            });
+        });
     });
 </script>
 @endsection

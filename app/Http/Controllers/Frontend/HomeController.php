@@ -16,6 +16,7 @@ use App\Models\LandingPage\Article;
 use App\Models\LandingPage\Client;
 use App\Models\LandingPage\ClientGalery;
 use App\Models\LandingPage\ClientProject;
+use App\Models\LandingPage\Form;
 use App\Models\LandingPage\Service;
 
 class HomeController extends Controller
@@ -85,5 +86,16 @@ class HomeController extends Controller
     public function projects()
     {
         return ClientProject::getFeViewData();
+    }
+
+    public function contact(Request $request)
+    {
+        $form = new Form();
+        $form->name = $request->name;
+        $form->email = $request->email;
+        $form->phone_number = $request->phone_number;
+        $form->save();
+
+        return response()->json();
     }
 }
