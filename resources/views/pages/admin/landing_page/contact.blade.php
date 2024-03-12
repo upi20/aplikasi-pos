@@ -130,40 +130,40 @@
                             </div>
 
                             <div class="col-12 mt-3">
-                                <label for="">Whatsapp 3</label>
+                                <label for="">No Telepon 1</label>
                             </div>
                             <div class="col-5">
                                 <div class="form-group mt-0">
-                                    <input type="text" id="footer_contact_whatsapp_3_name"
-                                        name="footer_contact_whatsapp_3_name" class="form-control" placeholder="Nama"
-                                        value="{{ $setting->footer_contact_whatsapp_3_name }}">
+                                    <input type="text" id="footer_contact_telp_1_name"
+                                        name="footer_contact_telp_1_name" class="form-control" placeholder="Nama"
+                                        value="{{ $setting->footer_contact_telp_1_name }}">
                                 </div>
                             </div>
                             <div class="col-7">
                                 <div class="input-group">
                                     <span class="input-group-text">62</span>
-                                    <input type="number" id="footer_contact_whatsapp_3_no"
-                                        name="footer_contact_whatsapp_3_no" class="form-control" placeholder="8579xxxxx"
-                                        value="{{ $setting->footer_contact_whatsapp_3_no }}">
+                                    <input type="number" id="footer_contact_telp_1_no"
+                                        name="footer_contact_telp_1_no" class="form-control" placeholder="8579xxxxx"
+                                        value="{{ $setting->footer_contact_telp_1_no }}">
                                 </div>
                             </div>
 
                             <div class="col-12 mt-3">
-                                <label for="">Whatsapp 4</label>
+                                <label for="">No Telepn 2</label>
                             </div>
                             <div class="col-5">
                                 <div class="form-group mt-0">
-                                    <input type="text" id="footer_contact_whatsapp_4_name"
-                                        name="footer_contact_whatsapp_4_name" class="form-control" placeholder="Nama"
-                                        value="{{ $setting->footer_contact_whatsapp_4_name }}">
+                                    <input type="text" id="footer_contact_telp_2_name"
+                                        name="footer_contact_telp_2_name" class="form-control" placeholder="Nama"
+                                        value="{{ $setting->footer_contact_telp_2_name }}">
                                 </div>
                             </div>
                             <div class="col-7">
                                 <div class="input-group">
                                     <span class="input-group-text">62</span>
-                                    <input type="number" id="footer_contact_whatsapp_4_no"
-                                        name="footer_contact_whatsapp_4_no" class="form-control" placeholder="8579xxxxx"
-                                        value="{{ $setting->footer_contact_whatsapp_4_no }}">
+                                    <input type="number" id="footer_contact_telp_2_no"
+                                        name="footer_contact_telp_2_no" class="form-control" placeholder="8579xxxxx"
+                                        value="{{ $setting->footer_contact_telp_2_no }}">
                                 </div>
                             </div>
 

@@ -108,12 +108,22 @@
                                         @endif
                                     @endfor
                                     
-                                    @for ($i = 1; $i <= 4; $i++)
+                                    @for ($i = 1; $i <= 2; $i++)
                                         @if ($setting->{"footer_contact_whatsapp_".$i."_no"})
                                             <li>
                                                 <a href="https://wa.me/+62{{ $setting->{"footer_contact_whatsapp_".$i."_no"} }}">
                                                     {{ $setting->{"footer_contact_whatsapp_".$i."_name"} }}
                                                     +62{{ $setting->{"footer_contact_whatsapp_".$i."_no"} }}
+                                                </a>
+                                            </li>
+                                        @endif
+                                    @endfor
+                                    @for ($i = 1; $i <= 2; $i++)
+                                        @if ($setting->{"footer_contact_telp_".$i."_no"})
+                                            <li>
+                                                <a href="tel:+62{{ $setting->{"footer_contact_telp_".$i."_no"} }}">
+                                                    {{ $setting->{"footer_contact_telp_".$i."_name"} }}
+                                                    +62{{ $setting->{"footer_contact_telp_".$i."_no"} }}
                                                 </a>
                                             </li>
                                         @endif

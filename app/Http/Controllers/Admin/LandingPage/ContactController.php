@@ -75,10 +75,12 @@ class ContactController extends Controller
         setting_set("$this->key.footer_contact_whatsapp_1_no", $request->footer_contact_whatsapp_1_no);
         setting_set("$this->key.footer_contact_whatsapp_2_name", $request->footer_contact_whatsapp_2_name);
         setting_set("$this->key.footer_contact_whatsapp_2_no", $request->footer_contact_whatsapp_2_no);
-        setting_set("$this->key.footer_contact_whatsapp_3_name", $request->footer_contact_whatsapp_3_name);
-        setting_set("$this->key.footer_contact_whatsapp_3_no", $request->footer_contact_whatsapp_3_no);
-        setting_set("$this->key.footer_contact_whatsapp_4_name", $request->footer_contact_whatsapp_4_name);
-        setting_set("$this->key.footer_contact_whatsapp_4_no", $request->footer_contact_whatsapp_4_no);
+
+        // footer no telp
+        setting_set("$this->key.footer_contact_telp_1_name", $request->footer_contact_telp_1_name);
+        setting_set("$this->key.footer_contact_telp_1_no", $request->footer_contact_telp_1_no);
+        setting_set("$this->key.footer_contact_telp_2_name", $request->footer_contact_telp_2_name);
+        setting_set("$this->key.footer_contact_telp_2_no", $request->footer_contact_telp_2_no);
         return response()->json();
     }
 
@@ -121,10 +123,10 @@ class ContactController extends Controller
             'footer_contact_whatsapp_1_no' => setting_get("$this->key.footer_contact_whatsapp_1_no"),
             'footer_contact_whatsapp_2_name' => setting_get("$this->key.footer_contact_whatsapp_2_name"),
             'footer_contact_whatsapp_2_no' => setting_get("$this->key.footer_contact_whatsapp_2_no"),
-            'footer_contact_whatsapp_3_name' => setting_get("$this->key.footer_contact_whatsapp_3_name"),
-            'footer_contact_whatsapp_3_no' => setting_get("$this->key.footer_contact_whatsapp_3_no"),
-            'footer_contact_whatsapp_4_name' => setting_get("$this->key.footer_contact_whatsapp_4_name"),
-            'footer_contact_whatsapp_4_no' => setting_get("$this->key.footer_contact_whatsapp_4_no"),
+            'footer_contact_telp_1_name' => setting_get("$this->key.footer_contact_telp_1_name"),
+            'footer_contact_telp_1_no' => setting_get("$this->key.footer_contact_telp_1_no"),
+            'footer_contact_telp_2_name' => setting_get("$this->key.footer_contact_telp_2_name"),
+            'footer_contact_telp_2_no' => setting_get("$this->key.footer_contact_telp_2_no"),
         ];
 
         return (object) $setting;

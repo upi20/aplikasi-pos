@@ -68,7 +68,6 @@ class ClientProject extends Model
 
     public static function feClearCache()
     {
-        Client::feClearCache();
         return Cache::pull(static::feCacheKey);
     }
 

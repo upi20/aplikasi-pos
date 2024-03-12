@@ -86,11 +86,19 @@
                     <div class="contact-info-box">
                         <i class="icon fa-solid fa-phone"></i>
                         <span class="title">{{ $contact->footer_contact_title }}</span>
-                        @for ($i = 1; $i <= 4; $i++)
+                        @for ($i = 1; $i <= 2; $i++)
                             @if ($contact->{"footer_contact_whatsapp_".$i."_no"})
                                 <a href="https://wa.me/+62{{ $contact->{"footer_contact_whatsapp_".$i."_no"} }}" target="_blank">
                                     {{ $contact->{"footer_contact_whatsapp_".$i."_name"} }}
                                     +62{{ $contact->{"footer_contact_whatsapp_".$i."_no"} }}
+                                </a><br>
+                            @endif
+                        @endfor
+                        @for ($i = 1; $i <= 2; $i++)
+                            @if ($contact->{"footer_contact_telp_".$i."_no"})
+                                <a href="tel:+62{{ $contact->{"footer_contact_telp_".$i."_no"} }}" target="_blank">
+                                    {{ $contact->{"footer_contact_telp_".$i."_name"} }}
+                                    +62{{ $contact->{"footer_contact_telp_".$i."_no"} }}
                                 </a><br>
                             @endif
                         @endfor

@@ -81,18 +81,6 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             5 => 
             array (
-                'id' => 7,
-                'client_id' => 1,
-                'urutan' => 1,
-                'title' => 'WKG SPECTA - Dibalik Cahaya',
-                'slug' => 'djarum-wkg-specta-dibalik-cahaya',
-                'foto' => 'djarum-wkg-specta-dibalik-cahaya20240309225325.webp',
-                'date' => '2024-03-11',
-                'created_at' => '2024-03-09 22:53:25',
-                'updated_at' => '2024-03-09 22:57:30',
-            ),
-            6 => 
-            array (
                 'id' => 8,
                 'client_id' => 1,
                 'urutan' => 2,
@@ -103,7 +91,7 @@ class LandingPageClientGaleryTableSeeder extends Seeder
                 'created_at' => '2024-03-09 22:54:28',
                 'updated_at' => '2024-03-09 22:57:23',
             ),
-            7 => 
+            6 => 
             array (
                 'id' => 9,
                 'client_id' => 1,
@@ -115,7 +103,7 @@ class LandingPageClientGaleryTableSeeder extends Seeder
                 'created_at' => '2024-03-09 22:55:14',
                 'updated_at' => '2024-03-09 22:57:17',
             ),
-            8 => 
+            7 => 
             array (
                 'id' => 10,
                 'client_id' => 1,
@@ -126,6 +114,18 @@ class LandingPageClientGaleryTableSeeder extends Seeder
                 'date' => '2024-03-11',
                 'created_at' => '2024-03-09 22:56:17',
                 'updated_at' => '2024-03-09 22:57:12',
+            ),
+            8 => 
+            array (
+                'id' => 11,
+                'client_id' => 22,
+                'urutan' => 1,
+                'title' => 'WKG SPECTA - dibalik cahaya',
+                'slug' => 'warung-kopi-gunung-wkg-specta-dibalik-cahaya',
+                'foto' => 'warung-kopi-gunung-wkg-specta-dibalik-cahaya20240312224121.webp',
+                'date' => '2024-03-13',
+                'created_at' => '2024-03-12 22:41:21',
+                'updated_at' => '2024-03-12 22:41:21',
             ),
         ));
         
