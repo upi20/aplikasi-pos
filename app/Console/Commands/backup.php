@@ -18,6 +18,7 @@ use App\Models\LandingPage\Article;
 use App\Models\LandingPage\Client;
 use App\Models\LandingPage\ClientGalery;
 use App\Models\LandingPage\ClientProject;
+use App\Models\LandingPage\Form;
 
 class backup extends Command
 {
@@ -89,6 +90,7 @@ class backup extends Command
                 Client::tableName,
                 ClientProject::tableName,
                 ClientGalery::tableName,
+                Form::tableName,
             ],
         ];
         if ($opt_users == 1 || $arg_type == 'users') echo shell_exec('php artisan iseed users --force --chunksize=100');
