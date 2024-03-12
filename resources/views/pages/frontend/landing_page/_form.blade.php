@@ -109,7 +109,7 @@
           <img class="lazy" data-src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
         </div>
         <h1 class="form-title fw-bold" id="form-title">
-          LETS'S MAKE<br>SOMETHING GREAT<br>TOGETHER!
+          {!!$setting->title!!}
         </h1>
         <div class="form-img-2  d-flex justify-content-center">
           <img class="lazy" data-src="{{ asset('upload/landing_page/kurung-bawah.png') }}" alt="Kurung Bawah">
@@ -124,23 +124,22 @@
         </div>
         <form id="contactForm">
           <div class="form-group mb-2">
-            <label for="name" class="form-label fw-bold mb-0">NAME:</label>
+            <label for="name" class="form-label fw-bold mb-0">{!!$setting->name_label!!}</label>
             <input type="text" class="form-control" id="name" name="name" required>
           </div>
           <div class="form-group mb-2">
-            <label for="email" class="form-label fw-bold mb-0">EMAIL:</label>
+            <label for="email" class="form-label fw-bold mb-0">{!!$setting->email_label!!}</label>
             <input type="email" class="form-control" id="email" name="email" required>
           </div>
           <div class="form-group mb-2">
-            <label for="phone_number" class="form-label fw-bold mb-0">PHONE NUMBER:</label>
+            <label for="phone_number" class="form-label fw-bold mb-0">{!!$setting->phone_label!!}</label>
             <input type="text" class="form-control" id="phone_number" name="phone_number" inputmode="numeric" required>
           </div>
           <div class="text-end">
-            <button class="btn btn-submit fw-bold" type="submit">SUBMIT</button>
+            <button class="btn btn-submit fw-bold" type="submit">{!!$setting->submit_label!!}</button>
           </div>
         </form>
       </div>
     </div>
-
   </div>
 </section>

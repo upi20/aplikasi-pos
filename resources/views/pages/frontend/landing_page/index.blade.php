@@ -24,28 +24,28 @@ $contact->cta_visible = false;
 
     {{-- Home Section --}}
     @if ($home->setting->visible)
-    @include('pages.frontend.landing_page._home', ['setting' => $home->setting])
+        @include('pages.frontend.landing_page._home', ['setting' => $home->setting])
     @endif
 
     {{-- About Section --}}
     @if ($about->setting->visible)
-    @include('pages.frontend.landing_page._aobut-us', ['setting' => $about->setting])
+        @include('pages.frontend.landing_page._aobut-us', ['setting' => $about->setting])
     @endif
 
     {{-- Services Section --}}
     @if ($service->setting->visible)
-    @include('pages.frontend.landing_page._services', [
-    'setting' => $service->setting,
-    'services' => $service->datas,
-    ])
+        @include('pages.frontend.landing_page._services', [
+            'setting' => $service->setting,
+            'services' => $service->datas,
+        ])
     @endif
 
     {{-- Client Section --}}
     @if ($client->setting->visible)
-    @include('pages.frontend.landing_page._client', [
-    'setting' => $client->setting,
-    'clients' => $client->datas,
-    ])
+        @include('pages.frontend.landing_page._client', [
+            'setting' => $client->setting,
+            'clients' => $client->datas,
+        ])
     @endif
 
     {{-- Galery/Project --}}
@@ -61,19 +61,21 @@ $contact->cta_visible = false;
     ])
 
     {{-- form --}}
-    @include('pages.frontend.landing_page._form')
+    @if ($form->setting->visible)
+        @include('pages.frontend.landing_page._form', [ 'setting' => $form->setting, ])
+    @endif
 
     {{-- Article Section --}}
     @if ($article->setting->visible)
-    @include('pages.frontend.landing_page._article', [
-    'setting' => $article->setting,
-    'articles' => $article->datas,
-    ])
+        @include('pages.frontend.landing_page._article', [
+            'setting' => $article->setting,
+            'articles' => $article->datas,
+        ])
     @endif
 
     {{-- Call To Action Section --}}
     @if ($contact->cta_visible)
-    @include('pages.frontend.landing_page._cta', ['setting' => $contact])
+        @include('pages.frontend.landing_page._cta', ['setting' => $contact])
     @endif
 
     {{-- Main Footer --}}

@@ -35,6 +35,7 @@ use App\Http\Controllers\Admin\LandingPage\HeroController;
 use App\Http\Controllers\Admin\LandingPage\AboutController;
 use App\Http\Controllers\Admin\LandingPage\ClientGaleryController;
 use App\Http\Controllers\Admin\LandingPage\ContactController;
+use App\Http\Controllers\Admin\LandingPage\FormController;
 
 // ====================================================================================================================
 // ====================================================================================================================
@@ -170,6 +171,15 @@ Route::prefix($prefix)->group(function () use ($name, $prefix) {
         Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
         Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
         Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'form';
+    Route::prefix($prefix)->controller(FormController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.landing_page.form
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
         Route::post('/setting', 'setting')->name("$name.setting")->middleware("permission:$name.setting");
         Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
         Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");

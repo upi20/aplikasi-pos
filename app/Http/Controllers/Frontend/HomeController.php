@@ -10,6 +10,7 @@ use App\Http\Controllers\Admin\LandingPage\AboutController;
 use App\Http\Controllers\Admin\LandingPage\ArticleController;
 use App\Http\Controllers\Admin\LandingPage\ClientController;
 use App\Http\Controllers\Admin\LandingPage\ContactController;
+use App\Http\Controllers\Admin\LandingPage\FormController;
 use App\Http\Controllers\Admin\LandingPage\HeroController;
 use App\Http\Controllers\Admin\LandingPage\ServiceController;
 use App\Models\LandingPage\Article;
@@ -68,6 +69,11 @@ class HomeController extends Controller
         $galerys = (object)[
             'datas' => ClientGalery::getFeViewData(),
         ];
+        
+        // Form
+        $form = (object)[
+            'setting' => (new FormController())->getSetting(),
+        ];
 
         $data = compact(
             'home',
@@ -78,6 +84,7 @@ class HomeController extends Controller
             'contact',
             'projects',
             'galerys',
+            'form',
         );
         $data['compact'] = $data;
         return view('pages.frontend.landing_page.index', $data);
