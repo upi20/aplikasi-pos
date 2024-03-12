@@ -154,7 +154,7 @@
         <div class="column column1 text-center wow fadeInLeft" data-wow-delay="0.1s">
             <div class="head"></div>
             <div class="body">
-                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/live concert-03.webp')}}" alt="Background">
+                <img class="bgbody lazy" data-src="{{asset('upload/frontend/services/live concert.webp')}}" alt="Background">
                 <h3>LIVE CONCERT</h3>
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/1.png')}}" alt="Icon Body" >
             </div>
