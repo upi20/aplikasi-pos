@@ -7,6 +7,7 @@ use Haruncpi\LaravelUserActivity\Traits\Loggable;
 use Cviebrock\EloquentSluggable\Sluggable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Cache;
 
 class ClientProject extends Model
 {
@@ -33,6 +34,8 @@ class ClientProject extends Model
     protected $table = 'landing_page_client_project';
     const tableName = 'landing_page_client_project';
     const image_folder = '/upload/landing_page/client/project';
+    const feCacheKey = 'landingPageClientProject';
+    const settingKey = 'setting.landing_page.client.project';
 
     public function sluggable(): array
     {
@@ -56,6 +59,19 @@ class ClientProject extends Model
         return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
     }
 
+    public static function getFeViewData()
+    {
+        return Cache::rememberForever(static::feCacheKey, function () {
+            return static::with('client')->orderBy('date', 'desc')->get();
+        });
+    }
+
+    public static function feClearCache()
+    {
+        Client::feClearCache();
+        return Cache::pull(static::feCacheKey);
+    }
+
     public static function perbaiki_urutan($client_id)
     {
         DB::beginTransaction();
@@ -68,7 +84,7 @@ class ClientProject extends Model
         DB::commit();
 
         // reset cache
-        Client::feClearCache();
+        static::feClearCache();
 
         return $details;
     }

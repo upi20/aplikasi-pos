@@ -56,7 +56,7 @@ class ClientGaleryController extends Controller
             $model->foto = $foto;
             $model->save();
 
-            Client::feClearCache();
+            ClientGalery::feClearCache();
             return response()->json();
         } catch (ValidationException $error) {
             return response()->json([
@@ -98,7 +98,7 @@ class ClientGaleryController extends Controller
                 $model->save();
             }
 
-            Client::feClearCache();
+            ClientGalery::feClearCache();
 
             return response()->json();
         } catch (ValidationException $error) {
@@ -120,7 +120,7 @@ class ClientGaleryController extends Controller
                 delete_file($path);
             }
 
-            Client::feClearCache();
+            ClientGalery::feClearCache();
 
             return response()->json();
         } catch (ValidationException $error) {

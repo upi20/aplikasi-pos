@@ -60,12 +60,12 @@ class HomeController extends Controller
 
         // Projects ======================================================================
         $projects = (object)[
-            'datas' => ClientProject::with('client')->orderBy('date', 'desc')->get(),
+            'datas' => ClientProject::getFeViewData(),
         ];
 
         // Galery ======================================================================
         $galerys = (object)[
-            'datas' => ClientGalery::with('client')->orderBy('date', 'desc')->get(),
+            'datas' => ClientGalery::getFeViewData(),
         ];
 
         $data = compact(
@@ -84,6 +84,6 @@ class HomeController extends Controller
 
     public function projects()
     {
-        return ClientProject::with('client')->orderBy('date', 'desc')->get();
+        return ClientProject::getFeViewData();
     }
 }

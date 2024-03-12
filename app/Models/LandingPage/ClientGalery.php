@@ -7,6 +7,7 @@ use Haruncpi\LaravelUserActivity\Traits\Loggable;
 use Cviebrock\EloquentSluggable\Sluggable;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Cache;
 
 class ClientGalery extends Model
 {
@@ -29,6 +30,8 @@ class ClientGalery extends Model
     protected $table = 'landing_page_client_galery';
     const tableName = 'landing_page_client_galery';
     const image_folder = '/upload/landing_page/client/galery';
+    const feCacheKey = 'landingPageClientGalery';
+    const settingKey = 'setting.landing_page.client.galery';
 
     public function sluggable(): array
     {
@@ -52,6 +55,19 @@ class ClientGalery extends Model
         return $foto ? url(static::image_folder . '/' . $foto) : asset('default.png');
     }
 
+    public static function getFeViewData()
+    {
+        return Cache::rememberForever(static::feCacheKey, function () {
+            return static::with('client')->orderBy('date', 'desc')->get();
+        });
+    }
+
+    public static function feClearCache()
+    {
+        Client::feClearCache();
+        return Cache::pull(static::feCacheKey);
+    }
+
     public static function perbaiki_urutan($client_id)
     {
         DB::beginTransaction();
@@ -64,7 +80,7 @@ class ClientGalery extends Model
         DB::commit();
 
         // reset cache
-        Client::feClearCache();
+        static::feClearCache();
 
         return $details;
     }

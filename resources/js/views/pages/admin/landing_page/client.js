@@ -72,7 +72,7 @@ $(document).ready(function () {
             data: 'id',
             name: 'id',
             render(data, type, full, meta) {
-                const btn_galery = can_galery ? `<a href="{{url(l_prefix_uri($hpu,'galery'))}}/${full.slug}" class="btn btn-rounded btn-secondary btn-sm me-1 mt-1" data-toggle="tooltip" title="Client Galery"> <i class="fas fa-images"></i></a>` : '';
+                const btn_galery = can_galery ? `<a href="{{url(l_prefix_uri($hpu,'galery'))}}/${full.slug}" class="btn btn-rounded btn-warning btn-sm me-1 mt-1" data-toggle="tooltip" title="Client Galery"> <i class="fas fa-images"></i></a>` : '';
                 const btn_project = can_project ? `<a href="{{url(l_prefix_uri($hpu,'project'))}}/${full.slug}" class="btn btn-rounded btn-secondary btn-sm me-1 mt-1" data-toggle="tooltip" title="Client Project"> <i class="fas fa-list"></i></a>` : '';
                 const btn_update = can_update ? `<button type="button" class="btn btn-rounded btn-primary btn-sm me-1 mt-1" data-toggle="tooltip" title="Ubah Data" onClick="editFunc('${data}')"> <i class="fas fa-edit"></i></button>` : '';
                 const btn_delete = can_delete ? `<button type="button" class="btn btn-rounded btn-danger btn-sm me-1 mt-1" data-toggle="tooltip" title="Hapus Data" onClick="deleteFunc('${data}')"> <i class="fas fa-trash"></i></button>` : '';
