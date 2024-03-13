@@ -21,7 +21,7 @@ class LandingPageFormTableSeeder extends Seeder
         \DB::table('landing_page_form')->insert(array (
             0 => 
             array (
-                'id' => '1',
+                'id' => 1,
                 'name' => 'Dinas Pendidikan',
                 'email' => 'iseplutpinur7@gmail.com',
                 'phone_number' => '46546',
@@ -30,7 +30,7 @@ class LandingPageFormTableSeeder extends Seeder
             ),
             1 => 
             array (
-                'id' => '2',
+                'id' => 2,
                 'name' => 'Test',
                 'email' => 'test@mail.com',
                 'phone_number' => '085798132505',

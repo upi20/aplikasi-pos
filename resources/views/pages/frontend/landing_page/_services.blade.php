@@ -159,7 +159,7 @@
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/1.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
-                We bringing yout the live concert createive concept and execution that also can bringin new exprerience for you target audience.
+                We bringing your the live concert createive concept and execution that also can bringin new exprerience for you target audience.
             </div>
         </div>
         <div class="column column2 text-center wow fadeInLeft" data-wow-delay="0.2s">
@@ -203,7 +203,7 @@
                 <img class="iconbody lazy" data-src="{{asset('upload/frontend/services/5.png')}}" alt="Icon Body" >
             </div>
             <div class="foot">
-                We bring the campaign's objectives include increasing brand awerness generating leads, promoting a particular product and new store involes social media platform instagram and TikTok.
+                We bring the campaign's objectives include increasing brand awareness generating leads, promoting a particular product and new store involes social media platform instagram and TikTok.
             </div>
         </div>
         <div class="clear"></div>

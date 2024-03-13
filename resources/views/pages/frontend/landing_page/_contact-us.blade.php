@@ -81,10 +81,10 @@
                 <div class="footer-column col-xl-8 col-lg-7 col-md-12">
                     <div class="row">
                         <div class="col-12">
-                            <p class="text-white"> Thank you for visting oru website. Let's explore the event perfection with us.
+                            <p class="text-white"> Thank you for visting our website. Let's explore the event perfection with us.
                                 From concept planing to implementation, we are passionate about creating memorable events which lead to a lasting impression. 
                                 With our dedication, creativity and attention to every detail, we present your vision into reality. 
-                                Let us be your patner to create remarkable events. Feel free to contact us now!.
+                                Let us be your partner to create remarkable events. Feel free to contact us now!.
                             </p>
                         </div>
                         <div class="col-lg-6 col-md-6">

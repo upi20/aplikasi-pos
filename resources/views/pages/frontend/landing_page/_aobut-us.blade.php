@@ -142,8 +142,8 @@
                         </div>
                         <div class="col-lg-4 col-6 wow fadeInRight" data-wow-delay="400ms">
                             <img class="about-icon lazy" data-src="{{asset('upload/landing_page/about/5.png')}}"
-                                alt="DIGITAL CAPIGN">
-                            <h6>DIGITAL CAPIGN</h6>
+                                alt="DIGITAL CAMPAIGN">
+                            <h6>DIGITAL CAMPAIGN</h6>
                         </div>
                     </div>
                 </div>
