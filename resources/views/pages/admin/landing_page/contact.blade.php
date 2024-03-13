@@ -204,7 +204,7 @@
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
-                                    <label class="form-label mb-1" for="footer_sosmed_wa">Instagram</label>
+                                    <label class="form-label mb-1" for="footer_sosmed_wa">Whatsapp</label>
                                     <input type="url" id="footer_sosmed_wa" name="footer_sosmed_wa"
                                         class="form-control" placeholder="https://wa.com/xxx"
                                         value="{{ $setting->footer_sosmed_wa }}">
