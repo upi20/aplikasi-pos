@@ -68,6 +68,12 @@
                                         <i class="fab fa-instagram"></i></a>
                                 </li>
                             @endif
+                            @if ($setting->footer_sosmed_wa)
+                                <li>
+                                    <a href="{{ $setting->footer_sosmed_wa }}">
+                                        <i class="fa-brands fa-whatsapp"></i></a>
+                                </li>
+                            @endif
                         </ul>
                     </div>
                 </div>

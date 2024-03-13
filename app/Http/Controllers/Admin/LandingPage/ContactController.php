@@ -56,6 +56,7 @@ class ContactController extends Controller
         setting_set("$this->key.footer_sosmed_facebook", $request->footer_sosmed_facebook);
         setting_set("$this->key.footer_sosmed_tiktok", $request->footer_sosmed_tiktok);
         setting_set("$this->key.footer_sosmed_instagram", $request->footer_sosmed_instagram);
+        setting_set("$this->key.footer_sosmed_wa", $request->footer_sosmed_wa);
 
         // footer address
         setting_set("$this->key.footer_address", $request->footer_address);
@@ -104,6 +105,7 @@ class ContactController extends Controller
             'footer_sosmed_facebook' => setting_get("$this->key.footer_sosmed_facebook"),
             'footer_sosmed_tiktok' => setting_get("$this->key.footer_sosmed_tiktok"),
             'footer_sosmed_instagram' => setting_get("$this->key.footer_sosmed_instagram"),
+            'footer_sosmed_wa' => setting_get("$this->key.footer_sosmed_wa"),
 
             // footer address
             'footer_address' => setting_get("$this->key.footer_address"),

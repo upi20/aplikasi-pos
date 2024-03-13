@@ -188,7 +188,7 @@
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
-                                    <label class="form-label mb-1" for="footer_contact_email_3">Tiktok</label>
+                                    <label class="form-label mb-1" for="footer_sosmed_tiktok">Tiktok</label>
                                     <input type="url" id="footer_sosmed_tiktok" name="footer_sosmed_tiktok"
                                         class="form-control" placeholder="https://www.tiktok.com/@xxx"
                                         value="{{ $setting->footer_sosmed_tiktok }}">
@@ -196,10 +196,18 @@
                             </div>
                             <div class="col-md-6">
                                 <div class="form-group">
-                                    <label class="form-label mb-1" for="footer_contact_email_3">Instagram</label>
+                                    <label class="form-label mb-1" for="footer_sosmed_instagram">Instagram</label>
                                     <input type="url" id="footer_sosmed_instagram" name="footer_sosmed_instagram"
                                         class="form-control" placeholder="https://instagram.com/xxx"
                                         value="{{ $setting->footer_sosmed_instagram }}">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label mb-1" for="footer_sosmed_wa">Instagram</label>
+                                    <input type="url" id="footer_sosmed_wa" name="footer_sosmed_wa"
+                                        class="form-control" placeholder="https://wa.com/xxx"
+                                        value="{{ $setting->footer_sosmed_wa }}">
                                 </div>
                             </div>
                         </div>
