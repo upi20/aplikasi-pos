@@ -21,9 +21,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
         \DB::table('landing_page_client_galery')->insert(array (
             0 => 
             array (
-                'id' => 2,
-                'client_id' => 2,
-                'urutan' => 1,
+                'id' => '2',
+                'client_id' => '2',
+                'urutan' => '1',
                 'title' => 'Amazing Run',
                 'slug' => 'trans-7-amazing-run',
                 'foto' => 'trans-7-amazing-run20240309210713.webp',
@@ -33,9 +33,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             1 => 
             array (
-                'id' => 3,
-                'client_id' => 9,
-                'urutan' => 1,
+                'id' => '3',
+                'client_id' => '9',
+                'urutan' => '1',
                 'title' => 'Pouyen 1',
                 'slug' => 'pouyen-pouyen-1',
                 'foto' => 'pouyen-pouyen-120240309210823.webp',
@@ -45,9 +45,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             2 => 
             array (
-                'id' => 4,
-                'client_id' => 3,
-                'urutan' => 1,
+                'id' => '4',
+                'client_id' => '3',
+                'urutan' => '1',
                 'title' => 'NET. Goes To You',
                 'slug' => 'net-net-goes-to-you',
                 'foto' => 'net-net-goes-to-you20240309210906.webp',
@@ -57,9 +57,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             3 => 
             array (
-                'id' => 5,
-                'client_id' => 5,
-                'urutan' => 1,
+                'id' => '5',
+                'client_id' => '5',
+                'urutan' => '1',
                 'title' => 'Winers',
                 'slug' => 'tri-winers',
                 'foto' => 'tri-winers20240309210951.webp',
@@ -69,9 +69,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             4 => 
             array (
-                'id' => 6,
-                'client_id' => 5,
-                'urutan' => 2,
+                'id' => '6',
+                'client_id' => '5',
+                'urutan' => '2',
                 'title' => 'SOUND OF TRI',
                 'slug' => 'tri-sound-of-tri',
                 'foto' => 'tri-sound-of-tri20240309211010.webp',
@@ -81,9 +81,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             5 => 
             array (
-                'id' => 8,
-                'client_id' => 1,
-                'urutan' => 2,
+                'id' => '8',
+                'client_id' => '1',
+                'urutan' => '2',
                 'title' => 'ONDULINE GREEN ROFTOP AWARD',
                 'slug' => 'djarum-onduline-green-roftop-award',
                 'foto' => 'djarum-onduline-green-roftop-award20240309225428.webp',
@@ -93,9 +93,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             6 => 
             array (
-                'id' => 9,
-                'client_id' => 1,
-                'urutan' => 3,
+                'id' => '9',
+                'client_id' => '1',
+                'urutan' => '3',
                 'title' => 'OUDLINE KICK OFF MEETING 2024',
                 'slug' => 'djarum-oudline-kick-off-meeting-2024',
                 'foto' => 'djarum-oudline-kick-off-meeting-202420240309225514.webp',
@@ -105,9 +105,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             7 => 
             array (
-                'id' => 10,
-                'client_id' => 1,
-                'urutan' => 4,
+                'id' => '10',
+                'client_id' => '1',
+                'urutan' => '4',
                 'title' => 'PRESS CONFERENCE RECHEESE FACTORY CHICKN NUGET',
                 'slug' => 'djarum-press-conference-recheese-factory-chickn-nuget',
                 'foto' => 'djarum-press-conference-recheese-factory-chickn-nuget20240309225617.webp',
@@ -117,9 +117,9 @@ class LandingPageClientGaleryTableSeeder extends Seeder
             ),
             8 => 
             array (
-                'id' => 11,
-                'client_id' => 22,
-                'urutan' => 1,
+                'id' => '11',
+                'client_id' => '22',
+                'urutan' => '1',
                 'title' => 'WKG SPECTA - dibalik cahaya',
                 'slug' => 'warung-kopi-gunung-wkg-specta-dibalik-cahaya',
                 'foto' => 'warung-kopi-gunung-wkg-specta-dibalik-cahaya20240312224121.webp',
