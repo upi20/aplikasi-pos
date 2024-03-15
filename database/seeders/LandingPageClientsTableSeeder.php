@@ -21,8 +21,8 @@ class LandingPageClientsTableSeeder extends Seeder
         \DB::table('landing_page_clients')->insert(array (
             0 => 
             array (
-                'id' => 1,
-                'urutan' => 1,
+                'id' => '1',
+                'urutan' => '1',
                 'title' => 'Djarum',
                 'slug' => 'djarum',
                 'foto' => 'djarum20240121150255.png',
@@ -31,8 +31,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             1 => 
             array (
-                'id' => 2,
-                'urutan' => 2,
+                'id' => '2',
+                'urutan' => '2',
                 'title' => 'Trans 7',
                 'slug' => 'trans-7',
                 'foto' => 'trans-720240124001204.png',
@@ -41,8 +41,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             2 => 
             array (
-                'id' => 3,
-                'urutan' => 3,
+                'id' => '3',
+                'urutan' => '3',
                 'title' => 'Net.',
                 'slug' => 'net',
                 'foto' => 'net20240124003616.png',
@@ -51,8 +51,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             3 => 
             array (
-                'id' => 4,
-                'urutan' => 4,
+                'id' => '4',
+                'urutan' => '4',
                 'title' => 'Kawasaki',
                 'slug' => 'kawasaki',
                 'foto' => 'kawasaki20240124002230.png',
@@ -61,8 +61,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             4 => 
             array (
-                'id' => 5,
-                'urutan' => 5,
+                'id' => '5',
+                'urutan' => '5',
                 'title' => 'Tri',
                 'slug' => 'tri',
                 'foto' => 'tri20240124002249.png',
@@ -71,8 +71,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             5 => 
             array (
-                'id' => 6,
-                'urutan' => 6,
+                'id' => '6',
+                'urutan' => '6',
                 'title' => 'Galenium',
                 'slug' => 'galenium',
                 'foto' => 'galenium20240124002300.png',
@@ -81,8 +81,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             6 => 
             array (
-                'id' => 7,
-                'urutan' => 7,
+                'id' => '7',
+                'urutan' => '7',
                 'title' => 'Kimia Farma',
                 'slug' => 'kimia-farma',
                 'foto' => 'kimia-farma20240124002322.png',
@@ -91,8 +91,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             7 => 
             array (
-                'id' => 8,
-                'urutan' => 8,
+                'id' => '8',
+                'urutan' => '8',
                 'title' => 'Bayer',
                 'slug' => 'bayer',
                 'foto' => 'bayer20240124002351.png',
@@ -101,8 +101,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             8 => 
             array (
-                'id' => 9,
-                'urutan' => 9,
+                'id' => '9',
+                'urutan' => '9',
                 'title' => 'Pouyen',
                 'slug' => 'pouyen',
                 'foto' => 'pouyen20240124002408.png',
@@ -111,8 +111,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             9 => 
             array (
-                'id' => 10,
-                'urutan' => 10,
+                'id' => '10',
+                'urutan' => '10',
                 'title' => 'Showa',
                 'slug' => 'showa',
                 'foto' => 'showa20240124002426.png',
@@ -121,8 +121,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             10 => 
             array (
-                'id' => 11,
-                'urutan' => 11,
+                'id' => '11',
+                'urutan' => '11',
                 'title' => 'Sequis',
                 'slug' => 'sequis',
                 'foto' => 'sequis20240124002434.png',
@@ -131,8 +131,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             11 => 
             array (
-                'id' => 12,
-                'urutan' => 12,
+                'id' => '12',
+                'urutan' => '12',
                 'title' => 'Harris Hotel',
                 'slug' => 'harris-hotel',
                 'foto' => 'harris-hotel20240124002448.png',
@@ -141,8 +141,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             12 => 
             array (
-                'id' => 13,
-                'urutan' => 13,
+                'id' => '13',
+                'urutan' => '13',
                 'title' => 'Kemenkop UKM',
                 'slug' => 'kemenkop-ukm',
                 'foto' => 'kemenkop-ukm20240124003117.png',
@@ -151,8 +151,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             13 => 
             array (
-                'id' => 18,
-                'urutan' => 1,
+                'id' => '18',
+                'urutan' => '1',
                 'title' => 'Richeesee Factory',
                 'slug' => 'richeesee-factory',
                 'foto' => 'richeesee-factory20240309185059.png',
@@ -161,8 +161,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             14 => 
             array (
-                'id' => 21,
-                'urutan' => 1,
+                'id' => '21',
+                'urutan' => '1',
                 'title' => 'Onduline',
                 'slug' => 'onduline',
                 'foto' => 'onduline20240309225813.jpg',
@@ -171,8 +171,8 @@ class LandingPageClientsTableSeeder extends Seeder
             ),
             15 => 
             array (
-                'id' => 22,
-                'urutan' => 14,
+                'id' => '22',
+                'urutan' => '14',
                 'title' => 'Warung Kopi Gunung',
                 'slug' => 'warung-kopi-gunung',
                 'foto' => 'warung-kopi-gunung20240309225950.jpg',
