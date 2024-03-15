@@ -20,16 +20,25 @@
                             <textarea id="title" name="title" class="form-control" placeholder="Judul" rows="1">{!! $setting->title !!}</textarea>
                         </div>
                         <div class="form-group">
-                            <label class="form-label mb-1" for="sub_title">Sub Judul
+                            <label class="form-label mb-1" for="sub_title_vertical">Sub Judul Vertikal
                                 <span class="text-danger">*</span></label>
-                            <textarea id="sub_title" name="sub_title" class="form-control" placeholder="Sub Judul" rows="1">{!! $setting->sub_title !!}</textarea>
+                            <textarea id="sub_title_vertical" name="sub_title_vertical" class="form-control" placeholder="Sub Judul Vertikal" rows="1">{!! $setting->sub_title_vertical !!}</textarea>
                         </div>
                         <div class="form-group">
-                            <label class="form-label mb-1" for="description">Deskripsi
+                            <label class="form-label mb-1" for="sub_title_horizontal">Sub Judul Horizontal
                                 <span class="text-danger">*</span></label>
-                            <textarea id="description" name="description" class="form-control" placeholder="Deskripsi" rows="3">{!! $setting->description !!}</textarea>
+                            <textarea id="sub_title_horizontal" name="sub_title_horizontal" class="form-control" placeholder="Sub Judul Horizontal" rows="1">{!! $setting->sub_title_horizontal !!}</textarea>
                         </div>
-
+                        <div class="form-group">
+                            <label class="form-label mb-1" for="btn_link">Tombol Link
+                                <span class="text-danger">*</span></label>
+                            <textarea id="btn_link" name="btn_link" class="form-control" placeholder="Tombol Link" rows="1">{!! $setting->btn_link !!}</textarea>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label mb-1" for="btn_title">Tombol Teks
+                                <span class="text-danger">*</span></label>
+                            <textarea id="btn_title" name="btn_title" class="form-control" placeholder="Tombol Teks" rows="1">{!! $setting->btn_title !!}</textarea>
+                        </div>
                     </div>
                     <div class="col-lg-6">
                         @foreach ($fotoSizes as $size => $desc)

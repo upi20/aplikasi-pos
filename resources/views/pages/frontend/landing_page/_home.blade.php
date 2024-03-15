@@ -1,6 +1,6 @@
 <style>
     .bg-pattern-22 {
-        background-image: url(/upload/landing_page/bg-home.webp);
+        background-image: url({{$setting->foto_link_bg}});
     }
 
     .home-title {
@@ -262,29 +262,27 @@
 <section class="banner-section" id="home">
     <div class="bg bg-pattern-22"></div>
 
-
     <div class="container-left-3 d-none d-md-block">
-        <h4 class="left-3">BRINGING YOUR IDEAS TO LIFE</h4>
+        <h4 class="left-3">{!! $setting->sub_title_vertical !!}</h4>
     </div>
 
-    <h4 class="left-2  d-none d-md-block">BEYOND EXPECTATION</h4>
+    <h4 class="left-2  d-none d-md-block">{!! $setting->sub_title_horizontal !!}</h4>
     <div class="auto-container custom">
         <div class="content-box">
             <div class="home-img-1 d-flex justify-content-center">
-                <img src="{{ asset('upload/landing_page/kurung-atas.png') }}" alt="Kurung Atas">
+                <img src="{{ $setting->foto_link_bk_top }}" alt="{{ $setting->foto_bk_top }}">
             </div>
             <h1 class="home-title" id="hero-title">
-                BRING <span>SEAMLESS</span> AND <span>MEMORABLE</span> EVENT
+                {!! $setting->title !!}
             </h1>
             <div class="home-image-checklist-top d-flex justify-content-center">
-                <img src="{{ asset('upload/landing_page/checklist.png') }}" alt="Checklist">
+                <img src="{{ $setting->foto_link_check }}" alt="{{ $setting->foto_check }}">
             </div>
             <div class="home-img-2 d-flex justify-content-center">
-                <img src="{{ asset('upload/landing_page/kurung-bawah.png') }}" alt="Kurung Bawah">
+                <img src="{{ $setting->foto_link_bk_bottom }}" alt="{{ $setting->foto_bk_bottom }}">
             </div>
-
             <div class="d-flex justify-content-center w-100 btn-colaborate">
-                <a href="https://wa.me/+{{ setting_get(set_front('app.no_whatsapp')) }}" target="_blank" class="btn-home">LET'S COLLABORATE</a>
+                <a href="{{ $setting->btn_link }}" target="_blank" class="btn-home">{!! $setting->btn_title !!}</a>
             </div>
         </div>
     </div>

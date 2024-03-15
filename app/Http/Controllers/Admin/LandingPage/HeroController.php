@@ -10,11 +10,10 @@ class HeroController extends Controller
     private $key = 'setting.landing_page.hero';
     private $image_folder = '/upload/landing_page/hero';
     public $fotoSizes = [
-        'sm' => '576 X 720 Pixel',
-        'md' => '768 X 720 Pixel',
-        'lg' => '992 X 720 Pixel',
-        'xl' => '1200 X 720 Pixel',
-        'xxl' => '1400 X 720 Pixel',
+        'bg' => 'Background',
+        'bk_top' => 'Kurung Atas',
+        'bk_bottom' => 'Kurung Bawah',
+        'check' => 'Ceklis',
     ];
 
     public function index()
@@ -49,8 +48,10 @@ class HeroController extends Controller
 
         setting_set("$this->key.visible", $request->visible != null);
         setting_set("$this->key.title", $request->title);
-        setting_set("$this->key.sub_title", $request->sub_title);
-        setting_set("$this->key.description", $request->description);
+        setting_set("$this->key.sub_title_vertical", $request->sub_title_vertical);
+        setting_set("$this->key.sub_title_horizontal", $request->sub_title_horizontal);
+        setting_set("$this->key.btn_link", $request->btn_link);
+        setting_set("$this->key.btn_title", $request->btn_title);
         return response()->json();
     }
 
@@ -59,8 +60,10 @@ class HeroController extends Controller
         $setting = [
             'visible' => setting_get("$this->key.visible"),
             'title' => setting_get("$this->key.title"),
-            'sub_title' => setting_get("$this->key.sub_title"),
-            'description' => setting_get("$this->key.description"),
+            'sub_title_vertical' => setting_get("$this->key.sub_title_vertical"),
+            'sub_title_horizontal' => setting_get("$this->key.sub_title_horizontal"),
+            'btn_link' => setting_get("$this->key.btn_link"),
+            'btn_title' => setting_get("$this->key.btn_title"),
         ];
 
         foreach ($this->fotoSizes as $size => $desc) {
