@@ -34,7 +34,7 @@ class UsersTableSeeder extends Seeder
                 'two_factor_confirmed_at' => NULL,
                 'current_team_id' => NULL,
                 'profile_photo_path' => NULL,
-                'remember_token' => 'yvFDYxftMaTHlPetAvpLAnW1q7MgxS6I2OI3RnfAIsfvlLp4xJtGTsCwZJe0',
+                'remember_token' => 'hHcm9KuCt677mB1PyCXxWKQmSPRF5jJLPsX1w6ugN4JwxWiLDlQcFaoZXXG7',
                 'created_at' => NULL,
                 'updated_at' => '2023-11-21 01:04:53',
             ),

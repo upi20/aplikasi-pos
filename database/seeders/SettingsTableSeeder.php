@@ -204,9 +204,9 @@ Recent Articles',
             array (
                 'id' => '27',
                 'key' => 'setting.landing_page.form.title',
-                'value' => 'LETS\'S MAKE<br>SOMETHING GREAT<br>TOGETHER!',
+                'value' => 'LET\'S MAKE<br>SOMETHING GREAT<br>TOGETHER!',
                 'created_at' => '2024-03-12 21:19:55',
-                'updated_at' => '2024-03-12 21:19:55',
+                'updated_at' => '2024-04-22 07:25:37',
             ),
             20 => 
             array (
