@@ -305,5 +305,7 @@ var THEMEMASCOT = {};
 	});
 
 	$('.lazy').lazy();
+
+	console.log('oke');
 })(window.jQuery);
 

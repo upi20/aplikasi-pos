@@ -110,11 +110,11 @@ $compact = array_merge($compact, compact('page_attr_title', 'search_master_key',
 
     {{-- fontawesome --}}
     <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" integrity="sha512-GWzVrcGlo0TxTRvz9ttioyYJ+Wwk9Ck0G81D+eO63BaqHaJ3YZX9wuqjwgfcV/MrB2PhaVX9DkYVhbFpStnqpQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="{{ asset('assets/frontend/js/SplitText.min.js') }}"></script>
-    <script src="{{ asset('assets/frontend/js/ScrollTrigger.min.js') }}"></script>
-    <script src="{{ asset('assets/frontend/js/splitType.js') }}"></script>
-    <script src="{{ asset('assets/frontend/js/appear.js') }}"></script>
-    <script src="{{ asset('assets/frontend/js/mixitup.js') }}"></script>
+    <script src="{{ asset('assets/frontend/js/SplitText.min.js?v='.csrf_token() ) }}"></script>
+    <script src="{{ asset('assets/frontend/js/ScrollTrigger.min.js?v='.csrf_token() ) }}"></script>
+    <script src="{{ asset('assets/frontend/js/splitType.js?v='.csrf_token() ) }}"></script>
+    <script src="{{ asset('assets/frontend/js/appear.js?v='.csrf_token() ) }}"></script>
+    <script src="{{ asset('assets/frontend/js/mixitup.js?v='.csrf_token() ) }}"></script>
     {{-- <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/js/select2.min.js" integrity="sha512-2ImtlRlf2VVmiGZsjm9bEyhjGW4dU7B6TNwh/hx/iSByxNENtj3WVE6o/9Lj4TJeVXPi4bnOIMXFIJJAeufa0A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> --}}
     {{-- <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.1.0/swiper-bundle.min.js" integrity="sha512-sR63/L3Slqn0OWMMafv7gmRGxkYJOcfgdN3jznwea9NYiett6R+cGdZ0t0TRHeH1gZogMyLE1oQpQ0Lc6ULKbg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script> --}}
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.2.0/owl.carousel.min.js" integrity="sha512-yG5avRhg8AWY1BsP/N//3vL3l74jbsQHivqAXOx7KB3agFQzFbeubQr9zYBinQ8+Iwsebv2s2+muvA9fMw/Ebg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>

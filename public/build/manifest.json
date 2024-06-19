@@ -15,24 +15,24 @@
     "src": "resources/css/app.css"
   },
   "resources/css/frontend/style.css": {
-    "file": "assets/style-7eaf01c9.css",
+    "file": "assets/style-196926b8.css",
     "isEntry": true,
     "src": "resources/css/frontend/style.css"
   },
   "resources/css/images/icons/cat-1-bg.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-2-bg.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-3-bg.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/cat-4-bg.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/counter-bg.png": {
@@ -168,7 +168,7 @@
     "src": "resources/css/images/icons/pattern-7.png"
   },
   "resources/css/images/icons/pattern-8.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/pattern-8.jpg": {
@@ -184,7 +184,7 @@
     "src": "resources/css/images/icons/pricing-bg.png"
   },
   "resources/css/images/icons/shape-7.html": {
-    "file": "assets/shape-7-5dc1ae0b.html",
+    "file": "assets/shape-7-8543b203.html",
     "src": "resources/css/images/icons/shape-7.html"
   },
   "resources/css/images/icons/shape.png": {
@@ -229,7 +229,7 @@
     "src": "resources/js/app.js"
   },
   "resources/js/frontend/script.js": {
-    "file": "assets/script-62419c4e.js",
+    "file": "assets/script-8a31156f.js",
     "isEntry": true,
     "src": "resources/js/frontend/script.js"
   }
