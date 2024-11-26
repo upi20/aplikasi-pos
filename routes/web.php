@@ -40,7 +40,7 @@ Route::controller(LoginController::class)->group(function () {
     });
 });
 
-Route::get('/auth/{provider}', [SocialiteController::class, 'redirectToProvider']);
+Route::get('/auth/{provider}', [SocialiteController::class, 'redirectToProvider'])->name('login.porvider');
 Route::get('/auth/{provider}/callback', [SocialiteController::class, 'handleProvideCallback']);
 
 // dashboard ==========================================================================================================
