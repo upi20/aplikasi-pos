@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Controllers\Controller;
 use App\Models\User;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use Laravel\Socialite\Facades\Socialite;
 
@@ -18,6 +19,7 @@ class SocialiteController extends Controller
 
     public function handleProvideCallback($provider, Request $request)
     {
+        Log::info($request->all());
         // session
         $redirect = session('redirect');
         $email = $request->email;
