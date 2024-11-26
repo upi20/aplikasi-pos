@@ -29,11 +29,11 @@
                                 <label for="password-visibility" class="form-label">Show Password</label>
                             </div>
                             <button type="submit" class="btn btn-primary w-100 mt-2">Login</button>
-                            <a class="btn btn-outline-secondary w-100 mt-3"
+                            {{-- <a class="btn btn-outline-secondary w-100 mt-3"
                                 href="{{ route('login.porvider', 'google') . '?redirect=' . $redirect }}"
                                 class="vs-btn mt-3 w-100 text-decoration-none  style4">
                                 <i class="fab fa-google me-2 text-primary"></i><span>Login Using Google</span>
-                            </a>
+                            </a> --}}
                         </form>
                     </div>
                 </div>
