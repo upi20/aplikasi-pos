@@ -5,7 +5,7 @@ namespace App\Http\Controllers\Admin;
 use Exception;
 use App\Models\User;
 use Illuminate\Http\Request;
-use App\Models\Artikel\Artikel;
+// use App\Models\Artikel\Artikel;
 use Spatie\Permission\Models\Role;
 use Laravel\Fortify\Rules\Password;
 use Illuminate\Support\Facades\Hash;
@@ -32,7 +32,7 @@ class UserController extends Controller
 
     public function store(Request $request)
     {
-        Artikel::clearCache();
+        // Artikel::clearCache();
         try {
             $request->validate([
                 'name' => ['required', 'string', 'max:255'],
@@ -63,7 +63,7 @@ class UserController extends Controller
 
     public function update(Request $request)
     {
-        Artikel::clearCache();
+        // Artikel::clearCache();
 
         try {
             $user = User::find($request->id);
@@ -95,7 +95,7 @@ class UserController extends Controller
 
     public function delete(Request $user)
     {
-        Artikel::clearCache();
+        // Artikel::clearCache();
 
         try {
             $user = User::find($user->id);

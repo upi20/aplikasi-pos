@@ -26,6 +26,19 @@ use App\Http\Controllers\Admin\Setting\FrontController;
 use App\Http\Controllers\Admin\Utility\NotifAdminAtasController;
 use App\Http\Controllers\Admin\Utility\NotifDepanAtasController;
 
+// POS ================================================================================================================
+use App\Http\Controllers\Admin\Pos\CategoryController as PosCategoryController;
+use App\Http\Controllers\Admin\Pos\ProductController as PosProductController;
+use App\Http\Controllers\Admin\Pos\CustomerController as PosCustomerController;
+use App\Http\Controllers\Admin\Pos\PosController;
+use App\Http\Controllers\Admin\Pos\SupplierController as PosSupplierController;
+use App\Http\Controllers\Admin\Pos\InvoiceController as PosInvoiceController;
+use App\Http\Controllers\Admin\Pos\StockMovementController as PosStockMovementController;
+use App\Http\Controllers\Admin\Pos\StockOpnameController as PosStockOpnameController;
+use App\Http\Controllers\Admin\Pos\StockAdjustmentController as PosStockAdjustmentController;
+use App\Http\Controllers\Admin\Pos\ReceivingController as PosReceivingController;
+use App\Http\Controllers\Admin\Pos\ReportController as PosReportController;
+
 // Landing Page =======================================================================================================
 use App\Http\Controllers\Admin\LandingPage\ArticleController;
 use App\Http\Controllers\Admin\LandingPage\ServiceController;
@@ -49,6 +62,7 @@ Route::prefix($prefix)->controller(DashboardController::class)->group(function (
     $name = "$name.$prefix"; // admin.dashboard
     Route::get('/', 'index')->name($name);
     Route::get('/vistor_counter', 'vistor_counter')->name("$name.vistor_counter");
+    Route::get('/pos_stats', 'pos_stats')->name("$name.pos_stats");
 })->middleware("permission:$name.$prefix");
 
 $prefix = 'user';
@@ -72,6 +86,18 @@ Route::prefix($prefix)->controller(UserController::class)->group(function () use
     Route::post('/save/password', 'save_password')->name("$name.password.save")->middleware("permission:$name.password.save");
 });
 
+// Two Factor Authentication =========================================================================
+use App\Http\Controllers\Admin\TwoFactorController;
+$prefix = "two-factor";
+Route::prefix($prefix)->controller(TwoFactorController::class)->group(function () use ($name, $prefix) {
+    $name = "$name.$prefix"; // admin.two-factor
+    Route::get('/', 'index')->name($name);
+    Route::post('/enable', 'enable')->name("$name.enable");
+    Route::post('/confirm', 'confirm')->name("$name.confirm");
+    Route::delete('/disable', 'disable')->name("$name.disable");
+    Route::post('/recovery-codes', 'regenerateRecoveryCodes')->name("$name.recovery-codes");
+});
+
 $prefix = 'vistor';
 Route::prefix($prefix)->controller(VistorController::class)->group(function () use ($prefix, $name) {
     $name = "$name.$prefix"; // admin.vistor
@@ -85,6 +111,123 @@ Route::prefix($prefix)->controller(UserController::class)->group(function () use
     $name = "$name.$prefix"; // admin.password
     Route::get('/', 'change_password')->name($name)->middleware("permission:$name");
     Route::post('/save', 'save_password')->name("$name.save")->middleware("permission:$name.save");
+});
+
+// POS ===============================================================================================
+$prefix = 'pos';
+Route::prefix($prefix)->group(function () use ($name, $prefix) {
+    $name = "$name.$prefix"; // admin.pos
+
+    $prefix = 'category';
+    Route::prefix($prefix)->controller(PosCategoryController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.category
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'product';
+    Route::prefix($prefix)->controller(PosProductController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.product
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'customer';
+    Route::prefix($prefix)->controller(PosCustomerController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.customer
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'supplier';
+    Route::prefix($prefix)->controller(PosSupplierController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.supplier
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/find', 'find')->name("$name.find")->middleware("permission:$name.update");
+        Route::post('/', 'insert')->name("$name.insert")->middleware("permission:$name.insert");
+        Route::post('/update', 'update')->name("$name.update")->middleware("permission:$name.update");
+        Route::post('/delete', 'delete_bulk')->name("$name.delete_bulk")->middleware("permission:$name.delete");
+        Route::get('/{model}/delete', 'delete')->name("$name.delete")->middleware("permission:$name.delete");
+    });
+
+    $prefix = 'cashier';
+    Route::prefix($prefix)->controller(PosController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.cashier
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/search-product', 'searchProduct')->name("$name.search_product")->middleware("permission:$name");
+        Route::post('/checkout', 'checkout')->name("$name.checkout")->middleware("permission:$name.checkout");
+    });
+
+    $prefix = 'invoice';
+    Route::prefix($prefix)->controller(PosInvoiceController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.invoice
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::get('/show', 'show')->name("$name.show")->middleware("permission:$name");
+        Route::get('/{invoice}/print', 'print')->name("$name.print")->middleware("permission:$name");
+        Route::post('/void', 'void')->name("$name.void")->middleware("permission:$name.void");
+    });
+
+    $prefix = 'stock-movement';
+    Route::prefix($prefix)->controller(PosStockMovementController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.stock-movement"; // admin.pos.stock-movement
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+    });
+
+    $prefix = 'stock-opname';
+    Route::prefix($prefix)->controller(PosStockOpnameController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.stock-opname"; // admin.pos.stock-opname
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::post('/', 'store')->name("$name.store")->middleware("permission:$name.store");
+        Route::get('/show', 'show')->name("$name.show")->middleware("permission:$name");
+        Route::post('/items', 'updateItems')->name("$name.items")->middleware("permission:$name.items");
+        Route::post('/submit', 'submit')->name("$name.submit")->middleware("permission:$name.submit");
+        Route::post('/approve', 'approve')->name("$name.approve")->middleware("permission:$name.approve");
+        Route::post('/cancel', 'cancel')->name("$name.cancel")->middleware("permission:$name.cancel");
+    });
+
+    $prefix = 'stock-adjustment';
+    Route::prefix($prefix)->controller(PosStockAdjustmentController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.stock-adjustment"; // admin.pos.stock-adjustment
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::post('/', 'store')->name("$name.store")->middleware("permission:$name.store");
+        Route::get('/show', 'show')->name("$name.show")->middleware("permission:$name");
+        Route::post('/items', 'updateItems')->name("$name.items")->middleware("permission:$name.items");
+        Route::post('/submit', 'submit')->name("$name.submit")->middleware("permission:$name.submit");
+        Route::post('/cancel', 'cancel')->name("$name.cancel")->middleware("permission:$name.cancel");
+    });
+
+    $prefix = 'receiving';
+    Route::prefix($prefix)->controller(PosReceivingController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.receiving
+        Route::get('/', 'index')->name($name)->middleware("permission:$name");
+        Route::post('/', 'store')->name("$name.store")->middleware("permission:$name.store");
+        Route::get('/show', 'show')->name("$name.show")->middleware("permission:$name");
+        Route::post('/items', 'updateItems')->name("$name.items")->middleware("permission:$name.items");
+        Route::post('/submit', 'submit')->name("$name.submit")->middleware("permission:$name.submit");
+        Route::post('/cancel', 'cancel')->name("$name.cancel")->middleware("permission:$name.cancel");
+    });
+
+    $prefix = 'report';
+    Route::prefix($prefix)->controller(PosReportController::class)->group(function () use ($name, $prefix) {
+        $name = "$name.$prefix"; // admin.pos.report
+        Route::get('/sales-summary', 'salesSummary')->name("$name.sales-summary")->middleware("permission:$name.sales-summary");
+        Route::get('/sales-detail', 'salesDetail')->name("$name.sales-detail")->middleware("permission:$name.sales-detail");
+        Route::get('/top-items', 'topItems')->name("$name.top-items")->middleware("permission:$name.top-items");
+        Route::get('/stock', 'stock')->name("$name.stock")->middleware("permission:$name.stock");
+        Route::get('/stock-adjustment', 'stockAdjustment')->name("$name.stock-adjustment")->middleware("permission:$name.stock-adjustment");
+    });
 });
 
 // Landing Page ======================================================================================

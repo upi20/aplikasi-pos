@@ -10,6 +10,9 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Redirect;
+use Illuminate\Support\Facades\Session;
+use Laravel\Fortify\TwoFactorAuthenticatable;
+use PragmaRX\Google2FA\Google2FA;
 use ZerosDev\NikReader\Reader;
 
 class LoginController extends Controller
@@ -115,18 +118,143 @@ class LoginController extends Controller
     {
         $email      = $request->input('email');
         $password   = $request->input('password');
+        $redirect   = $request->input('redirect', route('dashboard'));
 
-        if (Auth::guard('web')->attempt(['email' => $email, 'password' => $password, 'active' => 1])) {
+        // Cari user berdasarkan email
+        $user = User::where('email', $email)->first();
 
-            return response()->json([
-                'success' => true
-            ], 200);
-        } else {
+        // Validasi user dan password
+        if (!$user || !Hash::check($password, $user->password)) {
             return response()->json([
                 'success' => false,
                 'message' => 'Login Failed! Please re-check your email and password!'
             ], 401);
         }
+
+        // Cek apakah user aktif
+        if (!$user->active) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Your account is not active. Please contact administrator.'
+            ], 401);
+        }
+
+        // Cek apakah user memiliki 2FA aktif
+        if ($user->two_factor_confirmed_at !== null && $user->two_factor_secret !== null) {
+            // Simpan user_id ke session untuk verifikasi 2FA
+            Session::put('login.id', $user->id);
+            Session::put('login.redirect', $redirect);
+
+            return response()->json([
+                'success' => true,
+                'two_factor' => true,
+                'redirect' => route('login.two-factor')
+            ], 200);
+        }
+
+        // Login langsung jika tidak ada 2FA
+        Auth::login($user);
+
+        return response()->json([
+            'success' => true,
+            'two_factor' => false
+        ], 200);
+    }
+
+    /**
+     * Show two factor challenge page
+     */
+    public function twoFactorChallenge(Request $request)
+    {
+        if (!Session::has('login.id')) {
+            return Redirect::route('login');
+        }
+
+        $redirect = Session::get('login.redirect', route('dashboard'));
+        $page_attr = ['title' => 'Two-Factor Authentication'];
+        return view('auth.two-factor', compact('page_attr', 'redirect'));
+    }
+
+    /**
+     * Verify two factor code
+     */
+    public function twoFactorVerify(Request $request)
+    {
+        if (!Session::has('login.id')) {
+            return response()->json([
+                'success' => false,
+                'message' => 'Session expired. Please login again.'
+            ], 401);
+        }
+
+        $user = User::find(Session::get('login.id'));
+
+        if (!$user) {
+            Session::forget(['login.id', 'login.redirect']);
+            return response()->json([
+                'success' => false,
+                'message' => 'User not found.'
+            ], 401);
+        }
+
+        $code = $request->input('code');
+        $recoveryCode = $request->input('recovery_code');
+
+        // Verifikasi dengan recovery code
+        if ($recoveryCode) {
+            $recoveryCodes = json_decode(decrypt($user->two_factor_recovery_codes), true);
+
+            if (in_array($recoveryCode, $recoveryCodes)) {
+                // Hapus recovery code yang sudah digunakan
+                $recoveryCodes = array_diff($recoveryCodes, [$recoveryCode]);
+                $user->two_factor_recovery_codes = encrypt(json_encode(array_values($recoveryCodes)));
+                $user->save();
+
+                // Login user
+                Auth::login($user);
+                $redirect = Session::get('login.redirect', route('dashboard'));
+                Session::forget(['login.id', 'login.redirect']);
+
+                return response()->json([
+                    'success' => true,
+                    'redirect' => $redirect
+                ], 200);
+            }
+
+            return response()->json([
+                'success' => false,
+                'message' => 'Recovery code tidak valid.'
+            ], 401);
+        }
+
+        // Verifikasi dengan TOTP code
+        if ($code) {
+            $google2fa = new Google2FA();
+            $secret = decrypt($user->two_factor_secret);
+
+            $valid = $google2fa->verifyKey($secret, $code);
+
+            if ($valid) {
+                Auth::login($user);
+                $redirect = Session::get('login.redirect', route('dashboard'));
+                Session::forget(['login.id', 'login.redirect']);
+
+                return response()->json([
+                    'success' => true,
+                    'redirect' => $redirect
+                ], 200);
+            }
+
+            return response()->json([
+                'success' => false,
+                'message' => 'Kode OTP tidak valid. Pastikan kode yang Anda masukkan benar.'
+            ], 401);
+        }
+
+        return response()->json([
+            'success' => false,
+            'message' => 'Please enter OTP code or recovery code.'
+        ], 400);
     }
 
     public function logout()

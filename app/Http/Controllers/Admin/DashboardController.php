@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Tracker;
+use App\Services\Pos\DashboardService;
 use Illuminate\Http\Request;
 
 class DashboardController extends Controller
@@ -20,6 +21,16 @@ class DashboardController extends Controller
         );
         $data['compact'] = $data;
         return view($view, $data);
+    }
+
+    public function pos_stats(Request $request)
+    {
+        try {
+            $data = DashboardService::getSummary();
+            return response()->json(['status' => 'success', 'data' => $data]);
+        } catch (\Exception $e) {
+            return response()->json(['status' => 'error', 'message' => $e->getMessage()], 500);
+        }
     }
 
     public function vistor_counter(Request $request)

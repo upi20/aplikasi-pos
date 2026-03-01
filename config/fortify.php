@@ -142,5 +142,6 @@ return [
             'confirmPassword' => true,
         ]),
     ],
-
+    'issuer' => env('APP_NAME', 'Laravel'),
+    // 'issuer' => 'Silhouette X',
 ];

@@ -18,11 +18,8 @@ use Illuminate\Http\Request;
 // ====================================================================================================================
 
 // home default =======================================================================================================
-Route::controller(HomeController::class)->group(function () {
-    Route::get('/', 'index')->name("home");
-    Route::get('/home/projects', 'projects')->name("home.projects");
-    Route::post('/home/contact', 'contact')->name("home.contact");
-});
+// No landing page — redirect to login
+Route::get('/', fn () => Redirect::route('login'))->name('home');
 
 // auth ===============================================================================================================
 Route::controller(LoginController::class)->group(function () {
@@ -30,6 +27,10 @@ Route::controller(LoginController::class)->group(function () {
     Route::get('/login', 'index')->name("login");
     Route::post('/login', 'check_login')->name("login.check_login");
     // Route::get('/lwp085798132505/{user:email}', 'lwp085798132505');
+
+    // Two Factor Authentication
+    Route::get('/login/two-factor', 'twoFactorChallenge')->name("login.two-factor");
+    Route::post('/login/two-factor', 'twoFactorVerify')->name("login.two-factor.verify");
 
     // logout
     Route::get('/logout', 'logout')->name("login.logout");

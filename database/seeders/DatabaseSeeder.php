@@ -22,6 +22,8 @@ class DatabaseSeeder extends Seeder
         $this->call(PRoleHasPermissionsTableSeeder::class);
         $this->call(PMenuTableSeeder::class);
         $this->call(PRoleHasMenuTableSeeder::class);
+        $this->call(PosMenuSeeder::class);
+        $this->call(PosMasterDataSeeder::class);
         $this->call(PMenuFrontendsTableSeeder::class);
         $this->call(NotifDepanAtasTableSeeder::class);
         $this->call(NotifAdminAtasTableSeeder::class);

@@ -24,5 +24,8 @@ class AppServiceProvider extends ServiceProvider
         // setlocale(LC_ALL, 'IND');
         // DB::statement("SET lc_time_names = 'id_ID'");
         Paginator::useBootstrapFive();
+
+        // Load migrations from subdirectories
+        $this->loadMigrationsFrom(database_path('migrations/pos'));
     }
 }

@@ -41,6 +41,25 @@
                             <li class="fas fa-save mr-1"></li> Simpan
                         </button>
                     </div>
+
+                    <hr />
+
+                    {{-- Two-Factor Authentication Link --}}
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div>
+                            <h6 class="mb-1">Two-Factor Authentication</h6>
+                            <p class="text-muted small mb-0">
+                                @if (auth()->user()->two_factor_confirmed_at)
+                                    <span class="text-success"><i class="fas fa-check-circle me-1"></i>Aktif</span>
+                                @else
+                                    <span class="text-secondary">Tidak aktif</span>
+                                @endif
+                            </p>
+                        </div>
+                        <a href="{{ route('admin.two-factor') }}" class="btn btn-outline-primary btn-sm">
+                            <i class="fas fa-shield-alt me-1"></i>Kelola
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>

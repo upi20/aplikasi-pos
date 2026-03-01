@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "960bb701b5b571e8b6b93c5e4143a5d8",
+    "content-hash": "57e2b77f79cbc0817180ebbb69bb4954",
     "packages": [
         {
             "name": "arcanedev/laravel-settings",
@@ -3442,6 +3442,62 @@
                 "source": "https://github.com/thephpleague/oauth1-client/tree/v1.10.1"
             },
             "time": "2022-04-15T14:02:14+00:00"
+        },
+        {
+            "name": "lutfi-nur/query-builder",
+            "version": "v1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/upi20/query-builder.git",
+                "reference": "de8b898504543c1ef87f744c4208d8d1207a5b10"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/upi20/query-builder/zipball/de8b898504543c1ef87f744c4208d8d1207a5b10",
+                "reference": "de8b898504543c1ef87f744c4208d8d1207a5b10",
+                "shasum": ""
+            },
+            "require": {
+                "illuminate/database": "^10.0|^11.0|^12.0",
+                "illuminate/http": "^10.0|^11.0|^12.0",
+                "illuminate/support": "^10.0|^11.0|^12.0",
+                "php": "^8.1",
+                "yajra/laravel-datatables-oracle": "^10.0|^11.0|^12.0"
+            },
+            "require-dev": {
+                "orchestra/testbench": "^8.0|^9.0|^10.0",
+                "phpunit/phpunit": "^10.0|^11.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "LutfiNur\\QueryBuilder\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Lutfi Nur",
+                    "email": "iseplutpinur7@gmail.com"
+                }
+            ],
+            "description": "Fluent datatable query builder for Laravel with Yajra Datatables. Supports MySQL and PostgreSQL.",
+            "keywords": [
+                "datatable",
+                "laravel",
+                "mysql",
+                "postgresql",
+                "query-builder",
+                "yajra"
+            ],
+            "support": {
+                "issues": "https://github.com/upi20/query-builder/issues",
+                "source": "https://github.com/upi20/query-builder/tree/v1.0.0"
+            },
+            "time": "2026-02-28T07:34:34+00:00"
         },
         {
             "name": "maennchen/zipstream-php",
@@ -11782,6 +11838,6 @@
     "platform": {
         "php": "^8.1"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.3.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }

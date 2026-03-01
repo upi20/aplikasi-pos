@@ -32,17 +32,30 @@ $(document).ready(function () {
                 processData: false,
                 success: function (response) {
                     if (response.success) {
-                        Swal.fire({
-                            icon: 'success',
-                            title: 'Login successful!',
-                            text: 'You will be redirected in 2 Seconds',
-                            timer: 2000,
-                            showCancelButton: false,
-                            showConfirmButton: false
-                        }).then(function () {
-                            window.location.href = "{{ $redirect }}";
-
-                        });
+                        // Cek apakah perlu 2FA
+                        if (response.two_factor) {
+                            Swal.fire({
+                                icon: 'info',
+                                title: 'Two-Factor Authentication',
+                                text: 'Silakan masukkan kode OTP dari aplikasi authenticator Anda',
+                                timer: 2000,
+                                showCancelButton: false,
+                                showConfirmButton: false
+                            }).then(function () {
+                                window.location.href = response.redirect;
+                            });
+                        } else {
+                            Swal.fire({
+                                icon: 'success',
+                                title: 'Login successful!',
+                                text: 'You will be redirected in 2 Seconds',
+                                timer: 2000,
+                                showCancelButton: false,
+                                showConfirmButton: false
+                            }).then(function () {
+                                window.location.href = "{{ $redirect }}";
+                            });
+                        }
                     } else {
                         Swal.fire({
                             icon: 'error',
